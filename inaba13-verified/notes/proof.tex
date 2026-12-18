@@ -1,0 +1,640 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=18pt,headsep=9mm,footskip=11mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,booktabs,fancyhdr,graphicx,xcolor}
+\definecolor{ink}{HTML}{17344A}
+\definecolor{green}{HTML}{007565}
+\definecolor{muted}{HTML}{476478}
+\definecolor{pale}{HTML}{E9F6F1}
+\definecolor{coral}{HTML}{AB4126}
+\definecolor{rulecol}{HTML}{AAC9C5}
+\usepackage[unicode,colorlinks=true,urlcolor=green,linkcolor=green,pdftitle={十三点覆币定理：从概率估计到 Lean 4 证明},pdfsubject={覆盖、几何概率与计算机辅助证明},bookmarksnumbered=false]{hyperref}
+\setmainfont{Noto Serif CJK SC}
+\setsansfont{Noto Sans CJK SC}
+\setmonofont{DejaVu Sans Mono}[Scale=.85]
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus .8pt
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{7pt plus 1pt}
+\linespread{1.34}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{green}十三点覆币定理\quad \textcolor{muted}{/}\quad 概率与离散几何}
+\fancyhead[R]{\sffamily\small\color{muted}Lean 4\quad 形式化证明}
+\renewcommand{\headrulewidth}{.35pt}
+\newcommand\files{}
+\fancyfoot[L]{\color{muted}\footnotesize\textsf{源码}\quad\texttt{\files}}
+\fancyfoot[R]{\color{green}\sffamily\small\bfseries\thepage}
+\newcommand{\sectionpage}[3]{\clearpage\renewcommand{\files}{#3}\pdfbookmark[1]{#1 #2}{s#1}{\sffamily\bfseries\fontsize{18}{25}\selectfont\textcolor{green}{#1}\quad #2\par}\vspace{4pt}}
+\newcommand{\lead}[1]{\par\smallskip{\sffamily\color{green}\bfseries #1}\quad}
+\newcommand{\note}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{8pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-16pt\relax}{#1}}\endgroup\par\smallskip}
+\newcommand{\pic}[3][1]{\par\smallskip\noindent\makebox[\linewidth][c]{\includegraphics[width=#1\linewidth]{#2.pdf}}\par\vspace{-2pt}{\footnotesize\color{muted}\sffamily #3\par}\smallskip}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\EE}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\av}{\mathop{\rm avg}}
+\newcommand{\sfrac}[2]{\tfrac{#1}{#2}}
+\newcommand{\bvec}[1]{\boldsymbol{#1}}
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{9pt plus 1pt}
+\setlength{\belowdisplayskip}{9pt plus 1pt}
+\setlength{\abovedisplayshortskip}{6pt}
+\setlength{\belowdisplayshortskip}{6pt}
+\renewcommand{\files}{Inaba13.lean\quad Lattice.lean\quad Average.lean}
+\pdfbookmark[1]{01 十三点覆币定理}{s01}
+{\sffamily\bfseries\fontsize{25}{33}\selectfont 十三点覆币定理\par}
+{\sffamily\large\color{green}从概率估计到 Lean 4 的无条件证明\par}
+\note{\textbf{定理}\quad 平面上任意十三点可用至多十三个闭单位圆盘覆盖。每点都严格落在某个盘内，不同圆盘连边界也不相交。允许点重合，直径不限。}
+
+\lead{从随机摆放出发}取三角格 $\Lambda=\Z(2,0)+\Z(1,\sqrt3)$。非零格向量长度的平方是 $4(a^2+ab+b^2)\ge4$。因此，以各格点为圆心的单位圆盘内部两两不交。先寻找严格覆盖，再把可能的相切消掉。
+\pic{lattice}{图 1\quad 左图标出基本域和漏掉的点 $p$。右图为面积 $2\sqrt3$ 的格点最近区域，圆盘面积为 $\pi$。}
+
+\lead{为什么直接的并集界只够十点}把点集旋转，再按两个格基方向分别独立均匀平移一个周期。固定角度时，每个点落入圆盘的概率是面积比 $\pi/(2\sqrt3)$。令 $q=1-\pi/(2\sqrt3)\approx0.09310$。对 $n$ 个点，至少漏一个点的概率至多为 $nq$。当 $n=10$ 时这个数小于 $1$，当 $n=13$ 时约为 $1.21$，已无法给出正的成功概率。
+
+\lead{接下来做什么}第 2 至 5 页从最难覆盖的点出发，构造点对分数，推出定理。第 6 至 13 页解释连续积分怎样由有限证书控制。第 14 至 19 页估计抽样概率和统一间隙。第 20 至 22 页合用多个点对提高下界，第 23 页说明怎样复核。
+
+\lead{加强结论}不同圆心的距离可以保证至少为 $2+10^{-7}$，每点到所选圆心的距离严格小于 $1-5\cdot10^{-8}$。允许每组至多修正一次平移时，单轮抽样通过率大于 $1.0573\%$。
+\vfill
+{\footnotesize\color{muted}思路来源\quad 最远点和旋转平均的动机来自原稿所引 Pierre Perrault 的十二点工作（arXiv:2612.16399）。下文给出所用推导，不假设十二点结论。常数均按精确有理数使用，近似值标作 $\approx$。\par}
+
+\sectionpage{02}{一次投影把坏角度变成点对分数}{Score.lean\quad find\_blocker\quad noShift\_total}
+先固定一个方向。若无论怎样平移都有点漏掉，就称它为\textbf{坏角度}。记 $x_i$ 为摆放后的点，$g(x)=\min_{k\in\Lambda}\norm{x-k}$。格点集离散，最近格点存在。由三角不等式，移动距离 $h$ 时，$g$ 的改变量至多为 $h$。
+
+\lead{选出最远的点}设 $2\le n\le13$。任选一次平移，取使 $g(x_i)$ 最大的 $i$。若角度坏，则 $g(x_i)\ge1$。取最近格点 $k$，将 $x_i-k$ 归一化为 $e$。对 $j\ne i$ 记 $v=x_j-x_i$。同时平移所有点，使 $x_i$ 落到 $e$ 时，$x_j$ 就落到 $e+v$。
+\pic[.91]{project}{图 2\quad 红点先投影到单位圆周。再向内移动，所有点都按同一向量移动。图中放大了径向距离。}
+
+\lead{必有另一个点阻挡}若所有 $g(e+x_j-x_i)<1$，取这些数的最大值 $b$，再令 $s=(1+b)/2$。把首点移至 $se$，它已进入圆内。其余点的新距离至多为 $b+1-s=s<1$，与坏角度矛盾。因此至少一个 $j$ 满足 $g(e+v)\ge1$。记这种情况为 $B_{ij}$，有多个最近格点时，只要求其中一个满足。
+
+\lead{给有序点对计分}令 $g_i=g(x_i)$，$T=79/75$。先比较两个距离，再按下式计分。
+\[
+ S_{ij}=\begin{cases}
+ 0 & g_j>g_i,\\
+ 1 & g_j\le g_i,\quad g_i^2>T,\\
+ 12 & g_j\le g_i,\quad 1\le g_i^2\le T,\quad B_{ij},\\
+ 0 & \text{其余情况。}
+ \end{cases}
+\]
+最远点若在远区，整行有 $n-1$ 个 $1$。若在近区，刚才找到的阻挡点贡献 $12\ge n-1$。各项非负，所以每个坏角度、每次平移都满足
+\[
+                    S=\sum_i\sum_{j\ne i} S_{ij}\ \ge\ n-1.
+\]
+距离相等时仍计分，因而这里没有需要排除的边界情形。
+
+\sectionpage{03}{先平均平移，再平均方向}{Average.lean\quad Reduction.lean\quad Correction.lean\quad Neighbors.lean}
+\lead{第一步，消去绝对位置}把平面等同于复平面，$R_\theta$ 表示旋转。取三个独立均匀数 $t,a,b\in(0,1]$，令
+\[
+       x_i=R_{2\pi t}p_i+(2a+b,\sqrt3\,b),\qquad
+       v=x_j-x_i=R_{2\pi t}(p_j-p_i).
+\]
+固定 $v$ 时，将 $x_i$ 加任意格向量不改变分数。对 $a,b$ 分别用周期函数在一个周期上的积分与起点无关，就可以去掉 $R_{2\pi t}p_i$。用 $\langle f\rangle$ 表示 $f(x)$ 在基本域上的面积平均。
+
+\lead{第二步，提出共同的远区项}写 $S(x,v)$ 为上述点对分数，定义
+\[
+ F(x)=\ind_{\{g(x)^2>T\}},\qquad H(x,v)=S(x,v)-F(x),\qquad B=\langle F\rangle.
+\]
+远区若第二点更远，本来应得 $0$ 分，扣除 $F$ 就成为 $-1$。近区的阻挡事件仍得 $12$ 分。其他情形修正量为 $0$。保留负项会显著缩小上界。
+
+\lead{第三步，消去原来的朝向}设 $r=\norm{p_j-p_i}$。由于旋转均匀，原方向只改变角积分的起点。因此
+\[
+ C(r)=\frac1{2\pi}\int_0^{2\pi}\langle H(x,r(\cos\theta,\sin\theta))\rangle\dd\theta,
+ \qquad \EE S_{ij}=B+C(r).
+\]
+各分数有界可测，阻挡条件中对最近格点的存在量词只产生可数并。故可交换积分和有限和。
+
+\lead{第四步，把几何分析集中到两个界}先对互异且直径至多 $48$ 的点证明结论。后文验证 $B\le0.058806231$，以及对每个 $0<r\le48$ 的下列上界。
+\[
+\begin{array}{c|c|c}
+\text{距离类别}&\text{条件}&C(r)\text{ 的上界}\\ \hline
+\text{临界}&63/32\le r\le65/32&0.01933\\
+\text{其他近距}&r\le65/16\ \text{且不临界}&0.01345\\
+\text{远距}&65/16<r\le48&0.01737
+\end{array}
+\]
+\note{若把所有点对都按临界上界算，会得到 $13(0.058806231+0.01933)>1$。接下来利用临界点对必然伴随许多近距点对的事实。}
+
+\sectionpage{04}{临界边周围必有足够多的近点}{Graph.lean\quad Neighbors.lean\quad Wide.count}
+把临界点对连成无向图。记 $N_i$ 为 $i$ 的邻居集，$M_i$ 为离 $i$ 至多 $65/16$ 的点集，\textbf{包括自身}。令 $d_i=|N_i|$，$m_i=|M_i|$，$D=\sum_i d_i$，$M=\sum_i m_i$。
+
+\lead{四个点不可能两两临界}否则从其中一点向另三点作向量。三个向量的内积矩阵 $G$ 在平面中秩至多为二，故 $\det G=0$。对角项是临界距离的平方，均在 $[3.87,4.13]$。由 $2u\cdot v=\norm u^2+\norm v^2-\norm{u-v}^2$，非对角项都在 $[1.8,2.2]$。直接展开行列式就得
+\[
+ \det G\ \ge\ 3.87^3+2(1.8)^3-3(4.13)(2.2)^2>0,
+\]
+产生矛盾。因此 $N_i$ 内部没有三角形。
+\pic[.81]{graph}{图 3\quad 左图标出临界邻居。右图把邻居发出的边按终点在 $N_i$ 内外分类。示意图只画与计数相关的边。}
+
+\lead{逐个邻域计数}在 $N_i$ 内取内部度数最大的顶点，记最大值为 $a$。它的 $a$ 个邻居彼此无边，每个内部度数至多 $d_i-a$。其余 $d_i-a$ 个顶点的内部度数至多 $a$。所以内部度数和至多 $2a(d_i-a)\le d_i^2/2$。
+
+若 $j\in N_i$，从 $i$ 走两条临界边，最远只到 $2(65/32)=65/16$。故 $N_j\subseteq M_i$，而 $N_i$ 外可达点至多为 $m_i-d_i$ 个。加上内部度数和，得
+\[
+   \sum_{j\in N_i} d_j\le d_i(m_i-d_i)+d_i^2/2.
+\]
+\lead{除以度数，再交换两个端点}当 $d_i>0$ 时除以 $d_i$，否则记左边为空和，右边取 $m_i$。遍历所有顶点，每条边贡献 $d_j/d_i+d_i/d_j\ge2$，由 $(d_i-d_j)^2\ge0$ 即得。因此 $D\le M-D/2$，也就是 $\boxed{3D\le2M}$。
+
+\sectionpage{05}{总分少于十二意味着什么}{Neighbors.lean\quad Split.lean\quad Repetitions.lean\quad Inaba13.lean}
+\lead{把三种费用写在一行}临界距离也属于近距。将第 3 页的两项上界相加，可把每个有序点对的期望统一界为
+\[
+ \EE S_{ij}\le0.076176231-0.00392\ind_{\{j\in M_i\}}+0.00588\ind_{\{j\in N_i\}} .
+\]
+非临界近点比远点少 $0.01737-0.01345=0.00392$，临界点再加 $0.01933-0.01345=0.00588$，这给出两个系数。
+
+\lead{扣除对角线}当 $n=13$ 时，共有 $13\cdot12=156$ 个有序点对。近点计数中有十三个自身，临界计数中没有自身。因此
+\[
+\begin{aligned}
+ \EE S&\le 156(0.076176231)-0.00392(M-13)+0.00588D\\
+ &=11.934452036+0.00196(3D-2M)\\
+ &\le 11.934452036<12(0.99454).
+\end{aligned}
+\]
+若 $2\le n\le12$，直接按最大值算，$\EE S/(n-1)\le12(0.078136231)<0.94$。
+
+\lead{从期望返回几何}第 2 页说明 $S\ge(n-1)\ind_{\{\text{坏角度}\}}$。两边取平均再除以 $n-1$，得到
+\[
+   \PP(\text{坏角度})\le\frac{\EE S}{n-1}<0.99454.
+\]
+所以至少有一个角度允许用某个平移严格覆盖。重合点只保留一个，空集和单点直接可覆盖。这里没有假设任意两个点的漏盖事件独立。
+
+\lead{消去直径限制}把距离小于 $4$ 的点连边。每个连通分量内，简单路径至多有十二条边，故直径至多 $48$。各分量分别摆放，只留下实际用到的圆盘。不同分量的两点相距至少 $4$，它们所用的两个圆心各自离点小于 $1$，故跨分量的圆心距离大于 $4-1-1=2$。
+
+\lead{消去相切}每点选一个圆心，去重后至多有十三个。将所有圆心绕原点乘以同一个 $\lambda>1$，圆心距都变得严格大于 $2$。由于点有限且原来的覆盖不等式全都严格，连续性保证 $\lambda$ 充分接近 $1$ 时仍严格覆盖。这样就得到闭圆盘两两不交的结论。
+
+\note{到此，连续几何问题已归结为第 3 页的两个标量估计。除了那里列出的上界，以上各步都不依赖具体的积分算法。后面给出这些上界的验证过程。}
+
+\sectionpage{06}{公共远区与带误差的修正项}{Base.lean\quad Trapezoid.lean\quad FineBase.lean\quad Envelope.lean}
+\lead{基本域切片}平行四边形每条水平截线的长度都是 $2$，被积函数水平方向周期也是 $2$。把各截线平移，得到 $[0,2]\times[0,\sqrt3]$。左右对折，横坐标记为 $x\in[0,1]$，竖坐标写成 $\sqrt3\,y$。若一点在远区，则它到 $(0,0)$ 和 $(1,\sqrt3)$ 的距离平方都大于 $T$，所以
+\[
+       y>A(x),\qquad 1-y>A(1-x),\qquad A(x)=\sqrt{(T-x^2)/3}.
+\]
+可用的竖向长度至多为 $w(x)=\max(1-A(x)-A(1-x),0)$。因此 $B\le\int_0^1 w(x)\dd x$。
+
+\lead{为什么梯形给上界}平方根在非负区间凹且递增，$T-x^2$ 凹，故 $A$ 凹。于是 $w$ 是凸函数，图像在每条割线下方。由对称性和 $w(0.3)=0$，整个 $[0.3,0.7]$ 上都为零。只需将左端 $[0,0.3]$ 分为 $1920$ 个宽 $1/6400$ 的小区间，再把和加倍。
+
+例如，$A(3/10)=17/30$，$A(7/10)=13/30$，所以两者之和恰为 $1$。两端的 $w$ 都为零，凸性使中间不超过零，而定义又保证非负。这解释了为什么可以省略中间所有切片。
+
+\lead{怎样避免舍入失误}用 $D_0=30\,000\,000\,000$ 作分母，整数迭代提出 $A(i/6400)$ 的下界候选。用平方检验保证下界成立，失败时回退到 $0$。这使 $w$ 的近似值始终不低于真值。Lean 验得相邻端点的整数和为 $11\,290\,796\,200\,280$，于是
+\[
+ B\ \le\ \frac{2\cdot11\,290\,796\,200\,280}{2\cdot6400\cdot D_0}
+       <0.058806231 .
+\]
+
+\lead{修正项有跳跃，怎样控制整个区域}若真实位移 $v$ 满足 $\norm{v-c}\le\delta$，则 $g(x+v)\le g(x)$ 蕴含 $g(x+c)\le g(x)+\delta$。同理，阻挡条件蕴含 $g(e+c)+\delta\ge1$。用这两个必要条件代替原条件，保留第一点的距离和最近格点不变。
+
+\note{得到上包络 $H_\delta(x,c)$。在近区，放宽条件只会增加可能得 $12$ 分的点。在远区，只有 $g(x+c)>g(x)+\delta$ 才扣 $1$ 分。因此逐点有 $H(x,v)\le H_\delta(x,c)$。记 $E(c,\delta)=\langle H_\delta(x,c)\rangle$，它一次控制整个半径 $\delta$ 的位移球。}
+
+\lead{一个已验证的表项}在 $L=1216$ 的格上取 $c=\Phi(22/L,22/L)$，$\delta=248/(128L)$。小型测试中的计价结果为 $10\,007\,543$，故 $E(c,\delta)\le10\,007\,543/10^7-1=0.0007543$。第 13 页说明这个整数如何控制实数积分。
+
+\sectionpage{07}{靠近零时，先处理三段小距离}{TinyGeometry.lean\quad Paired.lean\quad ConeResult.lean\quad Reduced.lean}
+\lead{第一段，$0<r\le1/8192$}正修正要求第二点原来不更远，投影后却在单位圆盘之外。令 $k,\ell$ 分别为第一、第二点的最近格点，$z=x-k$，$w=k+v-\ell$。原比较给出 $\norm z^2-\norm{z+w}^2\ge0$。另一方面，投影约束和 $r$ 的上界给出
+\[
+               0\le\norm z^2-\norm{z+w}^2\le2\norm w/15500.
+\]
+例如 $k=\ell$ 时，写 $z=he$，由 $\norm{e+v}\ge1$ 知 $-2e\cdot v\le r^2$，故差至多 $(h-1)r^2$。若 $k\ne\ell$，利用 $\norm w\ge2-r$ 和 $g(x+v)\ge g(x)-r$，差至多 $2hr$，结合 $h\le1.03$ 即得上式。
+
+这个差是格坐标的仿射函数。两条格基中至少一条的斜率绝对值不小于 $2\norm w$，故每条带在单位方形中的面积至多为 $1/15500$。基本域内满足条件的 $k,\ell$ 分别只有四个角点可选。于是 $C(r)\le12\cdot16/15500<0.0129$。
+
+\lead{第二段，$1/8192<r\le1/128$}把对径方向 $c,-c$ 放在一起。若一边的竞争点更远，就会出现负修正。按最近格点相同或不同，把正修正放入对角条带和六侧条带。在六边形顶点附近，除去一条例外带，至少一边能扣除一分。逐项积分的未归一化上界为
+\[
+ 2\cdot12(0.0007168+0.00493)+0.004608-0.14453112
+       =-0.00439992.
+\]
+前三个面积分别来自对角条带、侧条带和例外带，最后是顶点区域。归一化因子为正，因此每对包络均值之和至多为零。\code{Short.mean\_pair} 证明了这一步。
+
+\lead{第三段，$1/128\le r\le1/16$}用格子的旋转与反射对称性，把位移写成
+\[
+        -\left(\frac{j}{16384},\frac{\sqrt3\,ji}{16384^2}\right),
+        \qquad 110\le j\le1024,\quad 0\le i\le5462 .
+\]
+用二叉切分覆盖此矩形，得到 $240$ 个小框。每个框同时控制连续的 $j,i$，六个扇区共用 $29\,188$ 个一维子区间。逐框验得 $C(r)\le0.0129$。三段合并即足够满足第 3 页的近距上界 $0.01345$。
+
+\sectionpage{08}{怎样用有限数据覆盖连续的半径与角度}{StrideGeometry.lean\quad Schedule.lean\quad Closing.lean}
+大距离分成 $48$ 段，每段有整数参数 $(L,p,n,s,K,d)$。这里的 $n$ 表示该段圆环数，$s$ 是奇数步长。第 $i$ 个圆环的半径范围和极角中点是
+\[
+ \frac{p+is}{L}\le r\le\frac{p+(i+1)s}{L},\qquad
+ r_0=\frac{q+1/2}{L},\quad q=p+is+\frac{s-1}{2},\qquad
+ \theta_0=\frac{(2k+1)\pi}{24K}.
+\]
+整圆等分为 $24K$ 份。三角格具有每 $60^\circ$ 的旋转对称和镜像对称，故只需在 $[0,\pi/6]$ 上验证 $2K$ 个方向，$0\le k<2K$。
+\pic[.94]{mesh}{图 4\quad 左图的每个环形小块用中点 $v_0$ 代表。右图把中点移到细格点 $c$。两步的最大误差都要计入包络。}
+
+\lead{先控制小块内的误差}令 $Q=p+sn$。把 $v$ 和中点 $v_0$ 的距离平方展开，用 $2(1-\cos x)\le x^2$，得
+\[
+ \norm{v-v_0}^2\le (r-r_0)^2+rr_0(\theta-\theta_0)^2
+ \le\left(\frac{s}{2L}\right)^2+
+      \left(\frac{17Q}{128KL}\right)^2 .
+\]
+最后一步用了 $r,r_0\le Q/L$ 及半个角格 $\pi/(24K)\le17/(128K)$。因此只要整数检查
+\[
+                 (64sK)^2+(17Q)^2\le(dK)^2
+\]
+成立，就有 $\norm{v-v_0}\le d/(128L)$。这保证了整个小块的覆盖。
+
+\lead{共享积分}下一页证明 $\norm{v_0-c}\le148/(128L)$。相加得 $\delta=(d+148)/(128L)$。每个小块的贡献都受同一个 $E(c,\delta)$ 控制。各小块等角宽，故同一圆环只需检查 $2K$ 个上界的算术平均。
+
+\lead{最小的完整例子}取 $L=1216,p=76,s=1,K=54,d=100$，只看第一个圆环。此时 $r\in[76/1216,77/1216]$。由对称性，$1296$ 个角格只剩 $108$ 个方向，再约化后只需要 $26$ 个代表点。\code{QuickCheck.lean} 提供这个算例的全部证明。
+
+\sectionpage{09}{六边形取整为何更省计算}{Taylor.lean\quad RayBits.lean\quad HexRound.lean\quad HexError.lean}
+\lead{先把方向换到格基下}记 $\Phi(a,b)=(2a+b,\sqrt3\,b)$。单位向量 $(\cos\theta_0,\sin\theta_0)$ 在格基下的两个坐标依次为
+\[
+       \xi=\frac{\cos\theta_0-\sin\theta_0/\sqrt3}{2},
+       \qquad\eta=\frac{\sin\theta_0}{\sqrt3}.
+\]
+在 $[0,\pi/6]$ 上有 $\xi\ge\eta\ge0$。用正弦、余弦的泰勒展开和有向取整，在 $10^{15}$ 的尺度上控制误差，再取 $32$ 位整数 $u,v$。Lean 验证 $u\ge v$ 且 $u/2^{32},v/2^{32}$ 与两个真值各相差至多 $10^{-9}$。
+
+令 $x=(2q+1)u/2^{33}$，$y=(2q+1)v/2^{33}$。因为 $q<100000$，乘完 $q+1/2$ 后，$x,y$ 与 $Lv_0$ 的真格坐标仍各相差至多 $0.0001$。
+
+\lead{共同决定两个取整坐标}引入三组平行线的编号
+\[
+  A=\lfloor2x+y\rfloor,\qquad B=\lfloor x+2y\rfloor,\qquad C=\lfloor x-y\rfloor .
+\]
+有 $C\le B$ 和 $B+C\le A\le B+C+1$。后一个关系来自 $2x+y=(x+2y)+(x-y)$。取
+\[
+         i=\left\lfloor\frac{A+C+2}3\right\rfloor,\qquad
+         j=\left\lfloor\frac{B+1-C}3\right\rfloor .
+\]
+将 $A=B+C$ 或 $B+C+1$ 代入，按除以 $3$ 的余数检查，得到 $2i+j\in[A,A+1]$、$i+2j\in[B,B+1]$ 和 $i-j\in[C,C+1]$。三个线性式的取整误差都不超过 $1$。
+
+\lead{把坐标误差换成距离}设 $a,b$ 为真格坐标减去 $i,j$。计入方向误差后，$|2a+b|,|a+2b|,|a-b|$ 都至多为 $h=1.0003$。它们约束的是正六边形，内切圆半径为 $h$，外接圆半径为 $2h/\sqrt3$。所以
+\[
+  \norm{v_0-c}=\frac{\norm{\Phi(a,b)}}L
+       \le\frac{2h}{\sqrt3\,L}\le\frac{148}{128L},
+       \qquad c=\Phi(i/L,j/L).
+\]
+\note{原来逐坐标舍入采用 $223/(128L)$。把常数降到 $148$ 后，相同的容许误差可以覆盖更宽的圆环，保留的不同积分代表点也随之减少。}
+
+\sectionpage{10}{把二维包络积分化成六个一维积分}{Wedges.lean\quad Slices.lean\quad RadialIntegral.lean}
+\lead{先加一}由于 $H_\delta\ge-1$，加一后整个被积函数非负。把每个点平移到最近格点的六边形区域内，再按六条边分成六个三角形。最近格点若不唯一，可用非负函数在所有相应三角形上的和取上界。这样不会因边界选择而低估面积。
+
+\lead{沿一条射线积分}把对应边的外法线转成横轴，并把 $c$ 同时转动。三角形里的点可写成
+\[
+  z=sF(t),\qquad F(t)=(1,t/\sqrt3),\qquad 0\le s\le1,\quad -1\le t\le1 .
+\]
+横截面换元给出面积元 $(s/\sqrt3)\dd s\dd t$。再除以基本域面积 $2\sqrt3$，每个三角形前面的系数就是 $1/6$。记第 $j$ 个三角形中的位移为 $c_j$，便有
+\[
+ E(c,\delta)+1\le\frac16\sum_{j=1}^6\int_{-1}^1 J_j(t)\dd t,\qquad
+ J_j(t)=\int_0^1 s\,[1+H_\delta(sF(t),c_j)]\dd s .
+\]
+\pic[.9]{wedge}{图 5\quad 左图的 $e$ 是射线与单位圆的交点。右图只标修正量的上界，取 $TG<1$ 的情形。下行是基本估计，上行加入截点 $R$ 后排除一段可能得分的区域。}
+
+\lead{平方变量使面积变成长度}写 $u=s^2$，则 $s\dd s=\dd u/2$。令
+\[
+ G(t)=\frac3{3+t^2},\qquad U(t)=\min(1,TG(t)).
+\]
+因为 $\norm{sF(t)}^2=u/G(t)$，可能得正分的部分只在 $G\le u\le U$，长度至多 $U-G$。其余部分的修正量非正。忽略负分便得到
+\[
+         J_j(t)\le\tfrac12+6(U-G)
+            \le\tfrac12+\min\{6(1-G),\tfrac8{25}G\}.
+\]
+这里 $6=12/2$，$8/25=6(T-1)$。下一步要同时缩短正分区间，并找回能够确定的负分。
+
+\sectionpage{11}{用距离的平方确定可扣分的区间}{Copies.lean\quad Panels.lean\quad Guard.lean\quad Exclusion.lean}
+把一个扇区内旋转后的位移仍记为 $c$。对格点 $k$ 写 $w=k-c$，$L_w(t)=2F(t)\cdot w$。平移前后距离平方之差恰好是
+\[
+          \norm{sF(t)-w}^2-\norm{sF(t)}^2=\norm w^2-sL_w(t).
+\]
+固定 $w$ 时，$L_w(t)$ 对 $t$ 是一次函数，这是用端点控制整段的关键。
+
+\lead{第一种证据，阻挡不可能发生}投影点是 $e=\sqrt G\,F(t)$。若某个格点满足 $\sqrt G\,L_w(t)\ge\norm w^2+2\delta$，则
+\[
+                 \norm{e-w}^2\le1-2\delta<(1-\delta)^2 .
+\]
+因此 $g(e+c)+\delta<1$，正分被排除，$J_j(t)\le1/2$。把原条件写成一次函数大于凸函数 $(\norm w^2+2\delta)\sqrt{1+t^2/3}$，检查区间两端即足够。
+
+\lead{第二种证据，第二点一定更远}令 $M(t)\ge1$ 在当前子区间上仿射。对每个候选格点，要求以下两种关系中至少有一种在整段成立。
+\[
+ L_w(t)\le-4\delta\quad\text{或}\quad
+ D_w=\norm w^2-\tfrac{12}5\delta\ge0,\qquad L_w(t)\le M(t)D_w .
+\]
+在 $G<s^2\le M^{-2}$ 时，第一种关系由 $s>0.6$ 给出 $-sL_w(t)>2.4\delta$。第二种用 $sM\le1$ 也给出 $\norm w^2-sL_w(t)\ge2.4\delta$。而 $\norm{sF(t)}\le2/\sqrt3$、$\delta\le1/20$，故 $2.4\delta>2\delta\norm{sF(t)}+\delta^2$，第二点距离严格超过第一点加 $\delta$。
+
+\lead{为什么只看八个格点}约化后 $\norm c\le1.2$。把格点写为 $(a,\sqrt3 b)$，整数 $a,b$ 同奇偶。逐项检查只需 $-1\le a\le3$ 且 $-1\le b\le1$，共有八项。写 $w=(x,\sqrt3 y)$，其余格点满足 $|x-1|\ge1.8$ 或 $|y|\ge1.3$。配方可得
+\[
+ (x-1)^2+3(|y|-1/3)^2\ge4/3+0.12,\qquad
+ L_w(t)\le2(x+|y|)\le\norm w^2-2.4\delta.
+\]
+所以它们自动满足同样的距离排除条件。\code{Guard.lean} 及其引入的几何引理负责把这一论证对应到整数比较。
+
+\sectionpage{12}{把切片上界转成有理数运算}{Pade.lean\quad Pricing.lean\quad PaidCell.lean}
+\lead{先区分截点的两侧}令 $R=M^{-2}$。已知 $G<u\le R$ 时第二点严格更远。若 $R\le TG$，正分只可能出现在 $\max(G,R)<u\le U$，故
+\[
+                 J_j\le\tfrac12+6(U-R).
+\]
+若 $R\ge TG$，则 $U=TG\le R$。整个可能得正分的区间被排除，在 $U<u\le R$ 还能扣除一分，故 $J_j\le\tfrac12+\tfrac12(U-R)$。若两侧关系难以判定，使用第 10 页的基本估计。
+
+\lead{为什么只比较端点}对 $R\le TG$，等价条件为 $M(t)\ge\sqrt{(3+t^2)/(3T)}$，右侧凸，故只检查两端即可。反向比较时，代入 $t=(1-\lambda)a+\lambda b$，把 $3+t^2-3TM(t)^2$ 展成 $(1-\lambda)^2,2\lambda(1-\lambda),\lambda^2$ 的组合。两端及混合项的系数都非负即可。
+
+\lead{积分只剩两种}设 $M$ 在 $a,b$ 两端的值为 $m,n$。仿射函数倒数平方的积分为 $(b-a)/(mn)$，这一积分可以直接算出。因 $M$ 为一次函数，$M(t)=m+(t-a)M'(t)$，从而
+\[
+ \frac{\dd}{\dd t}\left(\frac{t-a}{mM(t)}\right)
+  =\frac{M(t)-(t-a)M'(t)}{mM(t)^2}=\frac{1}{M(t)^2}.
+\]
+把 $a,b$ 代入原函数就得到上式。另一方面，$\int U\le\min\{b-a,T\int G\}$。所以只需为 $\int_a^bG$ 找可靠上下界。
+
+\lead{以短有理式替代长展开}作代换 $z=(t-a)/(3+at)$。分母至少为 $2$，且 $3\dd t/(3+t^2)=3\dd z/(1+3z^2)$。记 $z_b=(b-a)/(3+ab)$，得到
+\[
+ \frac{3z_b}{1+z_b^2}\le\int_a^b G(t)\dd t
+     \le\frac{3z_b(5+4z_b^2)}{5+9z_b^2}.
+\]
+这是因为两端的有理式在 $0$ 处同为零，其导数减去 $3/(1+3z^2)$ 分别是
+\[
+ \frac{-12z^4}{(1+3z^2)(1+z^2)^2},\qquad
+ \frac{324z^6}{(1+3z^2)(5+9z^2)^2}.
+\]
+第一项非正，第二项非负，积分就得到上述夹逼。端点有理时，全过程只需要整数乘法、比较和向外取整。
+
+\sectionpage{13}{证书怎样覆盖全部圆环}{Binary.lean\quad Rows.lean\quad TableSound.lean\quad MassSound.lean\quad Ledger.lean}
+\lead{第一层，检查代表点}把第 12 页的区间端点 $t$ 编码成整数 $P(1+t)$，其中 $P=2\,621\,440$。每个扇区先读长度，再读相继的右端点和所选估计方法。必须从 $0$ 连续走到 $2P$，顺序、端点或估计无效时给出保守高价。各段的整数价格乘以长度后相加，六个扇区一起向上取整。
+
+记 $S_0=10^7$。核心引理 \code{Fast.pay\_sound} 对任意证书串都给出
+\[
+           1+E(c,\delta)\le \operatorname{pay}(c,\delta)/S_0.
+\]
+表中存的整数 $w$ 要满足 $\operatorname{pay}\le w$。空项使用有几何证明的保守上界。把地址约化到 $0\le j\le i,\ 2i+j\le L$ 后，一个积分可以被多次调用。
+
+\lead{第二层，检查一个圆环}由 $E\le w/S_0-1$，要证明角平均不超过 $m/S_0$，只需检查
+\[
+                    \sum_{k=0}^{2K-1}w_k\le2K(S_0+m).
+\]
+三类半径对应 $m=134500,193300,173700$。每个 $w_k$ 的地址由方向整数和六边形取整得到。合并相邻块时，下一个圆环的编号也在证明的类型中。
+
+\begin{center}\small
+\begin{tabular}{rrrrr}
+\toprule
+$L$ & 分段数 & 圆环数 & 代表点数 & 角度求和项\\
+\midrule
+$1\,216$ & 18 & $4\,864$ & $123\,830$ & $5\,762\,156$\\
+$2\,560$ & 2 & 19 & $15\,536$ & $39\,270$\\
+$34\,200$ & 1 & 10 & $23\,972$ & $24\,020$\\
+$832$ & 9 & $2\,344$ & $58\,102$ & $3\,791\,964$\\
+$912$ & 18 & $6\,479$ & $69\,769$ & $16\,454\,302$\\
+\midrule
+合计 & 48 & $13\,716$ & $291\,209$ & $26\,071\,712$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\lead{第三层，检查连续覆盖}把各段按实际半径从小到大排列，核验前后接合、端点归属和目标值。再接上第 7 页的小距离界，得到 \code{Fast.all\_radii}。外部程序负责提出数据。Lean 用 \code{decide +kernel} 验算布尔表达式，并用已证明的引理把布尔结果转回实数不等式。
+
+\sectionpage{14}{只取一个二点交集，改进期望界}{Discount.lean\quad Deep.rows\quad Align.lean\quad Deep.aligned}
+第 5 页已经证明存在性。现在进一步估计随机选取角度和平移的成功率。先设点互异、直径至多 $48$，令 $2\le n\le13$，$m=n-1$。
+
+\lead{把分数截到刚好够用}当 $S\ge m$ 时，多出的分数不会改变判定。定义 $S_*=\min(S,m)$。高分样本满足 $S_*=m$，其余样本有 $S_*\ge0$。因此
+\[
+  m\ind_{\{S\ge m\}}\le S_*,\qquad
+  \PP(S<m)\ge 1-\frac{\EE S_*}{m}.
+\]
+若 $S<m$，角度必然好。要提高这个概率下界，只需证明截去的平均分数足够大。
+
+\lead{两点同时远离格点}设 $n=13$。对一个固定点对，记 $H=\{g_i^2>T,\ g_j^2>T\}$。沿用第 2 页的阈值 $T=79/75$。在 $H$ 上，最大的两个格距都超过 $\sqrt T$。按格距从大到小排列，第一行对其余十二点各得一分。第二行对排在后面的十一点也各得一分。并列不影响下界。故 $S\ge23$，从而 $S_*\le S-11\ind_H$。
+
+\pic[.97]{double}{左图只标出保证得分的项，行列编号按格距重新排列。右图的六段橙弧对应六个长度为 $2$ 的格向量，每段占整圈的 $1/72$。}
+
+\lead{挑一对容易同时漏掉的点}若存在临界点对，固定其中一对。其距离 $r\in[63/32,65/32]$。在上述六个方向两侧各留 $1/144$ 圈，共占 $1/12$。在这些角度内，旋转后的位移 $v$ 与对应格向量 $k$ 夹角满足 $|\theta|<0.044$。由 $2(1-\cos\theta)\le\theta^2$，
+\[
+ \norm{v-k}^2=(r-2)^2+4r(1-\cos\theta)
+ \le(1/32)^2+2(65/32)(0.044)^2 <0.095^2 .
+\]
+所以只须把第二点减去 $k$，两点就相距不到 $0.095$，而各自格距不变。
+
+\note{这一步和二阶容斥利用的是同一个事实，两个漏点事件会重叠。这里先给分数设上限，再从均值中扣除有保证的多计部分。下一页给出 $\PP(H)$ 的下界。}
+
+\sectionpage{15}{两个空隙给出同一对点的联合下界}{Disks.lean\quad Deep.lean\quad Align.lean\quad Discount.lean}
+\lead{找两个相隔足够远的空隙}取基本三角形的重心 $h=(1,\sqrt3/3)$。对于任意格点 $\ell=(2a+b,\sqrt3b)$，展开平方得到
+\[
+    \norm{h-\ell}^2=4/3+4(a^2+ab+b^2-a-b).
+\]
+括号内是整数。若它小于零，右边至多为 $4/3-4<0$，与左边非负矛盾。因此 $g(h)\ge\sqrt{4/3}>1.1547$。又因 $3h$ 是格点，$g(2h)=g(-h)=g(h)$。所以模格子后，以 $h,-h$ 为中心、半径为 $0.08$ 的两个小圆盘互不相交。
+
+\pic[.96]{holes}{左图中两个小圆盘的中心分别为 $h$ 和 $2h\equiv-h$。右图放大其中一个空隙，$z$ 是第一点 $x$ 与平移了格向量的第二点 $y-k$ 的中点。}
+
+\lead{把中点放入任一小圆盘}第 14 页给出两端到中点各不超过 $0.0475$。若中点模格子落在小圆盘内，两端的格距均至少为
+\[
+   1.1547-0.08-0.0475=1.0272>\sqrt{79/75}.
+\]
+这就保证 $H$ 发生。固定入选的角度，中点随平移均匀分布。两圆盘的总面积除以基本域面积，给出条件概率下界 $2\pi(0.08)^2/(2\sqrt3)>0.0116$。再乘角度占比 $1/12$，得 $\PP(H)\ge0.0116/12$。
+
+\lead{算截断后的平均分}有临界点对时，使用第 5 页的均值界和刚才的交集下界，
+\[
+ \frac{\EE S_*}{12}\le\frac{\EE S-11\PP(H)}{12}
+ <0.99454-\frac{11(0.0116)}{144}<0.99366.
+\]
+无临界点对时，每一对至多花费 $0.076176231$，故 $\EE S_*/12\le13(0.076176231)<0.99366$。点数更少时，第 5 页的 $0.94$ 已足够。
+
+\note{合并三种情形便得 $\PP(\text{好角度})\ge\PP(S<m)>0.00634$。这里只扣除一对点的交集贡献，避免多个交集重叠导致重复扣分。}
+
+\sectionpage{16}{投影后，再向内移动一点}{LowScore.lean\quad Exposure.lean\quad ArcBox.lean\quad Dangers.lean}
+第 15 页给出低分样本的概率下界。低分保证有一种合适的平移，但未必是实际抽到的平移。以下考虑两种要求，一种要求原样覆盖，另一种允许一次指定的修正。
+
+\lead{低分样本的几何性质}若 $S<m$ 但当前摆放仍漏点，选一个最远点 $i$。它一定满足 $1\le g_i\le\sqrt T<1.027$，否则一行就有 $m$ 分。投影到 $e$ 后，其他点必须全部严格覆盖，否则有一项为 $12$。这给出一次改动平移的机会。
+
+\lead{定义稳定方向}取 $\rho=0.9999999$。对于每个 $j\ne i$，记 $v=x_j-x_i$。若存在一个格点 $k$，写 $w=k-v$ 后有
+\[
+                  \norm{e-w}<1,\qquad \norm{\rho e-w}<\rho,
+\]
+则对所有 $\rho\le s\le1$ 都有 $\norm{se-w}<s$。事实上，$se-w$ 是两端向量的凸组合，三角不等式给出同样的长度上界。若对每个 $j$ 都能这样选，就称方向稳定。
+
+\lead{不稳定的方向有多窄}考虑 $\norm{e-w}<1$ 但 $\norm{\rho e-w}\ge\rho$ 的情况。此时 $0<\norm w<2$。沿 $w$ 方向和垂直方向取 $e$ 的分量 $u,v'$。平方展开两条不等式，消去常数项，得到
+\[
+                     \rho u\le\norm w/2<u .
+\]
+对同一个 $w$，两个这样的方向满足 $|\Delta u|\le10^{-7}$。由 $u^2+v'^2=1$，若横向分量同号，则 $|\Delta v'|^2\le|\Delta(v'^2)|\le2\cdot10^{-7}$。故两方向的欧氏距离至多为 $0.000448$。
+
+若 $\norm w\le1.75$，则 $u\le0.875/\rho$，从而 $|v'|\ge0.45$。同号时 $|v'_1+v'_2|\ge0.9$，将平方差除以该和，方向距离便可压到 $0.0000005$。
+
+\lead{候选格点只有四类}同一奇偶类的两个不同格点至少相距 $4$，不能都落在以 $v$ 为心的开半径 $2$ 圆盘中。共有四个奇偶类，按格坐标取整又能保证至少有一个格点满足 $\norm w\le1.75$，所以四个方向界中至少一个可以用更小的值。
+
+\lead{面积估计为何要区分远近}当 $\norm w$ 接近 $2$ 时，两个圆周几乎相切，横向误差只能控制到平方根量级。保证至少一个 $w$ 较短，就能让四项中的一项改用线性误差界。这是下一页常数够用的原因之一。
+
+\sectionpage{17}{未经修正的随机摆放也有正概率}{PrizeShift.lean\quad RadialTransfer.lean\quad Joint.lean\quad Rim.lean}
+\lead{先估计不稳定部分}对每个 $w$ 按横向分量正负分成两类。在一类内固定参考方向 $f$，令第 16 页的方向距离界为 $d$。所有方向在 $f$ 上的分量至少为 $1-d^2/2>0.9999$。垂直分量的取值区间含零且长度至多 $d$。把半径从 $1$ 放到 $1.027$，所得区域可装入宽 $0.0271$、高 $1.027d$ 的矩形。两类、四个格点的总面积至多为
+\[
+  2(0.0271)(1.027)\big(3\cdot0.000448+0.0000005\big)<0.000075 .
+\]
+每点至多有十二个对手。按基本域面积归一化后，损失至多 $12\cdot0.000075/(2\sqrt3)<0.00026$。十三点合计至多 $0.00338$。
+
+\pic[.82]{transfer}{图 6\quad 固定一组稳定方向，外环的漏盖区域与内环的成功区域具有同样的方向。为便于观察，示意图把两个圆环都加厚了。}
+
+\lead{再把稳定部分与成功区域比较}对相同的方向集，面积随半径平方缩放。外环 $[1,1.027)$ 和内环 $[\rho,1)$ 的面积之比至多为 $274000$，因为
+\[
+               1.027^2-1\le274000(1-\rho^2).
+\]
+内环中，首点距离为 $s$，其余点都严格小于 $s$。这个首点唯一，故不同首点的内环成功区域不会重复计数。令 $P$ 表示原始随机摆放全覆盖的概率。
+
+\lead{合在一起}低分事件要么原本成功，要么属于不稳定部分，要么在可与内环比较的稳定部分。按基本域平移平均，再对角度积分，得到
+\[
+             0.00634<\PP(S<m)\le P+0.00338+274000P .
+\]
+故 $P>(0.00634-0.00338)/274001>1.08\cdot10^{-8}$。若要求每点距离小于 $1-10^{-10}$，每点多损失的薄环概率至多 $2.4\cdot10^{-10}$，减去十三项后仍大于 $7.68\cdot10^{-9}$。
+
+\sectionpage{18}{允许一次修正，成功率下界接近千分之三}{RepairRisk.lean\quad RepairStep.lean\quad RepairChance.lean\quad RepairGroups.lean}
+\lead{直接利用低分的样本}沿用 $\rho=1-10^{-7}$。如果每个点的格距都不超过 $\rho$，就保留这次摆放。若有点漏盖，取最远点 $x_i$ 及其最近格点 $k$。令 $e=(x_i-k)/\norm{x_i-k}$，并将所有点同时移动
+\[
+                   \Delta=\rho e-(x_i-k).
+\]
+低分样本中，$\norm\Delta=g_i-\rho<0.027001$。若方向稳定，首点离 $k$ 的距离恰是 $\rho$，其余点的格距严格小于 $\rho$。到此便可直接接受，无需把外环面积除以内环面积。
+
+\lead{只扣除两种损失}第一种是第 17 页算过的不稳定方向，每个首点的面积至多 $12\cdot0.000075$。第二种是原本已全覆盖、但某个点的格距处于 $[\rho,1)$。每点的薄环面积 $\pi(1-\rho^2)<0.0000008$。两项一起除以 $2\sqrt3$，得到每点的损失至多 $0.0002602$。所以
+\[
+ \PP(\text{保留或修正成功})>0.00634-13(0.0002602)=0.0029574.
+\]
+这是一个可检验的事件。最远点和最近格点若有并列，只要其中一种选择满足条件即可。对所有可能的选择取可数并，事件仍可测。
+
+\lead{任意直径时怎样抽样}空集必然成功。其余情形沿用第 5 页的分组。先抽一个共用角度，再为各组独立抽平移，每组至多修正一次。选点数最多的组，大小记为 $k$。其余组都不超过十点。固定角度时，大小为 $j\le10$ 的组，由单点覆盖率大于 $0.906$ 和并集界，成功率至少为
+\[
+                 1-(0.094+0.0002602)j\ge(3/4)^j.
+\]
+最后一个不等式逐个检查 $j=0,\ldots,10$。给定角度时平移独立，故其余组的成功率乘积至少为 $(3/4)^{13-k}$。这个下界与角度无关，可以先提出去，再平均最大组的成功率。
+
+若 $k=13$，直接使用上面的结论。若 $k=11,12$，由第 5 页的 $0.94$ 得最大组的成功率大于 $0.056$，再乘 $(3/4)^2$ 仍足够。若 $k\le10$，整体至少为 $(3/4)^{13}$。三种情形都严格超过 $0.0029574$。
+
+\note{概率的含义\quad $0.00634$ 允许看过角度后另选平移，$1.08\cdot10^{-8}$ 要求抽到的摆放直接成功，$0.0029574$ 则允许每组做一次指定形式的修正。任意直径时，后两个实验均使用分组方案。}
+
+\lead{多次抽样}令 $p$ 为单轮成功率。独立重复 $m$ 轮，全部失败的概率是 $(1-p)^m$。因为 $1-p<0.9970426$，取 $m=4096$，先估 $0.9970426^{64}\le0.82734$，再取 $64$ 次方得失败率小于 $0.0000054$。见 \code{Repeat.lean}。
+
+\sectionpage{19}{从严格覆盖到八位小数的圆心}{RepairCover.lean\quad Rounded.lean\quad IntSpec.lean\quad Search.lean}
+\lead{先为圆盘留出统一间隙}把所有输入点除以 $a=1+5\cdot10^{-8}$，在缩小后的点集上分组并运行一次修正方案。每点选一个覆盖它的圆心。组内不同圆心距离至少为 $2$，跨组也如此。再把圆心乘回 $a$，原来的点集就满足
+\[
+       \text{不同圆心距离}\ge2a=2+10^{-7},\qquad
+       \text{点到所选圆心距离}\le a\rho<1-5\cdot10^{-8}.
+\]
+最后的严格性来自 $(1+\varepsilon)(1-2\varepsilon)=1-\varepsilon-2\varepsilon^2$。这一步对相距很远的分组同样有效。
+
+\lead{再把每个圆心取整}取 $N=10^8$。把圆心两个坐标各自四舍五入到 $1/N$ 的整数倍。单个坐标误差至多 $1/(2N)$，故圆心总位移至多 $1/N$。一个点的覆盖距离最多增加一次该误差，两个圆心的间距最多损失两次。由此得到
+\note{即使输入坐标是任意实数，仍可选取八位小数的圆心，使每点离所选圆心小于 $1-4/N$，不同圆心相距至少 $2+8/N$。}
+
+\lead{有理输入只需检查整数}把输入写成 $p_i/d$，$d$ 为共同的正整数分母，$p_i$ 是二维整数向量。用 $c_i/N$ 表示给第 $i$ 点分配的圆心。对覆盖不等式乘以正数 $Nd$，对间距不等式乘以 $N$，再平方，得到
+\[
+\begin{aligned}
+ \norm{Np_i-dc_i}^2 &< ((N-4)d)^2 ,\\
+ c_i\ne c_j\quad&\Longrightarrow\quad
+       \norm{c_i-c_j}^2\ge(2N+8)^2 .
+\end{aligned}
+\]
+同一个圆心可以重复使用。\code{Witness.check\_iff} 证明了整数检查与上述实数几何要求等价。
+
+\lead{为什么一定能找到整数证书}每个坐标都在以 $\lfloor Np/d\rfloor$ 为中心、半宽 $N$ 的整数区间内。逐坐标编码，每个方向只需 $2N+1$ 种选择。\code{Witness.solve} 先验候选，再试直接取整，最后才穷举。最坏界 $(2N+1)^{2n}$ 极大，实际应用应先给候选。终止与正确性由 Lean 验证。
+
+\note{例子\quad 两点为 $(0,0)$、$(2,0)$ 时，直接把点当圆心会相切。把圆心的横坐标分别改为 $-5/N$、$2+5/N$，点到圆心只有 $5/N$，间距增为 $2+10/N$。代入两条整数不等式即可验算。}
+
+\sectionpage{20}{把一次角度估计细分为四档}{Many/Angles.lean\quad Four.lower\_le\quad Four.lower\_mean\quad Four.both}
+第 14 至 15 页只选了一对点。现在考虑能否同时利用多对点。先提高单对点的联合概率下界，沿用事件 $H$，两个点的格距平方都大于 $T$。
+
+\lead{方向越接近，能用的小圆盘越大}设临界点对的旋转位移 $v$ 离某格向量至多 $2d$。两端离修正后的中点各至多 $d$。取 $R+d=0.128$，把第 15 页的两个小圆盘半径改为 $R$。中点落在任一盘中时，两端格距均至少为 $1.1547-0.128=1.0267>\sqrt T$。固定该角度后，$H$ 的条件概率至少为 $2\pi R^2/(2\sqrt3)>1.81R^2$。
+
+若偏离最短格向量方向至多 $w$ 圈，第 14 页的余弦公式给出
+\[
+     \norm{v-k}^2\le (1/32)^2+(65/16)(6.284w)^2 .
+\]
+下表各行都使右边不超过 $(2d)^2$。把 $1.81R^2$ 向下取至小数点后四位，得到第四列。第五列为本行与下一行的下界之差，最外档之外只用零下界。
+
+\begin{center}\small
+\begin{tabular}{rrrrr}
+\toprule
+半宽 $w$ & 距离 $2d$ & 半径 $R$ & 条件概率下界 & 增量\\
+\midrule
+0.003 & 0.050 & 0.103 & 0.0192 & 0.0059\\
+0.006 & 0.084 & 0.086 & 0.0133 & 0.0050\\
+0.009 & 0.120 & 0.068 & 0.0083 & 0.0038\\
+0.012 & 0.156 & 0.050 & 0.0045 & 0.0045\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\pic[.9]{windows}{横坐标为偏离最近格向量方向的圈数。每段高度是有保证的条件概率下界。将阶梯拆成四个重叠矩形时，矩形高度取最右列的增量。}
+
+\lead{按增量累加}六个方向的左右两侧总占比为 $12w$。最内档会同时落入其余三档，故按增量计，最内档总计正好 $0.0192$。对角度平均得到
+\[
+ \PP(H)\ge 12\big(0.003(0.0059)+0.006(0.0050)+0.009(0.0038)+0.012(0.0045)\big)
+ =0.0016308 .
+\]
+
+\sectionpage{21}{多个交集同时发生，怎样避免重复扣分}{Many/Counting.lean\quad Many.surplus\quad Many.simultaneous\quad Many.refund}
+设 $n=13$。把格距平方大于 $T$ 的点称作深处点。抽样之前，对每个有临界邻点的顶点固定选择一个临界邻点。可以互选，也可以选到同一个邻点。令 $A$ 为作出选择的顶点数。抽样之后，若某顶点与它选的邻点都在深处，就给该顶点做一个标记。每个顶点至多得到一个标记。
+
+\lead{从标记数回到总分}记标记数为 $J$，深处点数为 $k$。想证明
+\[
+                   S_*\,+\,5J\ \le\ S.
+\]
+$J=0$ 时由 $S_*=\min(S,12)$ 直接得到。若 $J>0$，则 $2\le k\le13$ 且 $J\le k$。对每个至少含一个深处点的无序点对，从格距较大的一端向较小的一端至少计一分。两端并列也成立。两端都深的有 $\binom{k}{2}$ 对，仅一端深的有 $k(13-k)$ 对。于是
+\[
+                 S\ \ge\ k(13-k)+\binom{k}{2}=\frac{k(25-k)}2.
+\]
+
+\pic[.95]{many}{左图只画前四点的选择。四点在深处，前三个得到标记。右图每格表示一个无序点对。橙色六对两端都深，绿色三十六对仅一端深。总分至少为 $42$，可扣去至少 $30$ 分。}
+
+\lead{为什么五分总是安全}把刚得到的下界代入，整理为
+\[
+  S-12-5k\ \ge\ \frac{(k-2)(13-k)+2}2\ \ge\ 1 .
+\]
+又因 $S_*\le12$ 且 $5J\le5k$，逐样本的扣分不等式成立。
+
+\lead{只用期望的可加性}每个作了选择的顶点被标记的概率至少为 $0.0016308$，所以 $\EE J\ge0.0016308 A$。代入上式，得到
+\[
+                   \EE S_*+0.008154A\ \le\ \EE S .
+\]
+\note{即使多个标记总在同一批样本中出现，上面的计数仍然有效。乘以 $5$ 的是标记数，每个顶点只贡献一次。}
+
+\sectionpage{22}{把逐行余量和多个点对合起来}{Many/Counting.lean\quad Many/Groups.lean\quad Many/Main.lean}
+\lead{没有临界邻点的行怎么办}沿用第 4 页的记号。取 $b\le2$ 使每行都有 $m_i\ge b$。当 $d_i>0$，照用原来的行估计。若 $d_i=0$，左边为零，可以把右边 $m_i$ 降为 $m_i-b$。这样的行恰有 $13-A$ 行。相加并配对互为倒数的比值，得
+\[
+                    3D\le 2M-2b(13-A).
+\]
+在第 5 页的分数上界中代入它，再使用第 21 页的扣分结果，便有
+\[
+\begin{aligned}
+ \EE S_* &\le11.934452036 -0.00392 b(13-A)-0.008154 A\\
+          &\le11.934452036 -0.00392\cdot13 b .
+\end{aligned}
+\]
+最后一步因为 $0.00392b\le0.00784<0.008154$，含 $A$ 的项非正。
+
+\lead{两种下界}每行包括自身，总能取 $b=1$。若每点另有距离小于 $4$ 的邻点，可取 $b=2$。用 $1-\EE S_*/12$ 得低分概率的下界 $L$。代入第 17、18 页的估计，
+\[
+  P_{\rm direct}>\frac{L-0.00338}{274001},\qquad
+  P_{\rm repair}>L-0.0033826.
+\]
+\begin{center}\small
+\begin{tabular}{lrrr}\toprule
+十三点，直径至多 $48$ & 低分下界 $L$ & 原样成功率下界 & 修正通过率下界\\
+\midrule
+只计自身，$b=1$ & $0.00970899$ & $2.309\cdot10^{-8}$ & $0.00632639$\\
+另有近邻，$b=2$ & $0.0139556$ & $3.859\cdot10^{-8}$ & $0.010573$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\lead{任意直径}修正实验仍先缩小输入，再以小于 $4$ 的距离连边分组。若十三点在同一连通分量，每点必有近邻，适用第二行。若最大组有十一或十二点，第 18 页给出的乘积下界为 $0.056(3/4)^2$。其余情形至少为 $(3/4)^{13}$。三种情形全部严格超过 $0.010573$。通过后按第 19 页恢复比例，得到带间隙的平面覆盖。
+
+\lead{独立重复}单轮失败率小于 $0.989427$。先验算 $0.989427^{64}\le0.50648$，再取 $16$ 次和 $64$ 次方，得 $1024$ 轮均失败的概率小于 $0.0000188$，$4096$ 轮均失败的概率小于 $13/10^{20}$。见 \code{Many.repeated}。
+
+\note{\code{Many.plane} 从上述多点修正推出实平面定理。它与第 5 页的证明共用同一套积分证书。两条证明分别检查，均不依赖原先的 \code{TableBounds}。}
+
+\sectionpage{23}{怎样独立复核证明}{Inaba13.lean\quad QuickCheck.lean\quad Audit.lean\quad Replay.lean}
+\lead{从主定理的类型读起}在 \code{Inaba13.lean} 里找到 \code{thirteen\_plane}。\par
+这条定理的唯一输入为 $p:\mathrm{Fin}\,13\to\RR^2$。结论中的 \code{Metric.closedBall} 要求闭圆盘两两不交，最后一行要求每点到所选圆心的距离严格小于 $1$。定量版本 \code{cover\_plane} 还给出了第 19 页取整前的间隙。
+
+\lead{检查数值前提有没有消失}旧入口 \code{thirteen\_of\_table} 依然需要原来八行表格的假设。新证明重新分配了各类点对的上界，因此可以直接使用
+\[
+ \texttt{Fast.all\_radii}\ \longrightarrow\
+ \texttt{Wide.cover}\ \longrightarrow\
+ \texttt{cover\_le\_thirteen}\ \longrightarrow\
+ \texttt{thirteen}.
+\]
+箭头表示前一项为后一项提供证明。第一项是 \code{Ledger.lean} 中证明的定理，无需由调用者提供数值界。第 4 页的计数关系正是放宽较远距离积分限额的依据。
+
+\lead{小规模复核}仅有 Lean 4.24.0 时，可用 \code{lean Mini.lean} 检查一组整数计算。用 \mbox{\code{bash fetch.sh}} 取得数学库，再运行 \mbox{\code{bash quick.sh}}。它验证一个完整圆环 $1/16\le r\le77/1216$，并验证三种篡改都被拒绝，包括少报一个计价单位、改动一个方向位和把上界置零。
+
+\lead{全量复核}运行 \code{LEAN\_NUM\_THREADS=1 bash verify.sh}。这会构建基础工程。\par
+随后运行的 \code{Audit.lean} 同时列出类型和公理依赖，若检测到允许名单以外的公理会报错。带未证假设的蕴含式也可能只依赖标准公理，所以还要检查类型。\par
+\code{Dependencies.lean} 追踪证明项中的图论界、双点交集估计和 $329$ 个数值模块。
+
+\code{Replay.lean} 先读出证明项，再建立一个只导入外部依赖的新环境。它按依赖次序把本项目每个声明送回 Lean 内核，拒绝新公理、占位证明和不安全声明，并检查主定理确实出现在新环境里。外部依赖包括 Mathlib，本次重放范围是基础工程。
+
+\lead{加强版}运行 \code{bash higher.sh}。它重新编译第 20 至 22 页对应的四个模块，检查九个结论并重放这些声明。入口是 \code{Inaba13.Many.plane}。
+
+\note{外部程序的角色是寻找证书。删掉生成器，保留随附的 Lean 证书，仍然能复核定理。研究者可另用 \par\smallskip\code{bash certificates/fast/regenerate.sh}\par\smallskip 检查能否逐字节生成同一套证书。}
+\end{document}

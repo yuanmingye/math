@@ -1,0 +1,572 @@
+Replay segment (0, 12] of 451. Exact preceding module list confirmed.
+Previous 0 declaration entries compared with proof inputs.
+[1/451] Inaba13.Lattice (29 declarations, 5 s)
+[2/451] Inaba13.Split (14 declarations, 5 s)
+[3/451] Inaba13.ComponentPlan (20 declarations, 5 s)
+[4/451] Inaba13.Graph (28 declarations, 5 s)
+[5/451] Inaba13.Score (18 declarations, 5 s)
+[6/451] Inaba13.Average (31 declarations, 5 s)
+[7/451] Inaba13.Reduction (13 declarations, 5 s)
+[8/451] Inaba13.Trapezoid (11 declarations, 5 s)
+[9/451] Inaba13.Table (13 declarations, 6 s)
+[10/451] Inaba13.Base (22 declarations, 6 s)
+[11/451] Inaba13.Strip (19 declarations, 6 s)
+[12/451] Inaba13.TinyGeometry (13 declarations, 6 s)
+Segment OK (0, 12]: 12 modules, 231 declarations.
+Replay segment (12, 120] of 451. Exact preceding module list confirmed.
+Previous 231 declaration entries compared with proof inputs.
+[13/451] Inaba13.Correction (16 declarations, 5 s)
+[14/451] Inaba13.Envelope (11 declarations, 5 s)
+[15/451] Inaba13.Mesh (14 declarations, 5 s)
+[16/451] Inaba13.Certificate (12 declarations, 5 s)
+[17/451] Inaba13.Periodize (24 declarations, 5 s)
+[18/451] Inaba13.Planar (21 declarations, 5 s)
+[19/451] Inaba13.ArcBox (20 declarations, 5 s)
+[20/451] Inaba13.Rounding (20 declarations, 5 s)
+[21/451] Inaba13.Dangers (14 declarations, 5 s)
+[22/451] Inaba13.RadialTransfer (18 declarations, 6 s)
+[23/451] Inaba13.Exposure (17 declarations, 6 s)
+[24/451] Inaba13.Potential (15 declarations, 6 s)
+[25/451] Inaba13.PrizeShift (10 declarations, 6 s)
+[26/451] Inaba13.LowScore (9 declarations, 6 s)
+[27/451] Inaba13.Disks (12 declarations, 6 s)
+[28/451] Inaba13.Deep (20 declarations, 6 s)
+[29/451] Inaba13.Symmetry (26 declarations, 6 s)
+[30/451] Inaba13.Sector (15 declarations, 6 s)
+[31/451] Inaba13.Taylor (30 declarations, 6 s)
+[32/451] Inaba13.Grid (26 declarations, 6 s)
+[33/451] Inaba13.Canonical (32 declarations, 7 s)
+[34/451] Inaba13.Six (24 declarations, 7 s)
+[35/451] Inaba13.Diagonal (24 declarations, 7 s)
+[36/451] Inaba13.Sides (17 declarations, 7 s)
+[37/451] Inaba13.Vertices (24 declarations, 7 s)
+[38/451] Inaba13.Paired (15 declarations, 8 s)
+[39/451] Inaba13.ShortRings (7 declarations, 8 s)
+[40/451] Inaba13.Lookup (9 declarations, 8 s)
+[41/451] Inaba13.StrideGeometry (39 declarations, 8 s)
+[42/451] Inaba13.Align (8 declarations, 8 s)
+[43/451] Inaba13.FineBase (23 declarations, 12 s)
+[44/451] Inaba13.Neighbors (45 declarations, 13 s)
+[45/451] Inaba13.Discount (14 declarations, 13 s)
+[46/451] Inaba13.Probability (6 declarations, 13 s)
+[47/451] Inaba13.Joint (13 declarations, 13 s)
+[48/451] Inaba13.Repetitions (5 declarations, 13 s)
+[49/451] Inaba13.Rim (21 declarations, 13 s)
+[50/451] Inaba13.MarginProbability (5 declarations, 13 s)
+[51/451] Inaba13.OnePoint (3 declarations, 13 s)
+[52/451] Inaba13.LocalChance (23 declarations, 13 s)
+[53/451] Inaba13.GroupLaw (15 declarations, 13 s)
+[54/451] Inaba13.Coupling (6 declarations, 13 s)
+[55/451] Inaba13.Drawing (16 declarations, 13 s)
+[56/451] Inaba13.MarginCover (13 declarations, 13 s)
+[57/451] Inaba13.Witness (5 declarations, 13 s)
+[58/451] Inaba13.IntSpec (22 declarations, 13 s)
+[59/451] Inaba13.Candidate (21 declarations, 13 s)
+[60/451] Inaba13.RepairRisk (16 declarations, 13 s)
+[61/451] Inaba13.RepairStep (9 declarations, 14 s)
+[62/451] Inaba13.RepairChance (11 declarations, 14 s)
+[63/451] Inaba13.RepairGroups (11 declarations, 14 s)
+[64/451] Inaba13.RepairCover (20 declarations, 14 s)
+[65/451] Inaba13.Rounded (7 declarations, 14 s)
+[66/451] Inaba13.Search (9 declarations, 14 s)
+[67/451] Inaba13.Repeat (17 declarations, 14 s)
+[68/451] Inaba13.ConeCheck (111 declarations, 14 s)
+[69/451] Inaba13.ConeData (495 declarations, 116 s)
+[70/451] Inaba13.Wedges (20 declarations, 116 s)
+[71/451] Inaba13.Slices (22 declarations, 116 s)
+[72/451] Inaba13.RayGeometry (24 declarations, 116 s)
+[73/451] Inaba13.RadialIntegral (32 declarations, 116 s)
+[74/451] Inaba13.Copies (16 declarations, 116 s)
+[75/451] Inaba13.Primitive (17 declarations, 116 s)
+[76/451] Inaba13.Panels (24 declarations, 117 s)
+[77/451] Inaba13.Partition (24 declarations, 117 s)
+[78/451] Inaba13.Midpoint (7 declarations, 117 s)
+[79/451] Inaba13.Window (21 declarations, 117 s)
+[80/451] Inaba13.ConeIntegral (23 declarations, 117 s)
+[81/451] Inaba13.ConeRates (20 declarations, 117 s)
+[82/451] Inaba13.ConeFrame (45 declarations, 117 s)
+[83/451] Inaba13.ConeExclude (14 declarations, 117 s)
+[84/451] Inaba13.ConeSides (13 declarations, 118 s)
+[85/451] Inaba13.ConePanels (9 declarations, 118 s)
+[86/451] Inaba13.ConeRow (12 declarations, 118 s)
+[87/451] Inaba13.ConeBound (22 declarations, 118 s)
+[88/451] Inaba13.ConeResult (12 declarations, 118 s)
+[89/451] Inaba13.StrideFold (23 declarations, 118 s)
+[90/451] Inaba13.StrideSector (16 declarations, 118 s)
+[91/451] Inaba13.StrideLookup (19 declarations, 118 s)
+[92/451] Inaba13.StridePlan (37 declarations, 118 s)
+[93/451] Inaba13.Reduced (8 declarations, 118 s)
+[94/451] Inaba13.StrideMass (14 declarations, 118 s)
+[95/451] Inaba13.RatGeometry (50 declarations, 118 s)
+[96/451] Inaba13.RatPanels (79 declarations, 118 s)
+[97/451] Inaba13.RatCell (47 declarations, 118 s)
+[98/451] Inaba13.RatBook (26 declarations, 118 s)
+[99/451] Inaba13.RatExamples (13 declarations, 119 s)
+[100/451] Inaba13.Binary (81 declarations, 119 s)
+[101/451] Inaba13.Rows (30 declarations, 119 s)
+[102/451] Inaba13.Pade (30 declarations, 119 s)
+[103/451] Inaba13.Scaling (60 declarations, 119 s)
+[104/451] Inaba13.Blend (20 declarations, 119 s)
+[105/451] Inaba13.Pricing (29 declarations, 119 s)
+[106/451] Inaba13.Coordinates (68 declarations, 120 s)
+[107/451] Inaba13.Guard (29 declarations, 120 s)
+[108/451] Inaba13.Exclusion (10 declarations, 120 s)
+[109/451] Inaba13.Packed (15 declarations, 120 s)
+[110/451] Inaba13.PaidCell (36 declarations, 120 s)
+[111/451] Inaba13.TableSound (14 declarations, 120 s)
+[112/451] Inaba13.RayBits (13 declarations, 120 s)
+[113/451] Inaba13.MassTree (12 declarations, 120 s)
+[114/451] Inaba13.RaySound (40 declarations, 120 s)
+[115/451] Inaba13.HexRound (13 declarations, 121 s)
+[116/451] Inaba13.HexError (12 declarations, 121 s)
+[117/451] Inaba13.Addr (25 declarations, 121 s)
+[118/451] Inaba13.MassSound (12 declarations, 121 s)
+[119/451] Inaba13.Schedule (79 declarations, 121 s)
+[120/451] Inaba13.Closing (6 declarations, 121 s)
+Segment OK (12, 120]: 108 modules, 2854 declarations.
+Replay segment (120, 135] of 451. Exact preceding module list confirmed.
+Previous 3088 declaration entries compared with proof inputs.
+[121/451] Inaba13.Checks.W00s000 (410 declarations, 127 s)
+[122/451] Inaba13.Checks.W00s001 (174 declarations, 254 s)
+[123/451] Inaba13.Checks.W00s002 (242 declarations, 378 s)
+[124/451] Inaba13.Checks.W00s003 (226 declarations, 484 s)
+[125/451] Inaba13.Checks.W00s004 (198 declarations, 580 s)
+[126/451] Inaba13.Checks.W00s005 (178 declarations, 672 s)
+[127/451] Inaba13.Checks.W00s006 (166 declarations, 759 s)
+[128/451] Inaba13.Checks.W00s007 (154 declarations, 839 s)
+[129/451] Inaba13.Checks.W00s008 (182 declarations, 922 s)
+[130/451] Inaba13.Checks.W00s009 (206 declarations, 1002 s)
+[131/451] Inaba13.Checks.W00s010 (194 declarations, 1082 s)
+[132/451] Inaba13.Checks.W00s011 (186 declarations, 1166 s)
+[133/451] Inaba13.Checks.W00s012 (178 declarations, 1257 s)
+[134/451] Inaba13.Checks.W00s013 (170 declarations, 1346 s)
+[135/451] Inaba13.Checks.W00s014 (166 declarations, 1439 s)
+Segment OK (120, 135]: 15 modules, 3030 declarations.
+Replay segment (135, 150] of 451. Exact preceding module list confirmed.
+Previous 6118 declaration entries compared with proof inputs.
+[136/451] Inaba13.Checks.W00s015 (162 declarations, 104 s)
+[137/451] Inaba13.Checks.W00s016 (170 declarations, 192 s)
+[138/451] Inaba13.Checks.W00s017 (186 declarations, 284 s)
+[139/451] Inaba13.Checks.W00s018 (206 declarations, 370 s)
+[140/451] Inaba13.Checks.W00s019 (154 declarations, 450 s)
+[141/451] Inaba13.Checks.W00s020 (182 declarations, 523 s)
+[142/451] Inaba13.Checks.W00s021 (234 declarations, 583 s)
+[143/451] Inaba13.Checks.W00s022 (218 declarations, 623 s)
+[144/451] Inaba13.Checks.W00s023 (114 declarations, 624 s)
+[145/451] Inaba13.Checks.W00 (2 declarations, 624 s)
+[146/451] Inaba13.Checks.R54 (4 declarations, 624 s)
+[147/451] Inaba13.Checks.M00s000 (5 declarations, 630 s)
+[148/451] Inaba13.Checks.M00 (1 declarations, 630 s)
+[149/451] Inaba13.Checks.R108 (4 declarations, 631 s)
+[150/451] Inaba13.Checks.M01s000 (11 declarations, 647 s)
+Segment OK (135, 150]: 15 modules, 1653 declarations.
+Replay segment (150, 165] of 451. Exact preceding module list confirmed.
+Previous 7771 declaration entries compared with proof inputs.
+[151/451] Inaba13.Checks.M01 (1 declarations, 9 s)
+[152/451] Inaba13.Checks.R162 (4 declarations, 9 s)
+[153/451] Inaba13.Checks.M02s000 (15 declarations, 36 s)
+[154/451] Inaba13.Checks.M02 (1 declarations, 36 s)
+[155/451] Inaba13.Checks.R216 (4 declarations, 37 s)
+[156/451] Inaba13.Checks.M03s000 (19 declarations, 72 s)
+[157/451] Inaba13.Checks.M03 (1 declarations, 72 s)
+[158/451] Inaba13.Checks.R270 (4 declarations, 72 s)
+[159/451] Inaba13.Checks.M04s000 (23 declarations, 118 s)
+[160/451] Inaba13.Checks.M04 (1 declarations, 118 s)
+[161/451] Inaba13.Checks.R310 (4 declarations, 119 s)
+[162/451] Inaba13.Checks.M05s000 (21 declarations, 162 s)
+[163/451] Inaba13.Checks.M05 (1 declarations, 162 s)
+[164/451] Inaba13.Checks.R391 (4 declarations, 162 s)
+[165/451] Inaba13.Checks.M06s000 (33 declarations, 234 s)
+Segment OK (150, 165]: 15 modules, 136 declarations.
+Replay segment (165, 180] of 451. Exact preceding module list confirmed.
+Previous 7907 declaration entries compared with proof inputs.
+[166/451] Inaba13.Checks.M06s001 (19 declarations, 49 s)
+[167/451] Inaba13.Checks.M06 (1 declarations, 49 s)
+[168/451] Inaba13.Checks.R415 (4 declarations, 50 s)
+[169/451] Inaba13.Checks.M07s000 (17 declarations, 86 s)
+[170/451] Inaba13.Checks.M07 (1 declarations, 86 s)
+[171/451] Inaba13.Checks.R485 (4 declarations, 86 s)
+[172/451] Inaba13.Checks.M08s000 (33 declarations, 159 s)
+[173/451] Inaba13.Checks.M08s001 (23 declarations, 207 s)
+[174/451] Inaba13.Checks.M08 (1 declarations, 207 s)
+[175/451] Inaba13.Checks.R530 (4 declarations, 207 s)
+[176/451] Inaba13.Checks.M09s000 (33 declarations, 281 s)
+[177/451] Inaba13.Checks.M09s001 (7 declarations, 294 s)
+[178/451] Inaba13.Checks.M09 (1 declarations, 294 s)
+[179/451] Inaba13.Checks.R538 (4 declarations, 294 s)
+[180/451] Inaba13.Checks.M16s000 (9 declarations, 309 s)
+Segment OK (165, 180]: 15 modules, 161 declarations.
+Replay segment (180, 195] of 451. Exact preceding module list confirmed.
+Previous 8068 declaration entries compared with proof inputs.
+[181/451] Inaba13.Checks.M16 (1 declarations, 9 s)
+[182/451] Inaba13.Checks.W01s000 (1258 declarations, 106 s)
+[183/451] Inaba13.Checks.W01s001 (1374 declarations, 179 s)
+[184/451] Inaba13.Checks.W01s002 (1570 declarations, 244 s)
+[185/451] Inaba13.Checks.W01s003 (142 declarations, 252 s)
+[186/451] Inaba13.Checks.W01 (2 declarations, 252 s)
+[187/451] Inaba13.Checks.R1030 (4 declarations, 253 s)
+[188/451] Inaba13.Checks.M18s000 (3 declarations, 258 s)
+[189/451] Inaba13.Checks.M18 (1 declarations, 258 s)
+[190/451] Inaba13.Checks.W02s000 (6298 declarations, 309 s)
+[191/451] Inaba13.Checks.W02s001 (6866 declarations, 354 s)
+[192/451] Inaba13.Checks.W02s002 (7718 declarations, 400 s)
+[193/451] Inaba13.Checks.W02s003 (5970 declarations, 433 s)
+[194/451] Inaba13.Checks.W02s004 (8606 declarations, 456 s)
+[195/451] Inaba13.Checks.W02s005 (7998 declarations, 487 s)
+Segment OK (180, 195]: 15 modules, 47811 declarations.
+Replay segment (195, 210] of 451. Exact preceding module list confirmed.
+Previous 55879 declaration entries compared with proof inputs.
+[196/451] Inaba13.Checks.W02s006 (6066 declarations, 34 s)
+[197/451] Inaba13.Checks.W02 (2 declarations, 34 s)
+[198/451] Inaba13.Checks.R1201 (4 declarations, 35 s)
+[199/451] Inaba13.Checks.M20s000 (5 declarations, 45 s)
+[200/451] Inaba13.Checks.M20 (1 declarations, 45 s)
+[201/451] Inaba13.Checks.R1035 (4 declarations, 46 s)
+[202/451] Inaba13.Checks.M19s000 (7 declarations, 55 s)
+[203/451] Inaba13.Checks.M19 (1 declarations, 55 s)
+[204/451] Inaba13.Checks.R547 (4 declarations, 55 s)
+[205/451] Inaba13.Checks.M17s000 (7 declarations, 66 s)
+[206/451] Inaba13.Checks.M17 (1 declarations, 66 s)
+[207/451] Inaba13.Checks.R619 (4 declarations, 66 s)
+[208/451] Inaba13.Checks.M10s000 (31 declarations, 129 s)
+[209/451] Inaba13.Checks.M10s001 (31 declarations, 193 s)
+[210/451] Inaba13.Checks.M10s002 (7 declarations, 205 s)
+Segment OK (195, 210]: 15 modules, 6175 declarations.
+Replay segment (210, 225] of 451. Exact preceding module list confirmed.
+Previous 62054 declaration entries compared with proof inputs.
+[211/451] Inaba13.Checks.M10 (1 declarations, 8 s)
+[212/451] Inaba13.Checks.R700 (4 declarations, 8 s)
+[213/451] Inaba13.Checks.M11s000 (33 declarations, 68 s)
+[214/451] Inaba13.Checks.M11s001 (33 declarations, 127 s)
+[215/451] Inaba13.Checks.M11s002 (29 declarations, 175 s)
+[216/451] Inaba13.Checks.M11 (1 declarations, 175 s)
+[217/451] Inaba13.Checks.R781 (4 declarations, 175 s)
+[218/451] Inaba13.Checks.M12s000 (31 declarations, 234 s)
+[219/451] Inaba13.Checks.M12s001 (31 declarations, 293 s)
+[220/451] Inaba13.Checks.M12s002 (31 declarations, 355 s)
+[221/451] Inaba13.Checks.M12s003 (3 declarations, 358 s)
+[222/451] Inaba13.Checks.M12 (1 declarations, 358 s)
+[223/451] Inaba13.Checks.R888 (4 declarations, 359 s)
+[224/451] Inaba13.Checks.M13s000 (31 declarations, 420 s)
+[225/451] Inaba13.Checks.M13s001 (31 declarations, 486 s)
+Segment OK (210, 225]: 15 modules, 268 declarations.
+Replay segment (225, 240] of 451. Exact preceding module list confirmed.
+Previous 62322 declaration entries compared with proof inputs.
+[226/451] Inaba13.Checks.M13s002 (31 declarations, 74 s)
+[227/451] Inaba13.Checks.M13s003 (31 declarations, 144 s)
+[228/451] Inaba13.Checks.M13s004 (21 declarations, 186 s)
+[229/451] Inaba13.Checks.M13 (1 declarations, 186 s)
+[230/451] Inaba13.Checks.R996 (4 declarations, 187 s)
+[231/451] Inaba13.Checks.M14s000 (31 declarations, 250 s)
+[232/451] Inaba13.Checks.M14s001 (31 declarations, 316 s)
+[233/451] Inaba13.Checks.M14s002 (31 declarations, 380 s)
+[234/451] Inaba13.Checks.M14s003 (31 declarations, 444 s)
+[235/451] Inaba13.Checks.M14s004 (31 declarations, 507 s)
+[236/451] Inaba13.Checks.M14s005 (15 declarations, 535 s)
+[237/451] Inaba13.Checks.M14 (1 declarations, 535 s)
+[238/451] Inaba13.Checks.R1093 (4 declarations, 536 s)
+[239/451] Inaba13.Checks.M15s000 (35 declarations, 605 s)
+[240/451] Inaba13.Checks.M15s001 (35 declarations, 671 s)
+Segment OK (225, 240]: 15 modules, 333 declarations.
+Replay segment (240, 241] of 451. Exact preceding module list confirmed.
+Previous 62655 declaration entries compared with proof inputs.
+[241/451] Inaba13.Checks.M15s002 (35 declarations, 73 s)
+Segment OK (240, 241]: 1 modules, 35 declarations.
+Replay segment (241, 278] of 451. Exact preceding module list confirmed.
+Previous 62690 declaration entries compared with proof inputs.
+[242/451] Inaba13.Checks.M15s003 (35 declarations, 83 s)
+[243/451] Inaba13.Checks.M15s004 (35 declarations, 148 s)
+[244/451] Inaba13.Checks.M15s005 (9 declarations, 161 s)
+[245/451] Inaba13.Checks.M15 (1 declarations, 161 s)
+[246/451] Inaba13.Checks.W03s000 (410 declarations, 274 s)
+[247/451] Inaba13.Checks.W03s001 (174 declarations, 383 s)
+[248/451] Inaba13.Checks.W03s002 (242 declarations, 472 s)
+[249/451] Inaba13.Checks.W03s003 (226 declarations, 547 s)
+[250/451] Inaba13.Checks.W03s004 (198 declarations, 619 s)
+[251/451] Inaba13.Checks.W03s005 (178 declarations, 697 s)
+[252/451] Inaba13.Checks.W03s006 (166 declarations, 782 s)
+[253/451] Inaba13.Checks.W03s007 (162 declarations, 873 s)
+[254/451] Inaba13.Checks.W03s008 (194 declarations, 955 s)
+[255/451] Inaba13.Checks.W03s009 (230 declarations, 1028 s)
+[256/451] Inaba13.Checks.W03s010 (278 declarations, 1063 s)
+[257/451] Inaba13.Checks.W03 (2 declarations, 1063 s)
+[258/451] Inaba13.Checks.R460 (4 declarations, 1064 s)
+[259/451] Inaba13.Checks.M21s000 (31 declarations, 1124 s)
+[260/451] Inaba13.Checks.M21s001 (11 declarations, 1144 s)
+[261/451] Inaba13.Checks.M21 (1 declarations, 1144 s)
+[262/451] Inaba13.Checks.R506 (4 declarations, 1144 s)
+[263/451] Inaba13.Checks.M22s000 (25 declarations, 1195 s)
+[264/451] Inaba13.Checks.M22 (1 declarations, 1195 s)
+[265/451] Inaba13.Checks.R552 (4 declarations, 1196 s)
+[266/451] Inaba13.Checks.M23s000 (27 declarations, 1249 s)
+[267/451] Inaba13.Checks.M23 (1 declarations, 1249 s)
+[268/451] Inaba13.Checks.R644 (4 declarations, 1250 s)
+[269/451] Inaba13.Checks.M24s000 (33 declarations, 1312 s)
+[270/451] Inaba13.Checks.M24s001 (31 declarations, 1375 s)
+[271/451] Inaba13.Checks.M24 (1 declarations, 1375 s)
+[272/451] Inaba13.Checks.R736 (4 declarations, 1376 s)
+[273/451] Inaba13.Checks.M25s000 (33 declarations, 1444 s)
+[274/451] Inaba13.Checks.M25s001 (33 declarations, 1511 s)
+[275/451] Inaba13.Checks.M25s002 (7 declarations, 1522 s)
+[276/451] Inaba13.Checks.M25 (1 declarations, 1522 s)
+[277/451] Inaba13.Checks.R828 (4 declarations, 1523 s)
+[278/451] Inaba13.Checks.M26s000 (33 declarations, 1587 s)
+Segment OK (241, 278]: 37 modules, 2833 declarations.
+Replay segment (278, 293] of 451. Exact preceding module list confirmed.
+Previous 65523 declaration entries compared with proof inputs.
+[279/451] Inaba13.Checks.M26s001 (33 declarations, 79 s)
+[280/451] Inaba13.Checks.M26s002 (17 declarations, 111 s)
+[281/451] Inaba13.Checks.M26 (1 declarations, 111 s)
+[282/451] Inaba13.Checks.R920 (4 declarations, 112 s)
+[283/451] Inaba13.Checks.M27s000 (35 declarations, 179 s)
+[284/451] Inaba13.Checks.M27s001 (35 declarations, 245 s)
+[285/451] Inaba13.Checks.M27s002 (27 declarations, 294 s)
+[286/451] Inaba13.Checks.M27 (1 declarations, 294 s)
+[287/451] Inaba13.Checks.R1012 (4 declarations, 295 s)
+[288/451] Inaba13.Checks.M28s000 (31 declarations, 365 s)
+[289/451] Inaba13.Checks.M28s001 (31 declarations, 431 s)
+[290/451] Inaba13.Checks.M28s002 (31 declarations, 497 s)
+[291/451] Inaba13.Checks.M28s003 (5 declarations, 503 s)
+[292/451] Inaba13.Checks.M28 (1 declarations, 503 s)
+[293/451] Inaba13.Checks.R1150 (4 declarations, 504 s)
+Segment OK (278, 293]: 15 modules, 260 declarations.
+Replay segment (293, 308] of 451. Exact preceding module list confirmed.
+Previous 65783 declaration entries compared with proof inputs.
+[294/451] Inaba13.Checks.M29s000 (33 declarations, 72 s)
+[295/451] Inaba13.Checks.M29s001 (33 declarations, 135 s)
+[296/451] Inaba13.Checks.M29s002 (33 declarations, 198 s)
+[297/451] Inaba13.Checks.M29s003 (33 declarations, 262 s)
+[298/451] Inaba13.Checks.M29s004 (33 declarations, 326 s)
+[299/451] Inaba13.Checks.M29s005 (9 declarations, 339 s)
+[300/451] Inaba13.Checks.M29 (1 declarations, 339 s)
+[301/451] Inaba13.Checks.W04s000 (410 declarations, 459 s)
+[302/451] Inaba13.Checks.W04s001 (174 declarations, 578 s)
+[303/451] Inaba13.Checks.W04s002 (242 declarations, 675 s)
+[304/451] Inaba13.Checks.W04s003 (226 declarations, 757 s)
+[305/451] Inaba13.Checks.W04s004 (198 declarations, 832 s)
+[306/451] Inaba13.Checks.W04s005 (178 declarations, 904 s)
+[307/451] Inaba13.Checks.W04s006 (166 declarations, 982 s)
+[308/451] Inaba13.Checks.W04s007 (154 declarations, 1085 s)
+Segment OK (293, 308]: 15 modules, 1923 declarations.
+Replay segment (308, 323] of 451. Exact preceding module list confirmed.
+Previous 67706 declaration entries compared with proof inputs.
+[309/451] Inaba13.Checks.W04s008 (174 declarations, 110 s)
+[310/451] Inaba13.Checks.W04s009 (158 declarations, 193 s)
+[311/451] Inaba13.Checks.W04s010 (182 declarations, 269 s)
+[312/451] Inaba13.Checks.W04s011 (234 declarations, 331 s)
+[313/451] Inaba13.Checks.W04s012 (226 declarations, 363 s)
+[314/451] Inaba13.Checks.W04s013 (90 declarations, 365 s)
+[315/451] Inaba13.Checks.W04 (2 declarations, 365 s)
+[316/451] Inaba13.Checks.R569 (4 declarations, 365 s)
+[317/451] Inaba13.Checks.M30s000 (33 declarations, 425 s)
+[318/451] Inaba13.Checks.M30s001 (25 declarations, 468 s)
+[319/451] Inaba13.Checks.M30 (1 declarations, 468 s)
+[320/451] Inaba13.Checks.R651 (4 declarations, 468 s)
+[321/451] Inaba13.Checks.M31s000 (33 declarations, 531 s)
+[322/451] Inaba13.Checks.M31s001 (33 declarations, 596 s)
+[323/451] Inaba13.Checks.M31s002 (19 declarations, 631 s)
+Segment OK (308, 323]: 15 modules, 1218 declarations.
+Replay segment (323, 338] of 451. Exact preceding module list confirmed.
+Previous 68924 declaration entries compared with proof inputs.
+[324/451] Inaba13.Checks.M31 (1 declarations, 6 s)
+[325/451] Inaba13.Checks.R732 (4 declarations, 7 s)
+[326/451] Inaba13.Checks.M32s000 (33 declarations, 67 s)
+[327/451] Inaba13.Checks.M32s001 (33 declarations, 128 s)
+[328/451] Inaba13.Checks.M32s002 (29 declarations, 180 s)
+[329/451] Inaba13.Checks.M32 (1 declarations, 180 s)
+[330/451] Inaba13.Checks.R813 (4 declarations, 180 s)
+[331/451] Inaba13.Checks.M33s000 (33 declarations, 240 s)
+[332/451] Inaba13.Checks.M33s001 (33 declarations, 302 s)
+[333/451] Inaba13.Checks.M33s002 (33 declarations, 363 s)
+[334/451] Inaba13.Checks.M33s003 (11 declarations, 378 s)
+[335/451] Inaba13.Checks.M33 (1 declarations, 378 s)
+[336/451] Inaba13.Checks.R894 (4 declarations, 379 s)
+[337/451] Inaba13.Checks.M34s000 (35 declarations, 442 s)
+[338/451] Inaba13.Checks.M34s001 (35 declarations, 503 s)
+Segment OK (323, 338]: 15 modules, 290 declarations.
+Replay segment (338, 353] of 451. Exact preceding module list confirmed.
+Previous 69214 declaration entries compared with proof inputs.
+[339/451] Inaba13.Checks.M34s002 (35 declarations, 71 s)
+[340/451] Inaba13.Checks.M34s003 (21 declarations, 105 s)
+[341/451] Inaba13.Checks.M34 (1 declarations, 105 s)
+[342/451] Inaba13.Checks.R976 (4 declarations, 106 s)
+[343/451] Inaba13.Checks.M35s000 (33 declarations, 167 s)
+[344/451] Inaba13.Checks.M35s001 (33 declarations, 230 s)
+[345/451] Inaba13.Checks.M35s002 (33 declarations, 293 s)
+[346/451] Inaba13.Checks.M35s003 (27 declarations, 341 s)
+[347/451] Inaba13.Checks.M35 (1 declarations, 341 s)
+[348/451] Inaba13.Checks.R1057 (4 declarations, 342 s)
+[349/451] Inaba13.Checks.M36s000 (35 declarations, 401 s)
+[350/451] Inaba13.Checks.M36s001 (35 declarations, 462 s)
+[351/451] Inaba13.Checks.M36s002 (35 declarations, 525 s)
+[352/451] Inaba13.Checks.M36s003 (35 declarations, 584 s)
+[353/451] Inaba13.Checks.M36s004 (11 declarations, 604 s)
+Segment OK (338, 353]: 15 modules, 343 declarations.
+Replay segment (353, 368] of 451. Exact preceding module list confirmed.
+Previous 69557 declaration entries compared with proof inputs.
+[354/451] Inaba13.Checks.M36 (1 declarations, 10 s)
+[355/451] Inaba13.Checks.R1138 (4 declarations, 10 s)
+[356/451] Inaba13.Checks.M37s000 (33 declarations, 71 s)
+[357/451] Inaba13.Checks.M37s001 (33 declarations, 133 s)
+[358/451] Inaba13.Checks.M37s002 (33 declarations, 192 s)
+[359/451] Inaba13.Checks.M37s003 (33 declarations, 251 s)
+[360/451] Inaba13.Checks.M37s004 (19 declarations, 286 s)
+[361/451] Inaba13.Checks.M37 (1 declarations, 286 s)
+[362/451] Inaba13.Checks.R1219 (4 declarations, 287 s)
+[363/451] Inaba13.Checks.M38s000 (31 declarations, 352 s)
+[364/451] Inaba13.Checks.M38s001 (31 declarations, 414 s)
+[365/451] Inaba13.Checks.M38s002 (31 declarations, 480 s)
+[366/451] Inaba13.Checks.M38s003 (31 declarations, 545 s)
+[367/451] Inaba13.Checks.M38s004 (27 declarations, 603 s)
+[368/451] Inaba13.Checks.M38 (1 declarations, 603 s)
+Segment OK (353, 368]: 15 modules, 313 declarations.
+Replay segment (368, 383] of 451. Exact preceding module list confirmed.
+Previous 69870 declaration entries compared with proof inputs.
+[369/451] Inaba13.Checks.R1301 (4 declarations, 7 s)
+[370/451] Inaba13.Checks.M39s000 (37 declarations, 71 s)
+[371/451] Inaba13.Checks.M39s001 (37 declarations, 134 s)
+[372/451] Inaba13.Checks.M39s002 (37 declarations, 199 s)
+[373/451] Inaba13.Checks.M39s003 (37 declarations, 263 s)
+[374/451] Inaba13.Checks.M39s004 (37 declarations, 328 s)
+[375/451] Inaba13.Checks.M39s005 (5 declarations, 332 s)
+[376/451] Inaba13.Checks.M39 (1 declarations, 332 s)
+[377/451] Inaba13.Checks.R1382 (4 declarations, 333 s)
+[378/451] Inaba13.Checks.M40s000 (35 declarations, 398 s)
+[379/451] Inaba13.Checks.M40s001 (35 declarations, 466 s)
+[380/451] Inaba13.Checks.M40s002 (35 declarations, 530 s)
+[381/451] Inaba13.Checks.M40s003 (35 declarations, 596 s)
+[382/451] Inaba13.Checks.M40s004 (35 declarations, 663 s)
+[383/451] Inaba13.Checks.M40s005 (15 declarations, 686 s)
+Segment OK (368, 383]: 15 modules, 389 declarations.
+Replay segment (383, 398] of 451. Exact preceding module list confirmed.
+Previous 70259 declaration entries compared with proof inputs.
+[384/451] Inaba13.Checks.M40 (1 declarations, 8 s)
+[385/451] Inaba13.Checks.R1463 (4 declarations, 9 s)
+[386/451] Inaba13.Checks.M41s000 (33 declarations, 72 s)
+[387/451] Inaba13.Checks.M41s001 (33 declarations, 136 s)
+[388/451] Inaba13.Checks.M41s002 (33 declarations, 203 s)
+[389/451] Inaba13.Checks.M41s003 (33 declarations, 268 s)
+[390/451] Inaba13.Checks.M41s004 (33 declarations, 332 s)
+[391/451] Inaba13.Checks.M41s005 (25 declarations, 377 s)
+[392/451] Inaba13.Checks.M41 (1 declarations, 377 s)
+[393/451] Inaba13.Checks.R1545 (4 declarations, 378 s)
+[394/451] Inaba13.Checks.M42s000 (31 declarations, 446 s)
+[395/451] Inaba13.Checks.M42s001 (31 declarations, 519 s)
+[396/451] Inaba13.Checks.M42s002 (31 declarations, 586 s)
+[397/451] Inaba13.Checks.M42s003 (31 declarations, 649 s)
+[398/451] Inaba13.Checks.M42s004 (31 declarations, 718 s)
+Segment OK (383, 398]: 15 modules, 355 declarations.
+Replay segment (398, 408] of 451. Exact preceding module list confirmed.
+Previous 70614 declaration entries compared with proof inputs.
+[399/451] Inaba13.Checks.M42s005 (31 declarations, 72 s)
+[400/451] Inaba13.Checks.M42s006 (5 declarations, 77 s)
+[401/451] Inaba13.Checks.M42 (1 declarations, 77 s)
+[402/451] Inaba13.Checks.R1626 (4 declarations, 78 s)
+[403/451] Inaba13.Checks.M43s000 (39 declarations, 139 s)
+[404/451] Inaba13.Checks.M43s001 (39 declarations, 200 s)
+[405/451] Inaba13.Checks.M43s002 (39 declarations, 264 s)
+[406/451] Inaba13.Checks.M43s003 (39 declarations, 324 s)
+[407/451] Inaba13.Checks.M43s004 (39 declarations, 386 s)
+[408/451] Inaba13.Checks.M43s005 (39 declarations, 450 s)
+Segment OK (398, 408]: 10 modules, 275 declarations.
+Replay segment (408, 418] of 451. Exact preceding module list confirmed.
+Previous 70889 declaration entries compared with proof inputs.
+[409/451] Inaba13.Checks.M43s006 (17 declarations, 36 s)
+[410/451] Inaba13.Checks.M43 (1 declarations, 36 s)
+[411/451] Inaba13.Checks.R1707 (4 declarations, 37 s)
+[412/451] Inaba13.Checks.M44s000 (37 declarations, 100 s)
+[413/451] Inaba13.Checks.M44s001 (37 declarations, 165 s)
+[414/451] Inaba13.Checks.M44s002 (37 declarations, 228 s)
+[415/451] Inaba13.Checks.M44s003 (37 declarations, 289 s)
+[416/451] Inaba13.Checks.M44s004 (37 declarations, 353 s)
+[417/451] Inaba13.Checks.M44s005 (37 declarations, 418 s)
+[418/451] Inaba13.Checks.M44s006 (29 declarations, 468 s)
+Segment OK (408, 418]: 10 modules, 273 declarations.
+Replay segment (418, 428] of 451. Exact preceding module list confirmed.
+Previous 71162 declaration entries compared with proof inputs.
+[419/451] Inaba13.Checks.M44 (1 declarations, 9 s)
+[420/451] Inaba13.Checks.R1788 (4 declarations, 11 s)
+[421/451] Inaba13.Checks.M45s000 (35 declarations, 71 s)
+[422/451] Inaba13.Checks.M45s001 (35 declarations, 130 s)
+[423/451] Inaba13.Checks.M45s002 (35 declarations, 191 s)
+[424/451] Inaba13.Checks.M45s003 (35 declarations, 255 s)
+[425/451] Inaba13.Checks.M45s004 (35 declarations, 319 s)
+[426/451] Inaba13.Checks.M45s005 (35 declarations, 381 s)
+[427/451] Inaba13.Checks.M45s006 (35 declarations, 444 s)
+[428/451] Inaba13.Checks.M45s007 (7 declarations, 454 s)
+Segment OK (418, 428]: 10 modules, 257 declarations.
+Replay segment (428, 438] of 451. Exact preceding module list confirmed.
+Previous 71419 declaration entries compared with proof inputs.
+[429/451] Inaba13.Checks.M45 (1 declarations, 8 s)
+[430/451] Inaba13.Checks.R1870 (4 declarations, 9 s)
+[431/451] Inaba13.Checks.M46s000 (33 declarations, 69 s)
+[432/451] Inaba13.Checks.M46s001 (33 declarations, 129 s)
+[433/451] Inaba13.Checks.M46s002 (33 declarations, 189 s)
+[434/451] Inaba13.Checks.M46s003 (33 declarations, 251 s)
+[435/451] Inaba13.Checks.M46s004 (33 declarations, 319 s)
+[436/451] Inaba13.Checks.M46s005 (33 declarations, 382 s)
+[437/451] Inaba13.Checks.M46s006 (33 declarations, 442 s)
+[438/451] Inaba13.Checks.M46s007 (21 declarations, 478 s)
+Segment OK (428, 438]: 10 modules, 257 declarations.
+Replay segment (438, 448] of 451. Exact preceding module list confirmed.
+Previous 71676 declaration entries compared with proof inputs.
+[439/451] Inaba13.Checks.M46 (1 declarations, 10 s)
+[440/451] Inaba13.Checks.R1951 (4 declarations, 12 s)
+[441/451] Inaba13.Checks.M47s000 (33 declarations, 79 s)
+[442/451] Inaba13.Checks.M47s001 (33 declarations, 143 s)
+[443/451] Inaba13.Checks.M47s002 (33 declarations, 203 s)
+[444/451] Inaba13.Checks.M47s003 (33 declarations, 265 s)
+[445/451] Inaba13.Checks.M47s004 (33 declarations, 327 s)
+[446/451] Inaba13.Checks.M47s005 (33 declarations, 390 s)
+[447/451] Inaba13.Checks.M47s006 (33 declarations, 451 s)
+[448/451] Inaba13.Checks.M47s007 (21 declarations, 489 s)
+Segment OK (438, 448]: 10 modules, 257 declarations.
+Replay segment (448, 451] of 451. Exact preceding module list confirmed.
+Previous 71933 declaration entries compared with proof inputs.
+[449/451] Inaba13.Checks.M47 (1 declarations, 15 s)
+[450/451] Inaba13.Ledger (49 declarations, 15 s)
+[451/451] Inaba13 (27 declarations, 15 s)
+checked Inaba13.thirteen
+checked Inaba13.thirteen_plane
+checked Inaba13.cover_le_thirteen
+checked Inaba13.thirteen_probability
+checked Inaba13.thirteen_moment
+checked Inaba13.Deep.both
+checked Inaba13.Deep.rows
+checked Inaba13.Deep.capped_mean
+checked Inaba13.Deep.low_probability
+checked Inaba13.cover_with_margin
+checked Inaba13.probability_with_margin
+checked Inaba13.thirteen_grouped
+checked Inaba13.thirteen_sampler
+checked Inaba13.cover_plane
+checked Inaba13.thirteen_repaired
+checked Inaba13.thirteen_repeated
+checked Inaba13.Repeat.probability
+checked Inaba13.thirteen_grid
+checked Inaba13.thirteen_solve
+checked Inaba13.thirteen_rational
+checked Inaba13.Repair.probability
+checked Inaba13.Repair.grouped
+checked Inaba13.Repair.move
+checked Inaba13.Repair.loss_bound
+checked Inaba13.Witness.sound
+checked Inaba13.Witness.counted
+checked Inaba13.Witness.check_iff
+checked Inaba13.Witness.bounded
+checked Inaba13.Groups.coupled
+checked Inaba13.Groups.realized
+checked Inaba13.Margin.sample_clear
+checked Inaba13.Joint.average
+checked Inaba13.Joint.arbitrary
+checked Inaba13.Fine.base
+checked Inaba13.Wide.count
+checked Inaba13.Wide.cost_total
+checked Inaba13.small_radius
+checked Inaba13.Fast.hex_error
+checked Inaba13.Fast.pay_sound
+checked Inaba13.Fast.Prepared.sums
+checked Inaba13.Fast.counts
+checked Inaba13.Fast.connected
+checked Inaba13.Fast.all_radii
+Segment OK (448, 451]: 3 modules, 77 declarations.

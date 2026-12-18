@@ -1,0 +1,2 @@
+# Preserve the proof archive byte for byte, including on Windows.
+inaba13-verified/** -text

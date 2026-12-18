@@ -1,0 +1,129 @@
+Start strengthened results 2026-12-17T20:17:29Z
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Build completed successfully (3040 jobs).
+Lake build of extension OK 2026-12-17T20:17:31Z
+Compiled Inaba13/Many/Angles from source.
+Compiled Inaba13/Many/Counting from source.
+Compiled Inaba13/Many/Groups from source.
+Compiled Inaba13/Many/Main from source.
+Inaba13.Four.both (x y : ℂ) (h : critical (dist x y)) : 16308e-7 ≤ ∫ (u : Ω), Deep.dark (place u x) (place u y) ∂sample
+def Inaba13.Many.points.{u_1} : {ι : Type u_1} → [Fintype ι] → (ι → ℂ) → ℝ :=
+fun {ι} [Fintype ι] x => ∑ i, far (x i)
+def Inaba13.Many.active.{u_1} : {ι : Type u_1} → [Fintype ι] → (ι → ℂ) → ι → ℝ :=
+fun {ι} [Fintype ι] p i => if (Wide.N p i).Nonempty then 1 else 0
+def Inaba13.Many.mark.{u_1} : {ι : Type u_1} → [Fintype ι] → (ι → ℂ) → ι → Ω → ℝ :=
+fun {ι} [Fintype ι] p i u =>
+  if h : (Wide.N p i).Nonempty then Deep.dark (place u (p i)) (place u (p (Classical.choose h))) else 0
+Inaba13.Many.surplus.{u_1} {ι : Type u_1} [Fintype ι] (x : ι → ℂ) (hn : Fintype.card ι = 13) (h : 2 ≤ Many.points x) :
+  12 + 5 * Many.points x ≤ totalScore x
+Inaba13.Many.simultaneous.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℂ) (hn : Fintype.card ι = 13) (u : Ω) :
+  Deep.cap p u + 5 * ∑ i, Many.mark p i u ≤ trial p u
+Inaba13.Many.refund.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℂ) (hn : Fintype.card ι = 13) :
+  ∫ (u : Ω), Deep.cap p u ∂sample + 8154e-6 * ∑ i, Many.active p i ≤ ∫ (u : Ω), trial p u ∂sample
+Inaba13.Many.degree_bound.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℂ) {b : ℝ} (h : ∀ (i : ι), b ≤ Wide.size p i) :
+  3 * ∑ i, Wide.deg p i + 2 * ↑(Fintype.card ι) * b ≤ 2 * ∑ i, Wide.size p i + 2 * b * ∑ i, Many.active p i
+Inaba13.Many.main_bound.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℂ) (est : Wide.Estimate) (hp : Function.Injective p)
+  (hd : ∀ (i j : ι), dist (p i) (p j) ≤ 48) (hn : Fintype.card ι = 13) {b : ℝ} (hb : b ≤ 2)
+  (h : ∀ (i : ι), b ≤ Wide.size p i) : ∫ (u : Ω), Deep.cap p u ∂sample ≤ 11.934452036 - 392e-5 * 13 * b
+Inaba13.Many.near_mean.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℂ) (est : Wide.Estimate) (hp : Function.Injective p)
+  (hd : ∀ (i j : ι), dist (p i) (p j) ≤ 48) (hn : Fintype.card ι = 13)
+  (hne : ∀ (i : ι), ∃ j, i ≠ j ∧ dist (p i) (p j) < 4) :
+  ∫ (u : Ω), Deep.cap p u ∂sample < 0.9860444 * ↑(Fintype.card ι - 1)
+Inaba13.Many.moment.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℂ) (hp : Function.Injective p)
+  (hd : ∀ (i j : ι), dist (p i) (p j) ≤ 48) (hn : 2 ≤ Fintype.card ι) (hm : Fintype.card ι ≤ 13) :
+  ∫ (u : Ω), Deep.cap p u ∂sample < 0.99029101 * ↑(Fintype.card ι - 1) ∧ 970899e-8 < sample.real (Deep.low p)
+Inaba13.Many.probability.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℂ) (hd : ∀ (i j : ι), dist (p i) (p j) ≤ 48)
+  (hn : Fintype.card ι ≤ 13) :
+  970899e-8 < uniform.real (goodAngles p) ∧
+    2309e-11 < sample.real (goodTrials p) ∧ 1997e-11 < sample.real (Margin.safeTrials p)
+Inaba13.Many.one_group (s : Finset ℂ) (hd : Inaba13.Small s) (hs : s.card ≤ 13) :
+  632639e-8 < sample.real (Repair.attempt s)
+Inaba13.Many.close_group (s : Finset ℂ) (hd : Inaba13.Small s) (hs : s.card = 13) (h : Many.Near s) :
+  have p := fun i => ↑i;
+  139556e-7 < sample.real (Deep.low p) ∧
+    139556e-7 < uniform.real (goodAngles p) ∧
+      3859e-11 < sample.real (goodTrials p) ∧
+        3547e-11 < sample.real (Margin.safeTrials p) ∧ 10573e-6 < sample.real (Repair.attempt s)
+Inaba13.Many.direct_sampler (s : Finset ℂ) (hs : s.card ≤ 13) :
+  ∃ B,
+    ∃ (p : Groups.Plan s B),
+      3859e-11 < (uniform.prod (Groups.shifts B)).real (Groups.successful B 1 fun x => id) ∧
+        3547e-11 < (uniform.prod (Groups.shifts B)).real (Groups.successful B Margin.radius fun x => id) ∧
+          ∀ u ∈ Groups.successful B 1 fun x => id,
+            have C := Groups.centres p (fun x => id) u;
+            C.card ≤ s.card ∧ (∀ a ∈ C, ∀ b ∈ C, a ≠ b → 2 ≤ dist a b) ∧ ∀ x ∈ s, ∃ c ∈ C, dist x c < 1
+Inaba13.Many.sampler (s : Finset ℂ) (hn : s.card ≤ 13) :
+  ∃ B,
+    ∃ (p : Groups.Plan (Repair.shrink s) B),
+      10573e-6 < (uniform.prod (Groups.shifts B)).real (Groups.Test.allPass B Repair.attempt fun x => id) ∧
+        ∀ u ∈ Groups.Test.allPass B Repair.attempt fun x => id,
+          ∃ v,
+            (∀ (i : { x // x ∈ B }), Repair.Corrected (↑i) u.1 (u.2 i) (v i)) ∧
+              Repair.Clear s (Repair.expand (Groups.centres p (fun x => id) (u.1, v)))
+Inaba13.Many.repeated (s : Finset ℂ) (hs : s.card ≤ 13) :
+  ∃ B,
+    ∃ (p : Groups.Plan (Repair.shrink s) B),
+      10573e-6 < (Repeat.draw B).real (Repeat.good B) ∧
+        (∀ (n : ℕ), 0 < n → 1 - 0.989427 ^ n < (Repeat.iid (Repeat.draw B) n).real (Repeat.hit (Repeat.good B) n)) ∧
+          0.9999812 < (Repeat.iid (Repeat.draw B) 1024).real (Repeat.hit (Repeat.good B) 1024) ∧
+            1 - 13 / 10 ^ 20 < (Repeat.iid (Repeat.draw B) 4096).real (Repeat.hit (Repeat.good B) 4096) ∧
+              ∀ (n : ℕ),
+                ∀ u ∈ Repeat.hit (Repeat.good B) n,
+                  ∃ i v,
+                    (∀ (j : { x // x ∈ B }), Repair.Corrected (↑j) (u i).1 ((u i).2 j) (v j)) ∧
+                      Repair.Clear s (Repair.expand (Groups.centres p (fun x => id) ((u i).1, v)))
+Inaba13.Many.cover_plane (s : Finset (EuclideanSpace ℝ (Fin 2))) (hs : s.card ≤ 13) :
+  ∃ C,
+    C.card ≤ s.card ∧
+      (∀ a ∈ C, ∀ b ∈ C, a ≠ b → 2 + 1 / 10000000 ≤ dist a b) ∧
+        ((↑C).PairwiseDisjoint fun c => Metric.closedBall c 1) ∧ ∀ x ∈ s, ∃ c ∈ C, dist x c < 1 - 1 / 20000000
+Inaba13.Many.plane (p : Fin 13 → EuclideanSpace ℝ (Fin 2)) :
+  ∃ C,
+    C.card ≤ 13 ∧
+      (∀ a ∈ C, ∀ b ∈ C, a ≠ b → 2 + 1 / 10000000 ≤ dist a b) ∧
+        ((↑C).PairwiseDisjoint fun c => Metric.closedBall c 1) ∧
+          ∀ (i : Fin 13), ∃ c ∈ C, dist (p i) c < 1 - 1 / 20000000
+Inaba13.Many.plane uses [propext, Classical.choice, Quot.sound]
+Inaba13.Many.plane reaches the simultaneous correction and Inaba13.Fast.all_radii
+Inaba13.Many.cover_plane uses [propext, Quot.sound, Classical.choice]
+Inaba13.Many.cover_plane reaches the simultaneous correction and Inaba13.Fast.all_radii
+Inaba13.Many.sampler uses [propext, Quot.sound, Classical.choice]
+Inaba13.Many.sampler reaches the simultaneous correction and Inaba13.Fast.all_radii
+Inaba13.Many.repeated uses [propext, Quot.sound, Classical.choice]
+Inaba13.Many.repeated reaches the simultaneous correction and Inaba13.Fast.all_radii
+Inaba13.Many.direct_sampler uses [propext, Quot.sound, Classical.choice]
+Inaba13.Many.direct_sampler reaches the simultaneous correction and Inaba13.Fast.all_radii
+Inaba13.Many.probability uses [propext, Quot.sound, Classical.choice]
+Inaba13.Many.probability reaches the simultaneous correction and Inaba13.Fast.all_radii
+Inaba13.Many.moment uses [propext, Quot.sound, Classical.choice]
+Inaba13.Many.moment reaches the simultaneous correction and Inaba13.Fast.all_radii
+Inaba13.Many.one_group uses [propext, Quot.sound, Classical.choice]
+Inaba13.Many.one_group reaches the simultaneous correction and Inaba13.Fast.all_radii
+Inaba13.Many.close_group uses [propext, Quot.sound, Classical.choice]
+Inaba13.Many.close_group reaches the simultaneous correction and Inaba13.Fast.all_radii
+Nine strengthened results passed both dependency and axiom checks.
+'Inaba13.Many.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Many.probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Many.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+[1/4] Inaba13.Many.Angles (27 declarations, 8 s)
+[2/4] Inaba13.Many.Counting (28 declarations, 8 s)
+[3/4] Inaba13.Many.Groups (25 declarations, 9 s)
+[4/4] Inaba13.Many.Main (17 declarations, 9 s)
+checked Inaba13.Four.both
+checked Inaba13.Many.surplus
+checked Inaba13.Many.simultaneous
+checked Inaba13.Many.refund
+checked Inaba13.Many.degree_bound
+checked Inaba13.Many.main_bound
+checked Inaba13.Many.near_mean
+checked Inaba13.Many.moment
+checked Inaba13.Many.probability
+checked Inaba13.Many.one_group
+checked Inaba13.Many.close_group
+checked Inaba13.Many.direct_sampler
+checked Inaba13.Many.sampler
+checked Inaba13.Many.repeated
+checked Inaba13.Many.cover_plane
+checked Inaba13.Many.plane
+Extension kernel replay OK: 4 extension modules, 97 declarations.
+Strengthened results OK 2026-12-17T20:18:29Z

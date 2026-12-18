@@ -1,0 +1,5 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Build completed successfully (2663 jobs).
+'Inaba13.Regression.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Regression.annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Regression tests passed. Use bash verify.sh for the full theorem.

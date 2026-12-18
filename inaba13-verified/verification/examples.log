@@ -1,0 +1,11 @@
+test_bad_certificate (__main__.TestExample.test_bad_certificate) ... ok
+test_borderline (__main__.TestExample.test_borderline) ... ok
+test_bundled (__main__.TestExample.test_bundled) ... ok
+test_extremes (__main__.TestExample.test_extremes) ... ok
+test_rational_samples (__main__.TestExample.test_rational_samples) ... ok
+test_signed_decimal_and_rejection (__main__.TestExample.test_signed_decimal_and_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.153s
+
+OK

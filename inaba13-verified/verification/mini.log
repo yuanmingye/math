@@ -1,0 +1,6 @@
+'Inaba13.Fine.numeric' does not depend on any axioms
+'Inaba13.Fast.rays54' depends on axioms: [propext]
+'Inaba13.Regression.cost' depends on axioms: [propext]
+'Inaba13.Regression.tab_valid' depends on axioms: [propext]
+'Inaba13.Regression.ring_data' depends on axioms: [propext]
+'Instance.checked' depends on axioms: [propext]

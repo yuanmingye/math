@@ -1,0 +1,7 @@
+Records agree: 451 modules, 72007 distinct declarations, 43 target declarations, no gaps or repeats.
+Rejected: missing module
+Rejected: duplicated module
+Rejected: wrong declaration count
+Rejected: unexpected module name
+Rejected: earlier error
+All five mutations rejected. Input modules: 451

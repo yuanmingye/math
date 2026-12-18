@@ -1,0 +1,14 @@
+Start target check 2026-12-17T22:46:38Z
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Three propositions elaborated with Mathlib only, the project library excluded.
+Build completed successfully (3040 jobs).
+'CoinTarget.basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoinTarget.stronger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoinTarget.finiteA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoinTarget.finiteB' depends on axioms: [propext, Classical.choice, Quot.sound]
+Inaba13.thirteen_of_table (checked : Inaba13.TableBounds) (p : Fin 13 → ℂ) : Inaba13.DiskCover13 p
+Inaba13.thirteen (p : Fin 13 → ℂ) : Inaba13.DiskCover13 p
+'Inaba13.thirteen_of_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Complex-plane comparison OK: the old conditional theorem did not typecheck at the unconditional type.
+All four direct proof assignments and axiom lists OK 2026-12-17T22:46:55Z

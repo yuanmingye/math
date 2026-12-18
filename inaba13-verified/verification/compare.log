@@ -1,0 +1,23 @@
+2026-12-17T23:22:10+00:00
+The initial run stopped while checking module 242. The original transcript is verification/lean.log.
+The first 241 modules were also replayed anew as part of verification/replay.log.
+Independent inventory digest: b411e80a19c43ba0d20c8fff4ff0fc8e094e267f79e4078abc4515c349dd1c48
+File hashes for modules, Lean sources, toolchain files and replay driver: a909215732d1d0ead8b59179815299c449e00b221c24bf1ea1dceb0d76f20b3b
+The three replay work directories have identical input fingerprints. They agree with the final project files.
+Base source hashes from original temporary copy:
+Original project and clean build copy match all 461 recorded source/configuration hashes.
+The object list was taken before the resumed kernel replays.
+Object manifest SHA-256: 70b39d32a4d647a3cb1817515e4c2475942903e60bb6fead4f94ea906f4d141b
+Byte comparison: 451 identical base .olean files in the primary and clean builds.
+Every module in the independent order file is included; extension modules are checked separately.
+Pinned dependency revisions:
+mathlib f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+plausible dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805
+LeanSearchClient 99657ad92e23804e279f77ea6dbdeebaa1317b98
+importGraph d768126816be17600904726ca7976b185786e6b9
+proofwidgets 556caed0eadb7901e068131d1be208dd907d07a2
+aesop 725ac8cd67acd70a7beaf47c3725e23484c1ef50
+Qq dea6a3361fa36d5a13f87333dc506ada582e025c
+batteries 8da40b72fece29b7d3fe3d768bac4c8910ce9bee
+Cli 91c18fa62838ad0ab7384c03c9684d99d306e1da
+All manifest revisions match, no modifications to tracked dependency files.

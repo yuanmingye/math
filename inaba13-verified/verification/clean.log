@@ -1,0 +1,997 @@
+Start source-only rebuild 2026-12-17T19:59:23Z
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+LEAN_NUM_THREADS=2
+Source hash check OK for 461 files. No project build cache present.
+✔ [1798/1803] Built Inaba13.Lattice (2.6s)
+✔ [1799/1805] Built Inaba13.Graph (3.4s)
+✔ [1800/1805] Built Inaba13.Split (1.5s)
+✔ [1802/2061] Built Inaba13.Score (1.7s)
+✔ [2451/3037] Built Inaba13.ComponentPlan (1.4s)
+✔ [2591/3037] Built Inaba13.Witness (172ms)
+✔ [2592/3037] Built Inaba13.ConeCheck (1.8s)
+✔ [2593/3037] Built Inaba13.Average (2.9s)
+✔ [2594/3037] Built Inaba13.Binary (1.0s)
+✔ [2595/3037] Built Inaba13.IntSpec (2.1s)
+✔ [2596/3037] Built Inaba13.Trapezoid (2.5s)
+✔ [2597/3037] Built Inaba13.Reduction (1.7s)
+✔ [2598/3037] Built Inaba13.Rows (236ms)
+✔ [2599/3037] Built Inaba13.Candidate (2.3s)
+✔ [2600/3037] Built Inaba13.Table (7.7s)
+✔ [2601/3037] Built Inaba13.Checks.W04s013 (1.5s)
+✔ [2602/3037] Built Inaba13.Checks.W04s012 (40s)
+✔ [2603/3037] Built Inaba13.Checks.W04s011 (70s)
+✔ [2604/3037] Built Inaba13.ConeData (136s)
+✔ [2605/3037] Built Inaba13.Checks.W04s010 (84s)
+✔ [2606/3037] Built Inaba13.Checks.W04s009 (94s)
+✔ [2607/3037] Built Inaba13.Checks.W04s008 (95s)
+✔ [2608/3037] Built Inaba13.Checks.W04s007 (87s)
+✔ [2609/3037] Built Inaba13.Checks.W04s006 (83s)
+✔ [2610/3037] Built Inaba13.Checks.W04s005 (77s)
+✔ [2611/3037] Built Inaba13.Checks.W04s004 (77s)
+✔ [2612/3037] Built Inaba13.Checks.W04s003 (88s)
+✔ [2613/3037] Built Inaba13.Checks.W04s002 (100s)
+✔ [2614/3037] Built Inaba13.Checks.W04s001 (125s)
+✔ [2615/3037] Built Inaba13.Checks.W03s010 (42s)
+✔ [2616/3037] Built Inaba13.Checks.W04s000 (136s)
+✔ [2617/3037] Built Inaba13.Checks.W03s009 (77s)
+✔ [2618/3037] Built Inaba13.Checks.W03s008 (93s)
+✔ [2619/3037] Built Inaba13.Checks.W03s007 (100s)
+✔ [2620/3037] Built Inaba13.Checks.W03s006 (96s)
+✔ [2621/3037] Built Inaba13.Checks.W03s005 (89s)
+✔ [2622/3037] Built Inaba13.Checks.W03s004 (80s)
+✔ [2623/3037] Built Inaba13.Checks.W03s003 (85s)
+✔ [2624/3037] Built Inaba13.Checks.W03s002 (97s)
+✔ [2625/3037] Built Inaba13.Checks.W03s001 (120s)
+✔ [2626/3037] Built Inaba13.Checks.W02s006 (53s)
+✔ [2627/3037] Built Inaba13.Checks.W03s000 (133s)
+✔ [2628/3037] Built Inaba13.Checks.W02s005 (62s)
+✔ [2629/3037] Built Inaba13.Checks.W02s004 (54s)
+✔ [2630/3037] Built Inaba13.Checks.W02s003 (53s)
+✔ [2631/3037] Built Inaba13.Checks.W02s002 (73s)
+✔ [2632/3037] Built Inaba13.Checks.W02s001 (71s)
+✔ [2633/3037] Built Inaba13.Checks.W01s003 (7.9s)
+✔ [2634/3037] Built Inaba13.Checks.W02s000 (77s)
+✔ [2635/3037] Built Inaba13.Checks.W01s002 (65s)
+✔ [2636/3037] Built Inaba13.Checks.W01s001 (66s)
+✔ [2637/3037] Built Inaba13.Checks.W00s023 (2.5s)
+✔ [2638/3037] Built Inaba13.Checks.W00s022 (43s)
+✔ [2639/3037] Built Inaba13.Checks.W01s000 (93s)
+✔ [2640/3037] Built Inaba13.Checks.W00s021 (65s)
+✔ [2641/3037] Built Inaba13.Checks.W00s020 (81s)
+✔ [2642/3037] Built Inaba13.Checks.W00s019 (89s)
+✔ [2643/3037] Built Inaba13.Checks.W00s018 (94s)
+✔ [2644/3037] Built Inaba13.Checks.W00s017 (95s)
+✔ [2645/3037] Built Inaba13.Checks.W00s016 (95s)
+✔ [2646/3037] Built Inaba13.Checks.W00s015 (99s)
+✔ [2647/3037] Built Inaba13.Checks.W00s014 (98s)
+✔ [2648/3037] Built Inaba13.Checks.W00s013 (95s)
+✔ [2649/3037] Built Inaba13.Checks.W00s012 (90s)
+✔ [2650/3037] Built Inaba13.Checks.W00s011 (88s)
+✔ [2651/3037] Built Inaba13.Checks.W00s010 (84s)
+✔ [2652/3037] Built Inaba13.Checks.W00s009 (84s)
+✔ [2653/3037] Built Inaba13.Checks.W00s008 (86s)
+✔ [2654/3037] Built Inaba13.Checks.W00s007 (88s)
+✔ [2655/3037] Built Inaba13.Checks.W00s006 (91s)
+✔ [2656/3037] Built Inaba13.Checks.W00s005 (96s)
+✔ [2657/3037] Built Inaba13.Checks.W00s004 (101s)
+✔ [2658/3037] Built Inaba13.Checks.W00s003 (112s)
+✔ [2659/3037] Built Inaba13.Checks.W00s002 (133s)
+✔ [2660/3037] Built Inaba13.Checks.W00s001 (141s)
+✔ [2661/3037] Built Inaba13.RayBits (206ms)
+✔ [2662/3037] Built Inaba13.Base (7.6s)
+✔ [2663/3037] Built Inaba13.Checks.W04 (188ms)
+✔ [2664/3037] Built Inaba13.Checks.W03 (178ms)
+✔ [2665/3037] Built Inaba13.Checks.W02 (272ms)
+✔ [2666/3037] Built Inaba13.Checks.W01 (164ms)
+✔ [2667/3037] Built Inaba13.Checks.R1951 (2.9s)
+✔ [2668/3037] Built Inaba13.Checks.R1870 (2.6s)
+✔ [2669/3037] Built Inaba13.Checks.R1788 (2.4s)
+✔ [2670/3037] Built Inaba13.Checks.R1707 (2.3s)
+✔ [2671/3037] Built Inaba13.Checks.R1626 (2.2s)
+✔ [2672/3037] Built Inaba13.Checks.R1545 (1.0s)
+✔ [2673/3037] Built Inaba13.Checks.R1463 (1.9s)
+✔ [2674/3037] Built Inaba13.Checks.R1382 (1.8s)
+✔ [2675/3037] Built Inaba13.Checks.R1301 (1.6s)
+✔ [2676/3037] Built Inaba13.Checks.R1219 (1.4s)
+✔ [2677/3037] Built Inaba13.Checks.R1138 (1.3s)
+✔ [2678/3037] Built Inaba13.Checks.R1057 (1.2s)
+✔ [2679/3037] Built Inaba13.Checks.R976 (1.1s)
+✔ [2680/3037] Built Inaba13.Checks.R894 (990ms)
+✔ [2681/3037] Built Inaba13.Checks.R813 (877ms)
+✔ [2682/3037] Built Inaba13.Checks.R732 (823ms)
+✔ [2683/3037] Built Inaba13.Checks.R651 (793ms)
+✔ [2684/3037] Built Inaba13.Checks.R569 (589ms)
+✔ [2685/3037] Built Inaba13.Checks.R1150 (1.5s)
+✔ [2686/3037] Built Inaba13.Checks.R1012 (1.1s)
+✔ [2687/3037] Built Inaba13.Checks.R920 (1000ms)
+✔ [2688/3037] Built Inaba13.Checks.R828 (896ms)
+✔ [2689/3037] Built Inaba13.Checks.R736 (748ms)
+✔ [2690/3037] Built Inaba13.Checks.R644 (682ms)
+✔ [2691/3037] Built Inaba13.Checks.R552 (581ms)
+✔ [2692/3037] Built Inaba13.Checks.W00s000 (133s)
+✔ [2693/3037] Built Inaba13.Checks.R506 (534ms)
+✔ [2694/3037] Built Inaba13.Checks.R460 (494ms)
+✔ [2695/3037] Built Inaba13.Checks.R1093 (1.3s)
+✔ [2696/3037] Built Inaba13.Checks.R996 (1.2s)
+✔ [2697/3037] Built Inaba13.Checks.R888 (1.0s)
+✔ [2698/3037] Built Inaba13.Checks.R781 (892ms)
+✔ [2699/3037] Built Inaba13.Checks.R619 (653ms)
+✔ [2700/3037] Built Inaba13.Checks.R700 (750ms)
+✔ [2701/3037] Built Inaba13.Checks.R547 (688ms)
+✔ [2702/3037] Built Inaba13.Checks.R1035 (1.3s)
+✔ [2703/3037] Built Inaba13.Checks.R1201 (1.5s)
+✔ [2704/3037] Built Inaba13.Checks.R1030 (1.3s)
+✔ [2705/3037] Built Inaba13.Checks.R538 (584ms)
+✔ [2706/3037] Built Inaba13.Checks.R530 (575ms)
+✔ [2707/3037] Built Inaba13.Checks.R485 (529ms)
+✔ [2708/3037] Built Inaba13.Checks.R415 (464ms)
+✔ [2709/3037] Built Inaba13.Checks.R391 (450ms)
+✔ [2710/3037] Built Inaba13.Checks.R310 (384ms)
+✔ [2711/3037] Built Inaba13.Checks.R270 (346ms)
+✔ [2712/3037] Built Inaba13.Checks.R162 (270ms)
+✔ [2713/3037] Built Inaba13.Checks.R216 (296ms)
+✔ [2714/3037] Built Inaba13.Checks.R54 (188ms)
+✔ [2715/3037] Built Inaba13.Checks.R108 (228ms)
+✔ [2716/3037] Built Inaba13.MassTree (185ms)
+✔ [2717/3037] Built Inaba13.Strip (2.8s)
+✔ [2718/3037] Built Inaba13.Checks.W00 (183ms)
+✔ [2719/3037] Built Inaba13.FineBase (6.4s)
+✔ [2720/3037] Built Inaba13.Checks.M47s007 (41s)
+✔ [2721/3037] Built Inaba13.Checks.M47s006 (68s)
+✔ [2722/3037] Built Inaba13.Checks.M47s005 (69s)
+✔ [2723/3037] Built Inaba13.Checks.M47s004 (72s)
+✔ [2724/3037] Built Inaba13.Checks.M47s003 (71s)
+✔ [2725/3037] Built Inaba13.Checks.M47s002 (69s)
+✔ [2726/3037] Built Inaba13.Checks.M47s001 (69s)
+✔ [2727/3037] Built Inaba13.Checks.M47s000 (69s)
+✔ [2728/3037] Built Inaba13.Checks.M46s007 (40s)
+✔ [2729/3037] Built Inaba13.Checks.M46s006 (67s)
+✔ [2730/3037] Built Inaba13.Checks.M46s005 (66s)
+✔ [2731/3037] Built Inaba13.Checks.M46s004 (67s)
+✔ [2732/3037] Built Inaba13.Checks.M46s003 (67s)
+✔ [2733/3037] Built Inaba13.Checks.M46s002 (66s)
+✔ [2734/3037] Built Inaba13.Checks.M46s001 (66s)
+✔ [2735/3037] Built Inaba13.Checks.M45s007 (10s)
+✔ [2736/3037] Built Inaba13.Checks.M46s000 (67s)
+✔ [2737/3037] Built Inaba13.Checks.M45s006 (69s)
+✔ [2738/3037] Built Inaba13.Checks.M45s005 (68s)
+✔ [2739/3037] Built Inaba13.Checks.M45s004 (70s)
+✔ [2740/3037] Built Inaba13.Checks.M45s003 (72s)
+✔ [2741/3037] Built Inaba13.Checks.M45s002 (69s)
+✔ [2742/3037] Built Inaba13.Checks.M45s001 (69s)
+✔ [2743/3037] Built Inaba13.Checks.M45s000 (69s)
+✔ [2744/3037] Built Inaba13.Checks.M44s006 (53s)
+✔ [2745/3037] Built Inaba13.Checks.M44s005 (70s)
+✔ [2746/3037] Built Inaba13.Checks.M44s004 (69s)
+✔ [2747/3037] Built Inaba13.Checks.M44s003 (70s)
+✔ [2748/3037] Built Inaba13.Checks.M44s002 (68s)
+✔ [2749/3037] Built Inaba13.Checks.M44s001 (69s)
+✔ [2750/3037] Built Inaba13.Checks.M43s006 (28s)
+✔ [2751/3037] Built Inaba13.Checks.M44s000 (70s)
+✔ [2752/3037] Built Inaba13.Checks.M43s005 (70s)
+✔ [2753/3037] Built Inaba13.Checks.M43s004 (70s)
+✔ [2754/3037] Built Inaba13.Checks.M43s003 (68s)
+✔ [2755/3037] Built Inaba13.Checks.M43s002 (69s)
+✔ [2756/3037] Built Inaba13.Checks.M43s001 (69s)
+✔ [2757/3037] Built Inaba13.Checks.M42s006 (5.0s)
+✔ [2758/3037] Built Inaba13.Checks.M43s000 (71s)
+✔ [2759/3037] Built Inaba13.Checks.M42s004 (68s)
+✔ [2760/3037] Built Inaba13.Checks.M42s005 (69s)
+✔ [2761/3037] Built Inaba13.Checks.M42s003 (70s)
+✔ [2762/3037] Built Inaba13.Checks.M42s002 (70s)
+✔ [2763/3037] Built Inaba13.Checks.M42s001 (73s)
+✔ [2764/3037] Built Inaba13.Checks.M42s000 (73s)
+✔ [2765/3037] Built Inaba13.Checks.M41s005 (49s)
+✔ [2766/3037] Built Inaba13.Checks.M41s004 (70s)
+✔ [2767/3037] Built Inaba13.Checks.M41s003 (71s)
+✔ [2768/3037] Built Inaba13.Checks.M41s002 (71s)
+✔ [2769/3037] Built Inaba13.Checks.M41s001 (71s)
+✔ [2770/3037] Built Inaba13.Checks.M41s000 (70s)
+✔ [2771/3037] Built Inaba13.Checks.M40s005 (25s)
+✔ [2772/3037] Built Inaba13.Checks.M40s004 (70s)
+✔ [2773/3037] Built Inaba13.Checks.M40s003 (72s)
+✔ [2774/3037] Built Inaba13.Checks.M40s002 (71s)
+✔ [2775/3037] Built Inaba13.Checks.M40s001 (70s)
+✔ [2776/3037] Built Inaba13.Checks.M39s005 (5.1s)
+✔ [2777/3037] Built Inaba13.Checks.M40s000 (70s)
+✔ [2778/3037] Built Inaba13.Checks.M39s004 (70s)
+Resume original source-only rebuild after environment interruption, original and temporary source hashes verified 2026-12-17T21:16:37Z
+✔ [2779/3037] Built Inaba13.TinyGeometry (4.8s)
+✔ [2780/3037] Built Inaba13.Checks.M39s003 (69s)
+✔ [2781/3037] Built Inaba13.Checks.M39s002 (67s)
+✔ [2782/3037] Built Inaba13.Checks.M39s001 (68s)
+✔ [2783/3037] Built Inaba13.Checks.M39s000 (69s)
+✔ [2784/3037] Built Inaba13.Checks.M38s004 (58s)
+✔ [2785/3037] Built Inaba13.Checks.M38s003 (69s)
+✔ [2786/3037] Built Inaba13.Checks.M38s002 (68s)
+✔ [2787/3037] Built Inaba13.Checks.M38s001 (67s)
+✔ [2788/3037] Built Inaba13.Checks.M37s004 (39s)
+✔ [2789/3037] Built Inaba13.Checks.M38s000 (68s)
+✔ [2790/3037] Built Inaba13.Checks.M37s003 (71s)
+✔ [2791/3037] Built Inaba13.Checks.M37s002 (71s)
+✔ [2792/3037] Built Inaba13.Checks.M37s001 (70s)
+✔ [2793/3037] Built Inaba13.Checks.M37s000 (72s)
+✔ [2794/3037] Built Inaba13.Checks.M36s004 (20s)
+✔ [2795/3037] Built Inaba13.Checks.M36s003 (70s)
+✔ [2796/3037] Built Inaba13.Checks.M36s002 (69s)
+✔ [2797/3037] Built Inaba13.Checks.M36s001 (70s)
+✔ [2798/3037] Built Inaba13.Checks.M36s000 (71s)
+✔ [2799/3037] Built Inaba13.Checks.M35s003 (59s)
+✔ [2800/3037] Built Inaba13.Checks.M35s002 (73s)
+✔ [2801/3037] Built Inaba13.Checks.M35s001 (72s)
+✔ [2802/3037] Built Inaba13.Checks.M35s000 (72s)
+✔ [2803/3037] Built Inaba13.Checks.M34s003 (40s)
+✔ [2804/3037] Built Inaba13.Checks.M34s002 (70s)
+✔ [2805/3037] Built Inaba13.Checks.M34s001 (70s)
+✔ [2806/3037] Built Inaba13.Checks.M33s003 (17s)
+✔ [2807/3037] Built Inaba13.Checks.M34s000 (70s)
+✔ [2808/3037] Built Inaba13.Checks.M33s002 (73s)
+✔ [2809/3037] Built Inaba13.Checks.M33s001 (71s)
+✔ [2810/3037] Built Inaba13.Checks.M33s000 (69s)
+✔ [2811/3037] Built Inaba13.Checks.M32s002 (63s)
+✔ [2812/3037] Built Inaba13.Checks.M32s001 (73s)
+✔ [2813/3037] Built Inaba13.Checks.M32s000 (74s)
+✔ [2814/3037] Built Inaba13.Checks.M31s002 (40s)
+✔ [2815/3037] Built Inaba13.Checks.M31s001 (73s)
+✔ [2816/3037] Built Inaba13.Checks.M31s000 (74s)
+✔ [2817/3037] Built Inaba13.Checks.M30s001 (52s)
+✔ [2818/3037] Built Inaba13.Checks.M29s005 (14s)
+✔ [2819/3037] Built Inaba13.Checks.M30s000 (71s)
+✔ [2820/3037] Built Inaba13.Checks.M29s004 (71s)
+✔ [2821/3037] Built Inaba13.Checks.M29s003 (71s)
+✔ [2822/3037] Built Inaba13.Checks.M29s002 (71s)
+✔ [2823/3037] Built Inaba13.Checks.M29s001 (70s)
+✔ [2824/3037] Built Inaba13.Checks.M28s003 (6.7s)
+✔ [2825/3037] Built Inaba13.Checks.M29s000 (75s)
+✔ [2826/3037] Built Inaba13.Checks.M28s002 (73s)
+✔ [2827/3037] Built Inaba13.Checks.M28s001 (71s)
+✔ [2828/3037] Built Inaba13.Checks.M28s000 (71s)
+✔ [2829/3037] Built Inaba13.Checks.M27s002 (54s)
+✔ [2830/3037] Built Inaba13.Checks.M27s001 (72s)
+✔ [2831/3037] Built Inaba13.Checks.M27s000 (74s)
+✔ [2832/3037] Built Inaba13.Checks.M26s002 (35s)
+✔ [2833/3037] Built Inaba13.Checks.M26s001 (78s)
+✔ [2834/3037] Built Inaba13.Checks.M26s000 (78s)
+✔ [2835/3037] Built Inaba13.Checks.M25s002 (13s)
+✔ [2836/3037] Built Inaba13.Checks.M25s001 (72s)
+✔ [2837/3037] Built Inaba13.Checks.M25s000 (75s)
+✔ [2838/3037] Built Inaba13.Checks.M24s001 (65s)
+✔ [2839/3037] Built Inaba13.Checks.M24s000 (69s)
+✔ [2840/3037] Built Inaba13.Checks.M23s000 (60s)
+✔ [2841/3037] Built Inaba13.Checks.M22s000 (56s)
+✔ [2842/3037] Built Inaba13.Checks.M21s001 (24s)
+✔ [2843/3037] Built Inaba13.Checks.M15s005 (14s)
+✔ [2844/3037] Built Inaba13.Checks.M21s000 (69s)
+✔ [2845/3037] Built Inaba13.Checks.M15s004 (82s)
+✔ [2846/3037] Built Inaba13.Checks.M15s003 (79s)
+✔ [2847/3037] Built Inaba13.Checks.M15s002 (77s)
+✔ [2848/3037] Built Inaba13.Checks.M15s001 (79s)
+✔ [2849/3037] Built Inaba13.Checks.M14s005 (32s)
+✔ [2850/3037] Built Inaba13.Checks.M15s000 (79s)
+✔ [2851/3037] Built Inaba13.Checks.M14s004 (79s)
+✔ [2852/3037] Built Inaba13.Checks.M14s003 (77s)
+✔ [2853/3037] Built Inaba13.Checks.M14s002 (77s)
+✔ [2854/3037] Built Inaba13.Checks.M14s001 (76s)
+✔ [2855/3037] Built Inaba13.Checks.M13s004 (50s)
+✔ [2856/3037] Built Inaba13.Checks.M14s000 (76s)
+✔ [2857/3037] Built Inaba13.Checks.M13s003 (77s)
+✔ [2858/3037] Built Inaba13.Checks.M13s002 (76s)
+✔ [2859/3037] Built Inaba13.Checks.M13s001 (75s)
+✔ [2860/3037] Built Inaba13.Checks.M12s003 (3.9s)
+✔ [2861/3037] Built Inaba13.Checks.M13s000 (73s)
+✔ [2862/3037] Built Inaba13.Checks.M12s002 (75s)
+✔ [2863/3037] Built Inaba13.Checks.M12s001 (75s)
+✔ [2864/3037] Built Inaba13.Checks.M12s000 (74s)
+✔ [2865/3037] Built Inaba13.Checks.M11s002 (63s)
+✔ [2866/3037] Built Inaba13.Checks.M11s001 (70s)
+✔ [2867/3037] Built Inaba13.Checks.M11s000 (72s)
+✔ [2868/3037] Built Inaba13.Checks.M10s002 (14s)
+✔ [2869/3037] Built Inaba13.Checks.M10s001 (80s)
+✔ [2870/3037] Built Inaba13.Checks.M10s000 (83s)
+✔ [2871/3037] Built Inaba13.Checks.M17s000 (14s)
+✔ [2872/3037] Built Inaba13.Checks.M19s000 (12s)
+✔ [2873/3037] Built Inaba13.Checks.M18s000 (6.2s)
+✔ [2874/3037] Built Inaba13.Checks.M20s000 (14s)
+✔ [2875/3037] Built Inaba13.Checks.M09s001 (14s)
+✔ [2876/3037] Built Inaba13.Checks.M16s000 (16s)
+✔ [2877/3037] Built Inaba13.Checks.M08s001 (51s)
+✔ [2878/3037] Built Inaba13.Checks.M09s000 (82s)
+✔ [2879/3037] Built Inaba13.Checks.M07s000 (40s)
+✔ [2880/3037] Built Inaba13.Checks.M08s000 (82s)
+✔ [2881/3037] Built Inaba13.Checks.M06s001 (42s)
+✔ [2882/3037] Built Inaba13.Checks.M05s000 (46s)
+✔ [2883/3037] Built Inaba13.Checks.M06s000 (79s)
+✔ [2884/3037] Built Inaba13.Checks.M03s000 (39s)
+✔ [2885/3037] Built Inaba13.Checks.M04s000 (49s)
+✔ [2886/3037] Built Inaba13.Checks.M01s000 (23s)
+✔ [2887/3037] Built Inaba13.Checks.M02s000 (33s)
+✔ [2888/3037] Built Inaba13.Checks.M47 (203ms)
+✔ [2889/3037] Built Inaba13.Checks.M46 (203ms)
+✔ [2890/3037] Built Inaba13.Checks.M45 (167ms)
+✔ [2891/3037] Built Inaba13.Checks.M44 (182ms)
+✔ [2892/3037] Built Inaba13.Checks.M43 (187ms)
+✔ [2893/3037] Built Inaba13.Checks.M42 (173ms)
+✔ [2894/3037] Built Inaba13.Checks.M41 (174ms)
+✔ [2895/3037] Built Inaba13.Checks.M40 (361ms)
+✔ [2896/3037] Built Inaba13.Checks.M00s000 (7.4s)
+✔ [2897/3037] Built Inaba13.Checks.M39 (186ms)
+✔ [2898/3037] Built Inaba13.Checks.M38 (210ms)
+✔ [2899/3037] Built Inaba13.Checks.M37 (698ms)
+✔ [2900/3037] Built Inaba13.Checks.M36 (258ms)
+✔ [2901/3037] Built Inaba13.Correction (2.7s)
+✔ [2902/3037] Built Inaba13.Checks.M35 (195ms)
+✔ [2903/3037] Built Inaba13.Checks.M33 (169ms)
+✔ [2904/3037] Built Inaba13.Checks.M34 (172ms)
+✔ [2905/3037] Built Inaba13.Checks.M31 (187ms)
+✔ [2906/3037] Built Inaba13.Checks.M32 (183ms)
+✔ [2907/3037] Built Inaba13.Checks.M29 (196ms)
+✔ [2908/3037] Built Inaba13.Checks.M30 (188ms)
+✔ [2909/3037] Built Inaba13.Checks.M27 (189ms)
+✔ [2910/3037] Built Inaba13.Checks.M28 (192ms)
+✔ [2911/3037] Built Inaba13.Checks.M26 (191ms)
+✔ [2912/3037] Built Inaba13.Checks.M25 (211ms)
+✔ [2913/3037] Built Inaba13.Checks.M24 (185ms)
+✔ [2914/3037] Built Inaba13.Checks.M23 (168ms)
+✔ [2915/3037] Built Inaba13.Checks.M22 (402ms)
+✔ [2916/3037] Built Inaba13.Checks.M21 (456ms)
+✔ [2917/3037] Built Inaba13.Checks.M15 (208ms)
+✔ [2918/3037] Built Inaba13.Checks.M14 (216ms)
+✔ [2919/3037] Built Inaba13.Checks.M13 (171ms)
+✔ [2920/3037] Built Inaba13.Checks.M12 (161ms)
+✔ [2921/3037] Built Inaba13.Checks.M10 (175ms)
+✔ [2922/3037] Built Inaba13.Checks.M11 (177ms)
+✔ [2923/3037] Built Inaba13.Checks.M19 (168ms)
+✔ [2924/3037] Built Inaba13.Checks.M17 (188ms)
+✔ [2925/3037] Built Inaba13.Checks.M18 (187ms)
+✔ [2926/3037] Built Inaba13.Checks.M20 (213ms)
+✔ [2927/3037] Built Inaba13.Checks.M16 (207ms)
+✔ [2928/3037] Built Inaba13.Checks.M09 (207ms)
+✔ [2929/3037] Built Inaba13.Checks.M07 (197ms)
+✔ [2930/3037] Built Inaba13.Checks.M08 (170ms)
+✔ [2931/3037] Built Inaba13.Checks.M05 (173ms)
+✔ [2932/3037] Built Inaba13.Checks.M06 (194ms)
+✔ [2933/3037] Built Inaba13.Checks.M03 (176ms)
+✔ [2934/3037] Built Inaba13.Checks.M04 (169ms)
+✔ [2935/3037] Built Inaba13.Checks.M01 (182ms)
+✔ [2936/3037] Built Inaba13.Checks.M02 (166ms)
+✔ [2937/3037] Built Inaba13.Checks.M00 (407ms)
+✔ [2938/3037] Built Inaba13.Envelope (2.7s)
+✔ [2939/3037] Built Inaba13.Neighbors (3.9s)
+✔ [2940/3037] Built Inaba13.Symmetry (2.7s)
+✔ [2941/3037] Built Inaba13.Mesh (4.6s)
+✔ [2942/3037] Built Inaba13.Certificate (5.8s)
+✔ [2943/3037] Built Inaba13.Probability (1.0s)
+✔ [2944/3037] Built Inaba13.Rounding (3.1s)
+✔ [2945/3037] Built Inaba13.Periodize (3.2s)
+✔ [2946/3037] Built Inaba13.Sector (2.1s)
+✔ [2947/3037] Built Inaba13.Planar (4.2s)
+✔ [2948/3037] Built Inaba13.HexRound (4.7s)
+✔ [2949/3037] Built Inaba13.Taylor (4.9s)
+✔ [2950/3037] Built Inaba13.Six (4.0s)
+✔ [2951/3037] Built Inaba13.Grid (4.9s)
+✔ [2952/3037] Built Inaba13.ArcBox (8.5s)
+✔ [2953/3037] Built Inaba13.Diagonal (7.4s)
+✔ [2954/3037] Built Inaba13.HexError (5.7s)
+✔ [2955/3037] Built Inaba13.Canonical (2.4s)
+✔ [2956/3037] Built Inaba13.Dangers (3.9s)
+✔ [2957/3037] Built Inaba13.Sides (6.5s)
+✔ [2958/3037] Built Inaba13.RadialTransfer (2.0s)
+✔ [2959/3037] Built Inaba13.Exposure (2.8s)
+✔ [2960/3037] Built Inaba13.Potential (2.2s)
+✔ [2961/3037] Built Inaba13.PrizeShift (1.0s)
+✔ [2962/3037] Built Inaba13.Vertices (40s)
+✔ [2963/3037] Built Inaba13.Disks (2.6s)
+✔ [2964/3037] Built Inaba13.LowScore (2.5s)
+✔ [2965/3037] Built Inaba13.Paired (4.9s)
+✔ [2966/3037] Built Inaba13.Deep (4.6s)
+✔ [2967/3037] Built Inaba13.ShortRings (2.1s)
+✔ [2968/3037] Built Inaba13.Lookup (1.6s)
+✔ [2969/3037] Built Inaba13.Wedges (3.9s)
+✔ [2970/3037] Built Inaba13.StrideGeometry (4.0s)
+✔ [2971/3037] Built Inaba13.Slices (2.3s)
+✔ [2972/3037] Built Inaba13.Align (2.8s)
+✔ [2973/3037] Built Inaba13.StrideFold (2.2s)
+✔ [2974/3037] Built Inaba13.RayGeometry (3.2s)
+✔ [2975/3037] Built Inaba13.Discount (3.1s)
+✔ [2976/3037] Built Inaba13.StrideSector (2.6s)
+✔ [2977/3037] Built Inaba13.Joint (2.3s)
+✔ [2978/3037] Built Inaba13.RadialIntegral (4.1s)
+✔ [2979/3037] Built Inaba13.Repetitions (1.8s)
+✔ [2980/3037] Built Inaba13.Rim (2.8s)
+✔ [2981/3037] Built Inaba13.Copies (4.8s)
+✔ [2982/3037] Built Inaba13.MarginProbability (2.0s)
+✔ [2983/3037] Built Inaba13.OnePoint (2.0s)
+✔ [2984/3037] Built Inaba13.Primitive (3.0s)
+✔ [2985/3037] Built Inaba13.LocalChance (3.7s)
+✔ [2986/3037] Built Inaba13.Panels (3.0s)
+✔ [2987/3037] Built Inaba13.GroupLaw (2.5s)
+✔ [2988/3037] Built Inaba13.RepairRisk (3.1s)
+✔ [2989/3037] Built Inaba13.Coupling (1.6s)
+✔ [2990/3037] Built Inaba13.Partition (2.8s)
+✔ [2991/3037] Built Inaba13.RepairStep (2.3s)
+✔ [2992/3037] Built Inaba13.Drawing (1.9s)
+✔ [2993/3037] Built Inaba13.StrideLookup (2.2s)
+✔ [2994/3037] Built Inaba13.RepairChance (2.4s)
+✔ [2995/3037] Built Inaba13.Midpoint (5.3s)
+✔ [2996/3037] Built Inaba13.MarginCover (1.8s)
+✔ [2997/3037] Built Inaba13.RepairGroups (2.5s)
+✔ [2998/3037] Built Inaba13.StridePlan (3.1s)
+✔ [2999/3037] Built Inaba13.StrideMass (1.7s)
+✔ [3000/3037] Built Inaba13.RepairCover (2.4s)
+✔ [3001/3037] Built Inaba13.Window (4.9s)
+✔ [3002/3037] Built Inaba13.Repeat (2.2s)
+✔ [3003/3037] Built Inaba13.Rounded (2.3s)
+✔ [3004/3037] Built Inaba13.Search (1.8s)
+✔ [3005/3037] Built Inaba13.ConeIntegral (3.5s)
+✔ [3006/3037] Built Inaba13.Pade (3.6s)
+✔ [3007/3037] Built Inaba13.ConeRates (5.9s)
+✔ [3008/3037] Built Inaba13.Scaling (2.5s)
+✔ [3009/3037] Built Inaba13.Blend (2.0s)
+✔ [3010/3037] Built Inaba13.Pricing (3.3s)
+✔ [3011/3037] Built Inaba13.ConeFrame (7.4s)
+✔ [3012/3037] Built Inaba13.ConeExclude (3.5s)
+✔ [3013/3037] Built Inaba13.ConeSides (3.6s)
+✔ [3014/3037] Built Inaba13.Coordinates (12s)
+✔ [3015/3037] Built Inaba13.ConePanels (5.6s)
+✔ [3016/3037] Built Inaba13.Guard (4.4s)
+✔ [3017/3037] Built Inaba13.ConeRow (4.1s)
+✔ [3018/3037] Built Inaba13.Exclusion (2.1s)
+✔ [3019/3037] Built Inaba13.ConeBound (4.5s)
+✔ [3020/3037] Built Inaba13.RatGeometry (2.3s)
+✔ [3021/3037] Built Inaba13.RatPanels (2.0s)
+✔ [3022/3037] Built Inaba13.ConeResult (4.6s)
+✔ [3023/3037] Built Inaba13.RatCell (3.4s)
+✔ [3024/3037] Built Inaba13.Reduced (3.5s)
+✔ [3025/3037] Built Inaba13.RatBook (1.9s)
+✔ [3026/3037] Built Inaba13.Packed (2.3s)
+✔ [3027/3037] Built Inaba13.RatExamples (2.5s)
+✔ [3028/3037] Built Inaba13.PaidCell (5.2s)
+✔ [3029/3037] Built Inaba13.TableSound (2.5s)
+✔ [3030/3037] Built Inaba13.RaySound (1.9s)
+✔ [3031/3037] Built Inaba13.Addr (1.8s)
+✔ [3032/3037] Built Inaba13.MassSound (1.9s)
+✔ [3033/3037] Built Inaba13.Schedule (3.9s)
+✔ [3034/3037] Built Inaba13.Closing (1.5s)
+✔ [3035/3037] Built Inaba13.Ledger (1.7s)
+✔ [3036/3037] Built Inaba13 (2.1s)
+Build completed successfully (3037 jobs).
+Build OK 2026-12-17T22:14:11Z
+def Inaba13.DiskCover13 : (Fin 13 → ℂ) → Prop :=
+fun p =>
+  ∃ C,
+    C.card ≤ 13 ∧
+      ((↑C).PairwiseDisjoint fun c => Metric.closedBall c 1) ∧ ∀ (i : Fin 13), ∃ c ∈ C, p i ∈ Metric.ball c 1
+def Inaba13.Deep.cap.{u_1} : {ι : Type u_1} → [Fintype ι] → (ι → ℂ) → Ω → ℝ :=
+fun {ι} [Fintype ι] p u => min (trial p u) ↑(Fintype.card ι - 1)
+def Inaba13.Deep.low.{u_1} : {ι : Type u_1} → [Fintype ι] → (ι → ℂ) → Set Ω :=
+fun {ι} [Fintype ι] p => {u | trial p u < ↑(Fintype.card ι - 1)}
+Inaba13.Deep.both (x y : ℂ) (h : critical (dist x y)) :
+  116e-4 / 12 ≤ ∫ (u : Ω), Deep.dark (place u x) (place u y) ∂sample
+Inaba13.Deep.rows.{u_1} {ι : Type u_1} [Fintype ι] (x : ι → ℂ) (hn : Fintype.card ι = 13) {a b : ι} (hne : a ≠ b)
+  (ha : 79 / 75 < gap (x a) ^ 2) (hb : 79 / 75 < gap (x b) ^ 2) : 23 ≤ totalScore x
+Inaba13.Deep.capped_mean.{u_1} {ι : Type u_1} [Fintype ι] (est : Wide.Estimate) (p : ι → ℂ) (hp : Function.Injective p)
+  (hd : ∀ (i j : ι), dist (p i) (p j) ≤ 48) (hn : 2 ≤ Fintype.card ι) (hm : Fintype.card ι ≤ 13) :
+  ∫ (u : Ω), Deep.cap p u ∂sample < 0.99366 * ↑(Fintype.card ι - 1)
+Inaba13.Deep.low_probability.{u_1} {ι : Type u_1} [Fintype ι] (est : Wide.Estimate) (p : ι → ℂ)
+  (hp : Function.Injective p) (hd : ∀ (i j : ι), dist (p i) (p j) ≤ 48) (hn : 2 ≤ Fintype.card ι)
+  (hm : Fintype.card ι ≤ 13) : 634e-5 < sample.real (Deep.low p)
+'Inaba13.Deep.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+Inaba13.thirteen_moment.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℂ) (hp : Function.Injective p)
+  (hd : ∀ (i j : ι), dist (p i) (p j) ≤ 48) (hn : 2 ≤ Fintype.card ι) (hm : Fintype.card ι ≤ 13) :
+  ∫ (u : Ω), Deep.cap p u ∂sample < 0.99366 * ↑(Fintype.card ι - 1) ∧ 634e-5 < sample.real (Deep.low p)
+'Inaba13.thirteen_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Inaba13.goodAngles.{u_1} : {ι : Type u_1} → (ι → ℂ) → Set ℝ :=
+fun {ι} p => {t | ∃ b, ∀ (i : ι), gap (rot t * p i + b) < 1}
+def Inaba13.goodTrials.{u_1} : {ι : Type u_1} → (ι → ℂ) → Set Ω :=
+fun {ι} p => {u | ∀ (i : ι), gap (place u (p i)) < 1}
+def Inaba13.Margin.safeTrials.{u_1} : {ι : Type u_1} → (ι → ℂ) → Set Ω :=
+fun {ι} p => {u | ∀ (i : ι), gap (place u (p i)) < Margin.radius}
+def Inaba13.Margin.radius : ℝ :=
+1 - 1 / 10000000000
+Inaba13.cover_with_margin (s : Finset ℂ) (hn : s.card ≤ 13) :
+  ∃ C,
+    C.card ≤ s.card ∧
+      (∀ a ∈ C, ∀ b ∈ C, a ≠ b → 2 + 1 / 10000000 ≤ dist a b) ∧ ∀ x ∈ s, ∃ c ∈ C, dist x c < 1 - 1 / 20000000
+Inaba13.probability_with_margin.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℂ) (hd : ∀ (i j : ι), dist (p i) (p j) ≤ 48)
+  (hm : Fintype.card ι ≤ 13) : 768e-11 < sample.real (Margin.safeTrials p)
+'Inaba13.cover_with_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.probability_with_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Inaba13.thirteen (p : Fin 13 → ℂ) : DiskCover13 p
+Inaba13.thirteen_plane (p : Fin 13 → EuclideanSpace ℝ (Fin 2)) :
+  ∃ C, C.card ≤ 13 ∧ ((↑C).PairwiseDisjoint fun c => Metric.closedBall c 1) ∧ ∀ (i : Fin 13), ∃ c ∈ C, dist (p i) c < 1
+Inaba13.cover_le_thirteen (s : Finset ℂ) (hs : s.card ≤ 13) : Covered s
+Inaba13.thirteen_probability.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℂ) (hd : ∀ (i j : ι), dist (p i) (p j) ≤ 48)
+  (hm : Fintype.card ι ≤ 13) : 634e-5 < uniform.real (goodAngles p) ∧ 108e-10 < sample.real (goodTrials p)
+'Inaba13.thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.cover_le_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure Inaba13.Groups.Plan (s : Finset ℂ) (B : Finset (Finset ℂ)) : Prop
+number of parameters: 2
+fields:
+  Inaba13.Groups.Plan.exists_block : B.Nonempty
+  Inaba13.Groups.Plan.covers : ∀ (x : ℂ), x ∈ s ↔ ∃ b ∈ B, x ∈ b
+  Inaba13.Groups.Plan.used : ∀ b ∈ B, s.Nonempty → b.Nonempty
+  Inaba13.Groups.Plan.small : ∀ b ∈ B, Inaba13.Small b
+  Inaba13.Groups.Plan.apart : ∀ b ∈ B, ∀ c ∈ B, b ≠ c → Apart b c
+constructor:
+  Inaba13.Groups.Plan.mk {s : Finset ℂ} {B : Finset (Finset ℂ)} (exists_block : B.Nonempty)
+    (covers : ∀ (x : ℂ), x ∈ s ↔ ∃ b ∈ B, x ∈ b) (used : ∀ b ∈ B, s.Nonempty → b.Nonempty)
+    (small : ∀ b ∈ B, Inaba13.Small b) (apart : ∀ b ∈ B, ∀ c ∈ B, b ≠ c → Apart b c) : Groups.Plan s B
+def Inaba13.Groups.pass : Finset ℂ → ℝ → Set Ω :=
+fun s r => {u | ∀ x ∈ s, gap (place u x) < r}
+def Inaba13.Groups.Bounds.{u_1} : {A : Type u_1} →
+  [inst : MeasurableSpace A] → MeasureTheory.Measure A → (B : Finset (Finset ℂ)) → ({ x // x ∈ B } → A → ℝ) → Prop :=
+fun {A} [MeasurableSpace A] μ B θ =>
+  108e-10 < (μ.prod (Groups.shifts B)).real (Groups.successful B 1 θ) ∧
+    768e-11 < (μ.prod (Groups.shifts B)).real (Groups.successful B Margin.radius θ)
+def Inaba13.Groups.successful.{u_1} : (B : Finset (Finset ℂ)) →
+  {A : Type u_1} → ℝ → ({ x // x ∈ B } → A → ℝ) → Set (A × ({ x // x ∈ B } → Groups.Shift)) :=
+fun B {A} r θ => {u | ∀ (i : { x // x ∈ B }), (θ i u.1, u.2 i) ∈ Groups.pass (↑i) r}
+def Inaba13.Margin.Clear : Finset ℂ → Finset ℂ → Prop :=
+fun s C =>
+  C.card ≤ s.card ∧
+    (∀ a ∈ C, ∀ b ∈ C, a ≠ b → 2 + 1 / 10000000000 ≤ dist a b) ∧ ∀ x ∈ s, ∃ c ∈ C, dist x c < 1 - 1 / 20000000000
+Inaba13.Groups.hit_mean (x : ℂ) : 0.906 ≤ ∫ (u : Ω), Groups.hit (place u x) ∂sample
+Inaba13.Groups.union_bound (s : Finset ℂ) (r t : ℝ) (hr : Margin.radius ≤ r) : 1 - 94e-3 * ↑s.card ≤ Groups.chance s r t
+Inaba13.Groups.coupled.{u_1} {s : Finset ℂ} {B : Finset (Finset ℂ)} {A : Type u_1} [MeasurableSpace A]
+  {μ : MeasureTheory.Measure A} [MeasureTheory.IsProbabilityMeasure μ] {θ : { x // x ∈ B } → A → ℝ}
+  (est : Wide.Estimate) (plan : Groups.Plan s B) (hs : s.card ≤ 13)
+  (hθ : ∀ (i : { x // x ∈ B }), MeasureTheory.MeasurePreserving (θ i) μ uniform) : Groups.Bounds μ B θ
+Inaba13.Groups.realized.{u_1} {s : Finset ℂ} {B : Finset (Finset ℂ)} (p : Groups.Plan s B) {A : Type u_1}
+  (θ : { x // x ∈ B } → A → ℝ) (u : A × ({ x // x ∈ B } → Groups.Shift)) {r : ℝ} (hr : r ≤ 1)
+  (h : u ∈ Groups.successful B r θ) :
+  have C := Groups.centres p θ u;
+  C.card ≤ s.card ∧ (∀ a ∈ C, ∀ b ∈ C, a ≠ b → 2 ≤ dist a b) ∧ ∀ x ∈ s, ∃ c ∈ C, dist x c < r
+Inaba13.Margin.sample_clear.{u_1} {s : Finset ℂ} {B : Finset (Finset ℂ)} (p : Groups.Plan (Margin.shrink s) B)
+  {A : Type u_1} (θ : { x // x ∈ B } → A → ℝ) (u : A × ({ x // x ∈ B } → Groups.Shift))
+  (h : u ∈ Groups.successful B Margin.radius θ) : Margin.Clear s (Margin.expand (Groups.centres p θ u))
+Inaba13.cover_plane (s : Finset (EuclideanSpace ℝ (Fin 2))) (hs : s.card ≤ 13) :
+  ∃ C,
+    C.card ≤ s.card ∧
+      (∀ a ∈ C, ∀ b ∈ C, a ≠ b → 2 + 1 / 10000000 ≤ dist a b) ∧
+        ((↑C).PairwiseDisjoint fun c => Metric.closedBall c 1) ∧ ∀ x ∈ s, ∃ c ∈ C, dist x c < 1 - 1 / 20000000
+Inaba13.thirteen_grouped (s : Finset ℂ) (hs : s.card ≤ 13) :
+  ∃ B,
+    Groups.Plan s B ∧
+      ∀ {A : Type} [inst : MeasurableSpace A] (μ : MeasureTheory.Measure A) [MeasureTheory.IsProbabilityMeasure μ]
+        (θ : { x // x ∈ B } → A → ℝ),
+        (∀ (i : { x // x ∈ B }), MeasureTheory.MeasurePreserving (θ i) μ uniform) → Groups.Bounds μ B θ
+Inaba13.thirteen_sampler (s : Finset ℂ) (hs : s.card ≤ 13) :
+  ∃ B,
+    ∃ (p : Groups.Plan (Margin.shrink s) B),
+      (Groups.Bounds uniform B fun x => id) ∧
+        (Groups.Bounds (MeasureTheory.Measure.pi fun x => uniform) B fun i => Function.eval i) ∧
+          ∀ u ∈ Groups.successful B Margin.radius fun x => id,
+            Margin.Clear s (Margin.expand (Groups.centres p (fun x => id) u))
+'Inaba13.cover_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_sampler' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Inaba13.Repair.ready.{u_1} : {ι : Type u_1} → [Fintype ι] → (ι → ℂ) → Prop :=
+fun {ι} [Fintype ι] x => (∀ (j : ι), gap (x j) ≤ Joint.rho) ∨ ∃ i k, Repair.valid x i k
+def Inaba13.Repair.valid.{u_1} : {ι : Type u_1} → [Fintype ι] → (ι → ℂ) → ι → ℤ × ℤ → Prop :=
+fun {ι} [Fintype ι] x i k =>
+  1 ≤ gap (x i) ∧
+    gap (x i) < 1.027 ∧
+      (∀ (j : ι), gap (x j) ≤ gap (x i)) ∧
+        gap (x i) = ‖x i - lat k‖ ∧ ∀ j ∈ others i, gap (Repair.target x i k + Joint.rel x i j) < Joint.rho
+def Inaba13.Joint.rho : ℝ :=
+0.9999999
+def Inaba13.Repair.Corrected : Finset ℂ → ℝ → Groups.Shift → Groups.Shift → Prop :=
+fun s t u v => ‖Repair.delta v u‖ < 27001e-6 ∧ ∀ x ∈ s, gap (place (t, v) x) ≤ Joint.rho
+def Inaba13.Repair.Clear : Finset ℂ → Finset ℂ → Prop :=
+fun s C =>
+  C.card ≤ s.card ∧
+    (∀ a ∈ C, ∀ b ∈ C, a ≠ b → 2 + 1 / 10000000 ≤ dist a b) ∧ ∀ x ∈ s, ∃ c ∈ C, dist x c < 1 - 1 / 20000000
+def Inaba13.Groups.Test.allPass.{u_1} : (B : Finset (Finset ℂ)) →
+  {A : Type u_1} → (Finset ℂ → Set Ω) → ({ x // x ∈ B } → A → ℝ) → Set (A × ({ x // x ∈ B } → Groups.Shift)) :=
+fun B {A} E θ => {u | ∀ (i : { x // x ∈ B }), (θ i u.1, u.2 i) ∈ E ↑i}
+Inaba13.Repair.loss_bound.{u_1} {ι : Type u_1} [Fintype ι] (v : ι → ℂ) (i : ι) (c : ℂ) (hm : Fintype.card ι ≤ 13) :
+  ∫ (p : ℝ × ℝ), Repair.loss v i (c + chart p.1 p.2) ∂square ≤ 2602e-7
+Inaba13.Repair.move.{u_1} {ι : Type u_1} [Fintype ι] (x : ι → ℂ) (h : Repair.ready x) :
+  ∃ d, ‖d‖ < 27001e-6 ∧ ∀ (j : ι), gap (x j + d) ≤ Joint.rho
+Inaba13.Repair.probability.{u_1} {ι : Type u_1} [Fintype ι] (x : ι → ℂ) (est : Wide.Estimate)
+  (hp : Function.Injective x) (hd : ∀ (i j : ι), dist (x i) (x j) ≤ 48) (hn : 2 ≤ Fintype.card ι)
+  (hm : Fintype.card ι ≤ 13) : 29574e-7 < sample.real (Repair.accepted x)
+Inaba13.Repair.grouped.{u_1} {s : Finset ℂ} {B : Finset (Finset ℂ)} {A : Type u_1} [MeasurableSpace A]
+  {μ : MeasureTheory.Measure A} [MeasureTheory.IsProbabilityMeasure μ] {θ : { x // x ∈ B } → A → ℝ}
+  (est : Wide.Estimate) (plan : Groups.Plan s B) (hs : s.card ≤ 13)
+  (hθ : ∀ (i : { x // x ∈ B }), MeasureTheory.MeasurePreserving (θ i) μ uniform) :
+  29574e-7 < (μ.prod (Groups.shifts B)).real (Groups.Test.allPass B Repair.attempt θ)
+Inaba13.thirteen_repaired (s : Finset ℂ) (hs : s.card ≤ 13) :
+  ∃ B,
+    ∃ (p : Groups.Plan (Repair.shrink s) B),
+      29574e-7 < (uniform.prod (Groups.shifts B)).real (Groups.Test.allPass B Repair.attempt fun x => id) ∧
+        ∀ u ∈ Groups.Test.allPass B Repair.attempt fun x => id,
+          ∃ v,
+            (∀ (i : { x // x ∈ B }), Repair.Corrected (↑i) u.1 (u.2 i) (v i)) ∧
+              Repair.Clear s (Repair.expand (Groups.centres p (fun x => id) (u.1, v)))
+def Inaba13.Repeat.iid.{u_1} : {X : Type u_1} →
+  [inst : MeasurableSpace X] → MeasureTheory.Measure X → (n : ℕ) → MeasureTheory.Measure (Fin n → X) :=
+fun {X} [MeasurableSpace X] μ n => MeasureTheory.Measure.pi fun x => μ
+def Inaba13.Repeat.hit.{u_1} : {X : Type u_1} → Set X → (n : ℕ) → Set (Fin n → X) :=
+fun {X} E n => {u | ∃ i, u i ∈ E}
+def Inaba13.Repeat.good : (B : Finset (Finset ℂ)) → Set (ℝ × ({ x // x ∈ B } → Groups.Shift)) :=
+fun B => Groups.Test.allPass B Repair.attempt fun x => id
+def Inaba13.Repeat.draw : (B : Finset (Finset ℂ)) → MeasureTheory.Measure (ℝ × ({ x // x ∈ B } → Groups.Shift)) :=
+fun B => uniform.prod (Groups.shifts B)
+Inaba13.Repeat.probability.{u_1} {X : Type u_1} [MeasurableSpace X] (μ : MeasureTheory.Measure X)
+  [MeasureTheory.IsProbabilityMeasure μ] {E : Set X} (he : MeasurableSet E) (n : ℕ) :
+  (Repeat.iid μ n).real (Repeat.hit E n) = 1 - (1 - μ.real E) ^ n
+Inaba13.thirteen_repeated (s : Finset ℂ) (hs : s.card ≤ 13) :
+  ∃ B,
+    ∃ (p : Groups.Plan (Repair.shrink s) B),
+      (∀ (n : ℕ), 0 < n → 1 - 0.9970426 ^ n < (Repeat.iid (Repeat.draw B) n).real (Repeat.hit (Repeat.good B) n)) ∧
+        0.9999946 < (Repeat.iid (Repeat.draw B) 4096).real (Repeat.hit (Repeat.good B) 4096) ∧
+          ∀ (n : ℕ),
+            ∀ u ∈ Repeat.hit (Repeat.good B) n,
+              ∃ i v,
+                (∀ (j : { x // x ∈ B }), Repair.Corrected (↑j) (u i).1 ((u i).2 j) (v j)) ∧
+                  Repair.Clear s (Repair.expand (Groups.centres p (fun x => id) ((u i).1, v)))
+'Inaba13.thirteen_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Inaba13.Witness.Geometry.{u_1} : {ι : Type u_1} → (ι → ℂ) → (ι → Witness.Point) → Prop :=
+fun {ι} p c =>
+  (∀ (i : ι), dist (p i) (Witness.grid (c i)) < 1 - 4 / 100000000) ∧
+    ∀ (i j : ι), c i ≠ c j → 2 + 8 / 100000000 ≤ dist (Witness.grid (c i)) (Witness.grid (c j))
+def Inaba13.Witness.check : {n : ℕ} → ℤ → (Fin n → Witness.Point) → (Fin n → Witness.Point) → Bool :=
+fun {n} d p c =>
+  decide (0 < d) &&
+    (List.finRange n).all fun i => Witness.hit d (p i) (c i) && (List.finRange n).all fun j => Witness.apart (c i) (c j)
+def Inaba13.Witness.scale : ℤ :=
+100000000
+def Inaba13.Witness.decode : ℤ → Witness.Point → ℂ :=
+fun d p => { re := ↑p.1 / ↑d, im := ↑p.2 / ↑d }
+def Inaba13.Witness.grid : Witness.Point → ℂ :=
+Witness.decode Witness.scale
+def Inaba13.Witness.hit : ℤ → Witness.Point → Witness.Point → Bool :=
+fun d x c =>
+  decide ((Witness.scale * x.1 - d * c.1) ^ 2 + (Witness.scale * x.2 - d * c.2) ^ 2 < ((Witness.scale - 4) * d) ^ 2)
+def Inaba13.Witness.apart : Witness.Point → Witness.Point → Bool :=
+fun a b => decide (a = b) || decide ((2 * Witness.scale + 8) ^ 2 ≤ (a.1 - b.1) ^ 2 + (a.2 - b.2) ^ 2)
+Inaba13.Witness.check_iff {n : ℕ} {d : ℤ} {p c : Fin n → Witness.Point} :
+  Witness.check d p c = true ↔ 0 < d ∧ Witness.Geometry (Witness.decode d ∘ p) c
+Inaba13.Witness.sound {n : ℕ} {d : ℤ} {p c : Fin n → Witness.Point} (h : Witness.check d p c = true) :
+  ∃ C,
+    C.card ≤ n ∧
+      ((↑C).PairwiseDisjoint fun z => Metric.closedBall z 1) ∧
+        ∀ (i : Fin n), ∃ z ∈ C, dist (Witness.decode d (p i)) z < 1
+Inaba13.Witness.counted {n : ℕ} {d : ℤ} {p c : Fin n → Witness.Point} (h : Witness.check d p c = true) :
+  ∃ C,
+    C.card ≤ (Finset.image c Finset.univ).card ∧
+      ((↑C).PairwiseDisjoint fun z => Metric.closedBall z 1) ∧
+        ∀ (i : Fin n), ∃ z ∈ C, dist (Witness.decode d (p i)) z < 1
+Inaba13.Witness.bounded {d : ℤ} (hd : 0 < d) {n : ℕ} (p : Fin n → Witness.Point) (h : ∃ c, Witness.check d p c = true) :
+  ∃ z < Witness.radix ^ n, Witness.check d p (Witness.candidate d p z) = true
+Inaba13.thirteen_grid.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℂ) (hn : Fintype.card ι ≤ 13) :
+  ∃ c, Witness.Geometry p c
+Inaba13.thirteen_solve {n : ℕ} (hn : n ≤ 13) (d : ℤ) (hd : 0 < d) (p hint : Fin n → ℤ × ℤ) :
+  Witness.check d p (Witness.solve d p hint) = true
+Inaba13.thirteen_rational {n : ℕ} (hn : n ≤ 13) (d : ℤ) (hd : 0 < d) (p : Fin n → ℤ × ℤ) :
+  ∃ c, Witness.check d p c = true
+'Inaba13.thirteen_repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Witness.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Witness.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Inaba13.Joint.guard (w : ℂ) :
+  ∃ g,
+    Short.Mass g (2 * 271e-4 * 1.027 * Joint.span w) ∧
+      (∀ (z : ℂ), 0 ≤ g z) ∧ ∀ (z : ℂ), 1 ≤ ‖z‖ → ‖z‖ < 1.027 → Joint.Risk w (radial z) → 1 ≤ g z
+Inaba13.Joint.four (v : ℂ) : ∃ c, ∀ (k : ℤ × ℤ), ‖lat k - v‖ < 2 → c (Joint.parity k) = k
+Inaba13.Joint.transfer_mass {R : Set ℂ} (hm : MeasurableSet R) :
+  MeasureTheory.Integrable (Joint.transfer R) MeasureTheory.volume ∧ ∫ (z : ℂ), Joint.transfer R z ≤ 0
+Inaba13.Joint.prize_bound.{u_1} {ι : Type u_1} [Fintype ι] (v : ι → ℂ) (i : ι) (c : ℂ) (hm : Fintype.card ι ≤ 13) :
+  ∫ (p : ℝ × ℝ), Joint.prize v i (c + chart p.1 p.2) ∂square ≤ 26e-5
+Inaba13.Joint.pointwise.{u_1} {ι : Type u_1} [Fintype ι] (x : ι → ℂ) (hm : Fintype.card ι ≤ 13) (z : ℂ) :
+  ↑(Fintype.card ι - 1) ≤
+    min (totalScore fun i => x i + z) ↑(Fintype.card ι - 1) +
+      ↑(Fintype.card ι - 1) * (Joint.coeff * (Joint.success x).indicator 1 z + Joint.marks x z)
+Inaba13.Joint.average.{u_1} {ι : Type u_1} [Fintype ι] (x : ι → ℂ) (hm : Fintype.card ι ≤ 13) :
+  ↑(Fintype.card ι - 1) ≤
+    ∫ (u : Ω), Deep.cap x u ∂sample + ↑(Fintype.card ι - 1) * (Joint.coeff * sample.real (goodTrials x) + 338e-5)
+Inaba13.Joint.quantitative.{u_1} {ι : Type u_1} [Fintype ι] (x : ι → ℂ) (est : Wide.Estimate)
+  (hp : Function.Injective x) (hd : ∀ (i j : ι), dist (x i) (x j) ≤ 48) (hn : 2 ≤ Fintype.card ι)
+  (hm : Fintype.card ι ≤ 13) : 108e-10 < sample.real (goodTrials x)
+Inaba13.Joint.arbitrary.{u_1} (est : Wide.Estimate) {ι : Type u_1} [Fintype ι] (p : ι → ℂ)
+  (hd : ∀ (i j : ι), dist (p i) (p j) ≤ 48) (hn : Fintype.card ι ≤ 13) :
+  634e-5 < uniform.real (goodAngles p) ∧ 108e-10 < sample.real (goodTrials p)
+'Inaba13.Joint.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Inaba13.Wide.Estimate : Prop :=
+∀ (r : ℝ), 0 < r → r ≤ 48 → circleCorrection r ≤ Wide.ceiling r
+def Inaba13.Wide.ceiling : ℝ → ℝ :=
+fun r => if critical r then 1933e-5 else if r ≤ 65 / 16 then 1345e-5 else 1737e-5
+Inaba13.Fine.numeric : Fine.acc 1920 = 11290796200280 ∧ Fine.w 1920 = 0
+Inaba13.Fine.base : baseMass ≤ 58806231e-9
+Inaba13.Wide.count.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℂ) : 3 * ∑ i, Wide.deg p i ≤ 2 * ∑ i, Wide.size p i
+Inaba13.Wide.expected.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℂ) (est : Wide.Estimate) (hp : Function.Injective p)
+  (hd : ∀ (i j : ι), dist (p i) (p j) ≤ 48) (hn : 2 ≤ Fintype.card ι) (hm : Fintype.card ι ≤ 13) :
+  ∫ (u : Ω), trial p u ∂sample < 0.99454 * ↑(Fintype.card ι - 1)
+Inaba13.Wide.cost_total.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℂ) (hn : 2 ≤ Fintype.card ι)
+  (hm : Fintype.card ι ≤ 13) : ∑ i, ∑ j ∈ others i, Wide.cost (dist (p i) (p j)) < 0.99454 * ↑(Fintype.card ι - 1)
+Inaba13.Fast.sandwich {a b : ℝ} (h : Cone.Interval a b) :
+  Fast.belowG (Fast.trans a b) ≤ ∫ (x : ℝ) in a..b, Area.g x ∧ ∫ (x : ℝ) in a..b, Area.g x ≤ Fast.above (Fast.trans a b)
+Inaba13.Fast.pay_sound {L h i j : ℕ} (hp : 0 < L) (hj : j ≤ i) (hi : 2 * i + j ≤ L) (he : 0 < Fast.tol L h)
+  (hd : Fast.tol L h ≤ 1 / 20) (w : ℕ) :
+  envelopeMean (Fast.centre L i j) (Fast.tol L h) + 1 ≤ Fast.sc (Fast.pay L h i j w)
+Inaba13.Fast.Certified.good {L h : ℕ} {w : ℕ → ℕ} (ht : Fast.Certified L h w) (hp : 0 < L) (he : 0 < Fast.tol L h)
+  (hd : Fast.tol L h ≤ 1 / 20) : Fast.Good L h w
+Inaba13.Fast.position {L : ℕ} (w : ℕ → ℕ) (hL : 0 < L) (q u v : ℕ) :
+  Fast.query w L q u v = Fast.load w L (Fixed.rep L (Fast.site q u v))
+Inaba13.Fast.hex_error {L K q i u v : ℕ} (hL : 0 < L) (hq : q < 100000) (hi : i < 2 * K) (h : v ≤ u)
+  (hu' : ↑u = Fixed.bits (Fixed.scaledX (Fixed.theta K i))) (hv' : ↑v = Fixed.bits (Fixed.scaledY (Fixed.theta K i))) :
+  ‖polarMid L K q i - snap L (Fast.site q u v)‖ ≤ 148 / (128 * ↑L)
+'Inaba13.Fast.hex_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Inaba13.Fast.MassTree.valid {w : ℕ → ℕ} {L s x y n cap q r : ℕ} (h : Fast.MassTree w L s x y n cap q r) (i : ℕ) :
+  i < r → Fast.tally w L (q + s * i) x y n ≤ cap
+Inaba13.Fast.Prepared.sums {w : ℕ → ℕ} {x y : ℕ} {v : Stride.Block} (cert : Fast.Prepared v w x y) (hv : v.Fit)
+  (hd : Fast.tolerance v ≤ 1 / 20) : v.Sums
+Inaba13.Fast.connected : Fast.chainTest Fast.jobs = (6250, true)
+Inaba13.Fast.counts :
+  (List.map (fun a => a.v.n) Fast.jobs).sum = 13716 ∧ (List.map (fun a => a.v.n * (2 * a.v.K)) Fast.jobs).sum = 26071712
+Inaba13.Fast.all_radii : Wide.Estimate
+'Inaba13.Fast.connected' depends on axioms: [propext]
+'Inaba13.Fast.counts' depends on axioms: [propext]
+'Inaba13.Fast.pay_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Fast.all_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Fine.numeric' does not depend on any axioms
+'Inaba13.Fine.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Wide.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Wide.cost_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Fast.weights3_valid' depends on axioms: [propext]
+'Inaba13.Fast.sums12' depends on axioms: [propext]
+Axiom check passed for all eighteen checked results.
+def Inaba13.TableBounds : Prop :=
+RingBounds 1048576 128 512 0 ∧
+  RingBounds 262144 128 512 0 ∧
+    RingBounds 65536 128 512 0 ∧
+      RingBounds 16384 128 512 0 ∧
+        RingBounds 4096 128 256 84690 ∧
+          RingBounds 2048 128 4032 127923 ∧ RingBounds 8192 16128 16640 192696 ∧ RingBounds 2048 4160 98304 114672
+def Inaba13.RingBounds : ℕ → ℕ → ℕ → ℕ → Prop :=
+fun L p Q m => ∀ (q : ℕ), p ≤ q → q < Q → meshSum L Q q ≤ 24 * ↑Q * (↑m / 10000000)
+def Inaba13.meshSum : ℕ → ℕ → ℕ → ℝ :=
+fun L Q q => ∑ i ∈ Finset.range (24 * Q), envelopeMean (polarMid L Q q i) (radiusErr L)
+def Inaba13.envelopeMean : ℂ → ℝ → ℝ :=
+fun c δ => ∫ (p : ℝ × ℝ), envelope (chart p.1 p.2) c δ ∂square
+def Inaba13.envelope : ℂ → ℂ → ℝ → ℝ :=
+fun x c δ =>
+  if 79 / 75 < gap x ^ 2 then if gap (x + c) ≤ gap x + δ then 0 else -1
+  else if gap (x + c) ≤ gap x + δ ∧ 1 ≤ gap x ∧ nearBlock x c δ then 12 else 0
+Inaba13.base_bound : baseMass ≤ 589e-4
+Inaba13.tiny_circle {r : ℝ} (hr : 0 < r) (hu : r ≤ 1 / 8192) : circleCorrection r ≤ 129e-4
+Inaba13.edge_bound.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℂ) (hn : Fintype.card ι = 13) :
+  (criticalGraph p).edgeFinset.card ≤ 56
+Inaba13.noShift_total.{u_1} {ι : Type u_1} [Fintype ι] {x : ι → ℂ} (h : NoShift x) (hn : 2 ≤ Fintype.card ι)
+  (hm : Fintype.card ι ≤ 13) : ↑(Fintype.card ι - 1) ≤ totalScore x
+Inaba13.pair_mean (x y : ℂ) : ∫ (u : Ω), pair x y u ∂sample = radialMean (dist x y)
+Inaba13.mesh_upper {L Q q : ℕ} (hL : 0 < L) (hq : q < Q) {r : ℝ} (hr : ↑q / ↑L ≤ r) (hr' : r ≤ (↑q + 1) / ↑L) :
+  circleCorrection r ≤ meshSum L Q q / (24 * ↑Q)
+Inaba13.rounding_slack {L : ℕ} (hL : 0 < L) {c : ℂ} {k : ℤ × ℤ} (h : Snaps L c k) :
+  ‖c - snap L k‖ + radiusErr L ≤ tolerance L
+Inaba13.certify_ring {L p Q m : ℕ} (hL : 0 < L) (locations : ℕ → ℕ → ℤ × ℤ) (weights : ℕ → ℕ → ℤ)
+  (hs : ∀ (q : ℕ), p ≤ q → q < Q → ∀ i < 24 * Q, Snaps L (polarMid L Q q i) (locations q i))
+  (hi :
+    ∀ (q : ℕ),
+      p ≤ q → q < Q → ∀ i < 24 * Q, envelopeMean (snap L (locations q i)) (tolerance L) ≤ ↑(weights q i) / 10000000)
+  (hw : ∀ (q : ℕ), p ≤ q → q < Q → ∑ i ∈ Finset.range (24 * Q), weights q i ≤ 24 * ↑Q * ↑m) : RingBounds L p Q m
+Inaba13.cover_of_table (checked : TableBounds) (s : Finset ℂ) (hs : s.card ≤ 13) : Covered s
+Inaba13.probability_of_table.{u_1} {ι : Type u_1} [Fintype ι] (h : TableBounds) (p : ι → ℂ) (hp : Function.Injective p)
+  (hd : ∀ (i j : ι), dist (p i) (p j) ≤ 48) (hn : 2 ≤ Fintype.card ι) (hm : Fintype.card ι ≤ 13) :
+  6e-3 < uniform.real (goodAngles p) ∧ 0 < sample.real (goodTrials p)
+Inaba13.thirteen_of_table (checked : TableBounds) (p : Fin 13 → ℂ) : DiskCover13 p
+'Inaba13.base_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.tiny_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.mesh_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.certify_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.probability_of_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_of_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Inaba13.RemainingBounds : Prop :=
+RingBounds 16384 128 512 0 ∧
+  RingBounds 4096 128 256 84690 ∧
+    RingBounds 2048 128 4032 127923 ∧ RingBounds 8192 16128 16640 192696 ∧ RingBounds 2048 4160 98304 114672
+def Inaba13.Fixed.Checks : Prop :=
+Fixed.Row 16384 128 512 0 ∧
+  Fixed.Row 4096 128 256 84690 ∧
+    Fixed.Row 2048 128 4032 127923 ∧ Fixed.Row 8192 16128 16640 192696 ∧ Fixed.Row 2048 4160 98304 114672
+def Inaba13.Fixed.Row : ℕ → ℕ → ℕ → ℕ → Prop :=
+fun L p Q m => ∃ w, Fixed.EntryBounds L p Q w ∧ Fixed.SumBounds L p Q m w
+def Inaba13.Fixed.EntryBounds : ℕ → ℕ → ℕ → (ℤ × ℤ → ℤ) → Prop :=
+fun L p Q w => ∀ (k : ℤ × ℤ), Fixed.Wedge L k → Fixed.Used L p Q k → Fixed.value L k.1 k.2 ≤ ↑(w k) / 10000000
+def Inaba13.Fixed.SumBounds : ℕ → ℕ → ℕ → ℕ → (ℤ × ℤ → ℤ) → Prop :=
+fun L p Q m w => ∀ (q : ℕ), p ≤ q → q < Q → Fixed.rowSum L Q q w ≤ 2 * ↑Q * ↑m
+Inaba13.Short.major_int {c : ℂ} {δ : ℝ} (h : Short.Small c δ) :
+  MeasureTheory.Integrable (Short.major c) MeasureTheory.volume ∧ ∫ (z : ℂ), Short.major c z ≤ -439992e-8
+Inaba13.Short.mean_pair {c : ℂ} {δ : ℝ} (h : Short.Small c δ) : envelopeMean c δ + envelopeMean (-c) δ ≤ 0
+Inaba13.first_three : RingBounds 1048576 128 512 0 ∧ RingBounds 262144 128 512 0 ∧ RingBounds 65536 128 512 0
+Inaba13.table_iff_remaining : TableBounds ↔ RemainingBounds
+Inaba13.meshSum_sector (L Q q : ℕ) : meshSum L Q q = 12 * sectorSum L Q q
+Inaba13.Fixed.sample_snaps {L Q q i : ℕ} (hL : 0 < L) (hq : q < 100000) (hi : i < 2 * Q) :
+  Snaps L (polarMid L Q q i) (Fixed.location Q q i)
+Inaba13.Fixed.rep_ok {L : ℕ} (hL : 0 < L) (k : ℤ × ℤ) :
+  Fixed.Wedge L (Fixed.rep L k) ∧ Fixed.value L (Fixed.rep L k).1 (Fixed.rep L k).2 = Fixed.value L k.1 k.2
+Inaba13.Fixed.table_of_checks (h : Fixed.Checks) : TableBounds
+Inaba13.thirteen_of_remaining (h : RemainingBounds) (p : Fin 13 → ℂ) : DiskCover13 p
+Inaba13.thirteen_of_checks (h : Fixed.Checks) (p : Fin 13 → ℂ) : DiskCover13 p
+'Inaba13.first_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.table_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.meshSum_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Fixed.sample_snaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Fixed.rep_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Fixed.table_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_of_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Inaba13.Area.Partitions : Prop :=
+Area.PartitionRow 16384 128 512 0 ∧
+  Area.PartitionRow 4096 128 256 84690 ∧
+    Area.PartitionRow 2048 128 4032 127923 ∧
+      Area.PartitionRow 8192 16128 16640 192696 ∧ Area.PartitionRow 2048 4160 98304 114672
+def Inaba13.Area.PartitionRow : ℕ → ℕ → ℕ → ℕ → Prop :=
+fun L p Q m =>
+  ∃ w,
+    (∀ (k : ℤ × ℤ),
+        Fixed.Wedge L k →
+          Fixed.Used L p Q k →
+            Area.Cell (snap L k) (tolerance L) (↑(w k) / 10000000) ∨ L = 2048 ∧ Area.InWindow k ∧ 78125 ≤ w k) ∧
+      Fixed.SumBounds L p Q m w
+def Inaba13.Area.Cell : ℂ → ℝ → ℝ → Prop :=
+fun c δ R => ∃ v, (∀ n ∈ Area.axes, Area.Parts n c δ (-1) 1 (v n)) ∧ ∑ n ∈ Area.axes, v n ≤ 6 * (1 + R)
+Inaba13.Area.mean_upper (c : ℂ) (δ : ℝ) : envelopeMean c δ + 1 ≤ Area.total c δ / 6
+Inaba13.Area.Cut.slice_le {n c : ℂ} {δ t u b : ℝ} (h : Area.Cut n c δ t u b) (hn : Short.Axis n)
+  (ht : t ∈ Set.Icc (-1) 1) : Area.slice n c δ t ≤ Area.price t u b
+Inaba13.Area.possible_copy {c : ℂ} {δ : ℝ} {z : ℂ} (hc : ‖c‖ ≤ 1.2) (hz : ‖z‖ ^ 2 ≤ 4 / 3) (hd : δ ≤ 1 / 20) {k : ℤ × ℤ}
+  (hh : ‖z + c - lat k‖ ≤ ‖z‖ + δ) : k ∈ Area.copies c
+Inaba13.Area.g_integral {a b : ℝ} (ha : -1 ≤ a) (hab : a ≤ b) (hb : b ≤ 1) :
+  |(∫ (t : ℝ) in a..b, Area.g t) - (Area.approxG b - Area.approxG a)| ≤ (1 / 3) ^ 30 * (b - a)
+Inaba13.Area.Parts.sound {n c : ℂ} {δ a b u : ℝ} (h : Area.Parts n c δ a b u) (hn : Short.Axis n) (hc : ‖c‖ ≤ 1.2)
+  (hδ : 0 < δ) (hd : δ ≤ 1 / 20) (ha : -1 ≤ a) (hab : a ≤ b) (hb : b ≤ 1) : ∫ (t : ℝ) in a..b, Area.slice n c δ t ≤ u
+Inaba13.Area.midpoint_cell : Area.Cell Short.A (1 / 20) (1 / 128)
+Inaba13.Area.midpoint_bound {c : ℂ} {δ : ℝ} (h : ‖c - Short.A‖ + δ ≤ 1 / 20) : envelopeMean c δ ≤ 1 / 128
+Inaba13.Area.row_six_block {q i : ℕ} (hl : 2008 ≤ q) (hu : q < 2088) (hi : i < 200) :
+  have k := Fixed.rep 2048 (Fixed.location 4032 q i);
+  Fixed.value 2048 k.1 k.2 ≤ 1 / 128
+Inaba13.Area.row_eight_blocks {q i m : ℕ} (hm : 1 ≤ m) (hm' : m ≤ 23) (hl : 2048 * (2 * m + 1) ≤ q + 40)
+  (hu : q < 2048 * (2 * m + 1) + 40) (hi : (2 * m + 1) * (i + 1) ≤ 5100) :
+  have k := Fixed.rep 2048 (Fixed.location 98304 q i);
+  Fixed.value 2048 k.1 k.2 ≤ 1 / 128
+Inaba13.Area.InWindow.bound {k : ℤ × ℤ} (h : Area.InWindow k) : Fixed.value 2048 k.1 k.2 ≤ 1 / 128
+'Inaba13.Area.InWindow.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Inaba13.Area.table_of_partitions (h : Area.Partitions) : TableBounds
+Inaba13.thirteen_of_partitions (h : Area.Partitions) (p : Fin 13 → ℂ) : DiskCover13 p
+'Inaba13.Area.Parts.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Area.midpoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_of_partitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+inductive Inaba13.Cone.Verified : Cone.Box → Prop
+number of parameters: 0
+constructors:
+Inaba13.Cone.Verified.leaf : ∀ {v : Cone.Box} (a b c d e f : Cone.Pass),
+  Cone.check v a b c d e f = true → Cone.Verified v
+Inaba13.Cone.Verified.splitJ : ∀ {a b l h : ℤ} (m : ℤ),
+  Cone.Verified { a := a, b := m, l := l, h := h } →
+    Cone.Verified { a := m, b := b, l := l, h := h } → Cone.Verified { a := a, b := b, l := l, h := h }
+Inaba13.Cone.Verified.splitI : ∀ {a b l h : ℤ} (m : ℤ),
+  Cone.Verified { a := a, b := b, l := l, h := m } →
+    Cone.Verified { a := a, b := b, l := m, h := h } → Cone.Verified { a := a, b := b, l := l, h := h }
+Inaba13.Cone.certified : Cone.Verified { a := 110, b := 1024, l := 0, h := 5462 }
+Inaba13.Cone.Verified.sound {v : Cone.Box} (h : Cone.Verified v) : Cone.ValidBox v
+Inaba13.Cone.cell {v : ℂ} (hc : 1 / 128 ≤ ‖v‖) (hd : ‖v‖ ≤ 1 / 16) : cellCorrection v ≤ 129e-4
+Inaba13.Cone.circle {r : ℝ} (hc : 1 / 128 ≤ r) (hd : r ≤ 1 / 16) : circleCorrection r ≤ 129e-4
+Inaba13.small_radius {r : ℝ} (hr : 0 < r) (hu : r ≤ 1 / 16) : circleCorrection r ≤ ceilingPair r
+def Inaba13.LastThree : Prop :=
+RingBounds 2048 128 4032 129000 ∧ RingBounds 8192 16128 16640 193000 ∧ RingBounds 2048 4160 98304 129000
+Inaba13.thirteen_of_last_three (h : LastThree) (p : Fin 13 → ℂ) : DiskCover13 p
+def Inaba13.Stride.plan : List Stride.Job :=
+[{ v := { L := 2048, p := 128, n := 3904, u := 0, K := 924, d := 98, target := 129000 }, x := 2, y := 63 },
+  { v := { L := 8192, p := 16128, n := 512, u := 0, K := 3812, d := 98, target := 193000 }, x := 63, y := 65 },
+  { v := { L := 2048, p := 4160, n := 1344, u := 1, K := 795, d := 260, target := 129000 }, x := 65, y := 128 },
+  { v := { L := 2048, p := 8192, n := 1366, u := 1, K := 1192, d := 260, target := 129000 }, x := 128, y := 192 },
+  { v := { L := 2048, p := 12288, n := 1366, u := 1, K := 1589, d := 260, target := 129000 }, x := 192, y := 256 },
+  { v := { L := 2048, p := 16384, n := 1639, u := 2, K := 1582, d := 415, target := 129000 }, x := 256, y := 384 },
+  { v := { L := 2048, p := 24576, n := 1171, u := 3, K := 1701, d := 555, target := 129000 }, x := 384, y := 512 },
+  { v := { L := 2048, p := 32768, n := 1171, u := 3, K := 2126, d := 555, target := 129000 }, x := 512, y := 640 },
+  { v := { L := 2048, p := 40960, n := 1171, u := 3, K := 2551, d := 555, target := 129000 }, x := 640, y := 768 },
+  { v := { L := 2048, p := 49152, n := 1171, u := 3, K := 2012, d := 660, target := 129000 }, x := 768, y := 896 },
+  { v := { L := 2048, p := 57344, n := 1171, u := 3, K := 2299, d := 660, target := 129000 }, x := 896, y := 1024 },
+  { v := { L := 2048, p := 65536, n := 1171, u := 3, K := 2587, d := 660, target := 129000 }, x := 1024, y := 1152 },
+  { v := { L := 2048, p := 73728, n := 1171, u := 3, K := 2874, d := 660, target := 129000 }, x := 1152, y := 1280 },
+  { v := { L := 2048, p := 81920, n := 1171, u := 3, K := 3161, d := 660, target := 129000 }, x := 1280, y := 1408 },
+  { v := { L := 2048, p := 90112, n := 1171, u := 3, K := 3449, d := 660, target := 129000 }, x := 1408, y := 1536 }]
+def Inaba13.Stride.Block.Sums : Stride.Block → Prop :=
+fun v => ∀ i < v.n, Stride.sectorSum v.width v.L v.K (v.index i) ≤ 2 * ↑v.K * (↑v.target / 10000000)
+def Inaba13.Stride.Remaining : Prop :=
+∀ a ∈ Stride.plan, a.v.Sums
+def Inaba13.Stride.Block.Checked : Stride.Block → Prop :=
+fun v => ∃ w, v.Entry w ∧ v.Mass w
+def Inaba13.Stride.Block.Entry : Stride.Block → (ℤ × ℤ → ℤ) → Prop :=
+fun v w => ∀ (x : ℤ × ℤ), Fixed.Wedge v.L x → v.Used x → envelopeMean (snap v.L x) v.tol ≤ ↑(w x) / 10000000
+def Inaba13.Stride.Block.Mass : Stride.Block → (ℤ × ℤ → ℤ) → Prop :=
+fun v w => ∀ i < v.n, ∑ k ∈ Finset.range (2 * v.K), w (v.key i k) ≤ 2 * ↑v.K * ↑v.target
+Inaba13.Stride.size : Stride.lookups Stride.plan = 79342448
+Inaba13.Stride.old_size :
+  2 * 512 * (512 - 128) + 2 * 256 * (256 - 128) + 2 * 4032 * (4032 - 128) + 2 * 16640 * (16640 - 16128) +
+      2 * 98304 * (98304 - 4160) =
+    18558443520
+Inaba13.Stride.connected : Stride.test Stride.plan = (2, true)
+Inaba13.Stride.Block.displacement {v : Stride.Block} {r t : ℝ} {i k : ℕ} (hv : v.Fit) (hi : i < v.n) (hb : v.Band i r)
+  (ht : t ∈ Set.Icc (tick v.K k) (tick v.K (k + 1))) : ‖rot t * ↑r - polarMid v.L v.K (v.index i) k‖ ≤ v.width
+Inaba13.Stride.Block.checked_sums {v : Stride.Block} (hv : v.Fit) (h : v.Checked) : v.Sums
+Inaba13.probability_of_stride.{u_1} {ι : Type u_1} [Fintype ι] (h : Stride.Remaining) (p : ι → ℂ)
+  (hp : Function.Injective p) (hd : ∀ (i j : ι), dist (p i) (p j) ≤ 48) (hn : 2 ≤ Fintype.card ι)
+  (hm : Fintype.card ι ≤ 13) : 6e-3 < uniform.real (goodAngles p) ∧ 0 < sample.real (goodTrials p)
+Inaba13.thirteen_of_stride (h : Stride.Remaining) (p : Fin 13 → ℂ) : DiskCover13 p
+Inaba13.thirteen_of_stride_tables (h : Stride.Tables) (p : Fin 13 → ℂ) : DiskCover13 p
+Inaba13.thirteen_of_stride_partitions (h : Stride.Partitions) (p : Fin 13 → ℂ) : DiskCover13 p
+'Inaba13.Cone.certified' does not depend on any axioms
+'Inaba13.Cone.Verified.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Cone.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Cone.circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.small_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_of_last_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Stride.connected' depends on axioms: [propext]
+'Inaba13.Stride.size' depends on axioms: [propext]
+'Inaba13.Stride.Block.checked_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.probability_of_stride' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_of_stride' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_of_stride_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_of_stride_partitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Inaba13.Reflect.accepts : Reflect.Book → Bool :=
+fun b =>
+  Stride.plan.all fun a =>
+    have w := Reflect.makeTable a.v (Reflect.tableFor b a);
+    Stride.verify a.v (Reflect.getWeight w)
+def Inaba13.Reflect.chargeAt : Stride.Block → ℕ → ℕ → Option Reflect.Cert → ℤ :=
+fun v x y r =>
+  match r with
+  | none => Reflect.fallback
+  | some row =>
+    if Reflect.check (Reflect.center v (↑x, ↑y)) (Reflect.delta v) row = true then row.weight else Reflect.fallback
+Inaba13.Stride.verify_iff (v : Stride.Block) (w : ℤ × ℤ → ℤ) : Stride.verify v w = true ↔ v.Mass w
+Inaba13.Stride.table_of_bytes {v : Stride.Block} {data : ByteArray} (geometry : v.Entry (Stride.decode data v))
+  (arithmetic : Stride.verify v (Stride.decode data v) = true) : v.Checked
+Inaba13.Reflect.local_sound {c : Reflect.Pt} {e a b w : ℚ} {op : Reflect.Method}
+  (h : Reflect.localTest c e a b w op = true) : Area.Parts Short.A c.val ↑e ↑a ↑b ↑w
+Inaba13.Reflect.row_parts {c : Reflect.Pt} {e a s : ℚ} {l : List Reflect.Sheet} (h : Reflect.testRow c e l a s = true) :
+  Area.Parts Short.A c.val (↑e) (↑a) 1 ↑s
+Inaba13.Reflect.check_sound {c : Reflect.Pt} {e : ℚ} {r : Reflect.Cert} (hc : ‖c.val‖ ≤ 1.2) (he : 0 < ↑e)
+  (hd : ↑e ≤ 1 / 20) (h : Reflect.check c e r = true) : envelopeMean c.val ↑e ≤ ↑r.weight / 10000000
+Inaba13.Reflect.makeTable_sound {a : Stride.Job} (ha : a.Valid) (t : Reflect.Table) :
+  a.v.Entry (Reflect.getWeight (Reflect.makeTable a.v t))
+Inaba13.Reflect.sound {b : Reflect.Book} (h : Reflect.accepts b = true) : AnnulusEstimate
+Inaba13.Reflect.origin_test : Reflect.check { x := 0, y := 0 } (1 / 20) Reflect.origin = true
+Inaba13.Reflect.origin_weight {e : ℝ} (he : e ≤ 1 / 20) : envelopeMean 0 e ≤ 4115292 / 10000000
+Inaba13.Reflect.mid_test : Reflect.check { x := 1, y := 0 } (483 / 262144) Reflect.midCoin = true
+Inaba13.Reflect.mid_weight {e : ℝ} (he : e ≤ 483 / 262144) : envelopeMean Short.A e ≤ 1 / 10000000
+Inaba13.thirteen_of_book {b : Reflect.Book} (h : Reflect.accepts b = true) (p : Fin 13 → ℂ) : DiskCover13 p
+'Inaba13.Stride.verify_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Reflect.origin_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Reflect.mid_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Reflect.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Reflect.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.thirteen_of_book' depends on axioms: [propext, Classical.choice, Quot.sound]
+Inaba13.thirteen_plane reaches the graph bound, base integral and Inaba13.Fast.all_radii
+Inaba13.cover_plane uses the simultaneous two-point correction
+Inaba13.cover_plane reaches the graph bound, base integral and Inaba13.Fast.all_radii
+Inaba13.thirteen_solve uses the simultaneous two-point correction
+Inaba13.thirteen_solve reaches the graph bound, base integral and Inaba13.Fast.all_radii
+Inaba13.thirteen_probability uses the simultaneous two-point correction
+Inaba13.thirteen_probability reaches the graph bound, base integral and Inaba13.Fast.all_radii
+Inaba13.thirteen_repaired uses the simultaneous two-point correction
+Inaba13.thirteen_repaired reaches the graph bound, base integral and Inaba13.Fast.all_radii
+Inaba13.thirteen_repeated uses the simultaneous two-point correction
+Inaba13.thirteen_repeated reaches the graph bound, base integral and Inaba13.Fast.all_radii
+Inaba13.thirteen_moment uses the simultaneous two-point correction
+Inaba13.thirteen_moment reaches the graph bound, base integral and Inaba13.Fast.all_radii
+Inaba13.Fast.all_radii reaches all 329 certificate modules via 70475 project declarations
+Proof dependency checks passed.
+'Inaba13.Fine.numeric' does not depend on any axioms
+'Inaba13.Fast.rays54' depends on axioms: [propext]
+'Inaba13.Regression.cost' depends on axioms: [propext]
+'Inaba13.Regression.tab_valid' depends on axioms: [propext]
+'Inaba13.Regression.ring_data' depends on axioms: [propext]
+'Instance.checked' depends on axioms: [propext]
+'Inaba13.Regression.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inaba13.Regression.annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Instance.checked' depends on axioms: [propext]
+'Instance.disk_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Instance.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clean rebuild and checks OK 2026-12-17T22:16:41Z

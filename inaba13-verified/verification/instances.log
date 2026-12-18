@@ -1,0 +1,25 @@
+empty: 0 points, 0 disks
+one: 1 points, 1 disks
+repeated: 13 points, 1 disks
+collinear: 13 points, 13 disks
+translated: 13 points, 13 disks
+separated: 13 points, 13 disks
+'BatchCase0.checked' depends on axioms: [propext]
+'BatchCase0.disk_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchCase0.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchCase1.checked' depends on axioms: [propext]
+'BatchCase1.disk_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchCase1.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchCase2.checked' depends on axioms: [propext]
+'BatchCase2.disk_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchCase2.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchCase3.checked' depends on axioms: [propext]
+'BatchCase3.disk_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchCase3.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchCase4.checked' depends on axioms: [propext]
+'BatchCase4.disk_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchCase4.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchCase5.checked' depends on axioms: [propext]
+'BatchCase5.disk_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchCase5.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean instance regression checks passed.
